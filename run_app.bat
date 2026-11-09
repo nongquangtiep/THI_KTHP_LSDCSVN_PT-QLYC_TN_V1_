@@ -1,8 +1,8 @@
 @echo off
 chcp 65001 > nul
 echo ===================================================
-echo   HỆ THỐNG TRẮC NGHIỆM CHỦ NGHĨA XÃ HỘI KHOA HỌC
-echo   240 CÂU HỎI TRẢ KẾT QUẢ TỨC THÌ (PHONG CÁCH QUIZIZZ)
+echo   HỆ THỐNG TRẮC NGHIỆM LỊCH SỬ ĐẢNG - BÀI 1
+echo   30 CÂU HỎI TRẢ KẾT QUẢ TỨC THÌ (PHONG CÁCH QUIZIZZ)
 echo ===================================================
 echo Đang mở trang web trên trình duyệt...
 start "" "index.html"
