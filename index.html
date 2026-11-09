@@ -145,7 +145,7 @@
 
         <div class="toolbar-toggles">
           <!-- Auto-advance Toggle -->
-          <label class="toggle-label" title="Tự động chuyển sang câu tiếp theo sau khi chọn đáp án">
+          <label class="toggle-label" title="Tự động chuyển sang câu tiếp theo sau khi chọn đáp án đúng">
             <div class="toggle-switch">
               <input type="checkbox" id="autoadvance-toggle" checked>
               <span class="slider"></span>
@@ -153,13 +153,22 @@
             <span>Tự chuyển câu</span>
           </label>
 
-          <!-- Shuffle Toggle -->
-          <label class="toggle-label" title="Xáo trộn câu hỏi và các đáp án A B C D">
+          <!-- Shuffle Questions Toggle -->
+          <label class="toggle-label" title="Xáo trộn ngẫu nhiên thứ tự các câu hỏi trong bài làm">
             <div class="toggle-switch">
-              <input type="checkbox" id="shuffle-toggle">
+              <input type="checkbox" id="shuffle-questions-toggle" checked>
               <span class="slider"></span>
             </div>
-            <span>Xáo trộn (Shuffle)</span>
+            <span>🔀 Đảo câu hỏi</span>
+          </label>
+
+          <!-- Shuffle Options Toggle -->
+          <label class="toggle-label" title="Xáo trộn ngẫu nhiên vị trí các đáp án A, B, C, D trong từng câu (tránh học vẹt vị trí)">
+            <div class="toggle-switch">
+              <input type="checkbox" id="shuffle-options-toggle" checked>
+              <span class="slider"></span>
+            </div>
+            <span>🔀 Đảo đáp án</span>
           </label>
         </div>
       </div>

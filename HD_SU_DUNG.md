@@ -17,10 +17,12 @@
    - Tất cả 30 đáp án có định dạng màu chữ đỏ (`C:FF0000`, `RGB:255,0,0`) trong file Word gốc `Bài 1.docx` đã được script parser trích xuất chuẩn xác 100%.
    - Mỗi câu gồm 4 phương án (A, B, C, D) với 1 đáp án đúng duy nhất.
 
-3. **Chế độ luyện tập & Ôn tập thông minh**:
-   - **Xáo trộn (Shuffle)**: Ngẫu nhiên hóa thứ tự câu hỏi và thứ tự các đáp án A, B, C, D.
+3. **Chế độ luyện tập & Xáo trộn thông minh (Tránh học vẹt)**:
+   - **🔀 Đảo câu hỏi (Shuffle Questions)**: Ngẫu nhiên hóa thứ tự xuất hiện của các câu hỏi (1 -> 30) trong bài làm.
+   - **🔀 Đảo đáp án (Shuffle Options A-B-C-D)**: Xáo trộn vị trí các phương án lựa chọn trong từng câu hỏi. Đáp án đúng bôi đỏ sẽ liên tục hoán đổi vị trí (khi là A, khi là C, B, D...), buộc người học phải đọc hiểu nội dung chứ không thể học vẹt nhớ vị trí.
+   - **Lưu tùy chọn (Persistent Memory)**: Tùy chọn đảo câu hỏi & đảo đáp án được bật mặc định và tự động lưu vào trình duyệt (localStorage).
    - **Tự chuyển câu**: Tự động nhảy sang câu tiếp theo sau khi chọn đáp án đúng.
-   - **Xem lại câu sai**: Kết thúc bài thi có thể xem danh sách đối chiếu phương án bạn đã chọn với đáp án chuẩn bôi đỏ, hoặc bấm "Làm lại câu này" để ôn riêng các câu làm sai.
+   - **Xem lại câu sai**: Kết thúc bài thi có thể xem danh sách đối chiếu phương án bạn đã chọn với đáp án chuẩn bôi đỏ, hoặc bấm "Làm lại câu này" để ôn riêng các câu làm sai (đáp án tiếp tục được đảo mới).
 
 4. **Thanh tiến độ & Bảng điều hướng câu hỏi (Drawer Navigator)**:
    - Theo dõi phần trăm hoàn thành bài luyện tập.

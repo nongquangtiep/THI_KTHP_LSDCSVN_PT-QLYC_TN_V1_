@@ -15,7 +15,13 @@ let score = 0;
 let streak = 0;
 let maxStreak = 0;
 let soundEnabled = true;
-let isShuffled = false;
+let isShuffleQuestions = localStorage.getItem('cnx_shuffle_questions') !== null
+  ? localStorage.getItem('cnx_shuffle_questions') === 'true'
+  : true;
+let isShuffleOptions = localStorage.getItem('cnx_shuffle_options') !== null
+  ? localStorage.getItem('cnx_shuffle_options') === 'true'
+  : true;
+let isShuffled = isShuffleQuestions || isShuffleOptions;
 let currentLesson = 'all'; // 'all', '1', '2', '3', '4', '5', '6'
 let currentType = 'all';
 let autoAdvanceEnabled = true;
@@ -193,6 +199,11 @@ function restoreSavedPreferences() {
     const typeSelect = document.getElementById('type-filter');
     if (typeSelect) typeSelect.value = savedType;
   }
+
+  const shuffleQEl = document.getElementById('shuffle-questions-toggle');
+  if (shuffleQEl) shuffleQEl.checked = isShuffleQuestions;
+  const shuffleOptEl = document.getElementById('shuffle-options-toggle');
+  if (shuffleOptEl) shuffleOptEl.checked = isShuffleOptions;
 }
 
 // Load questions from window.QUIZ_QUESTIONS or fetch questions.json
@@ -269,11 +280,16 @@ function applyFiltersAndReset(targetIndex = 0) {
 
   activeQuestions = JSON.parse(JSON.stringify(filtered));
 
-  if (isShuffled) {
+  if (isShuffleQuestions) {
     shuffleArray(activeQuestions);
+  }
+
+  if (isShuffleOptions) {
     activeQuestions.forEach(q => {
       if (q.type === 'single_choice' || q.type === 'multiple_choice') {
         shuffleQuestionOptions(q);
+      } else if (q.type === 'true_false' && q.items) {
+        shuffleArray(q.items);
       }
     });
   }
@@ -348,12 +364,17 @@ function renderCurrentQuestion() {
     ? `<span class="badge-tx-pill">${q.test_group && q.test_group.includes('1') ? '⚡ KT Thường Xuyên 1' : '⚡ KT Thường Xuyên 2'}</span>`
     : '';
 
+  const shuffleOptBadge = isShuffleOptions
+    ? `<span class="badge-shuffle-pill" title="Thứ tự các phương án A, B, C, D đã được xáo trộn ngẫu nhiên">🔀 Đã đảo đáp án</span>`
+    : '';
+
   heroCard.innerHTML = `
     <div class="hero-meta">
       <div class="hero-meta-left">
         <span class="badge-lesson-pill">${q.lesson} - Câu ${q.q_num}</span>
         ${txBadge}
         <span class="badge-type-pill">${typeLabel}</span>
+        ${shuffleOptBadge}
       </div>
       <div class="question-counter-pill">Câu ${currentIndex + 1} / ${activeQuestions.length}</div>
     </div>
@@ -1797,7 +1818,16 @@ function retrySingleQuestion(targetQid) {
   const targetQ = allQuestions.find(q => q.id === targetQid);
   if (!targetQ) return;
 
-  activeQuestions = [JSON.parse(JSON.stringify(targetQ))];
+  const clonedQ = JSON.parse(JSON.stringify(targetQ));
+  if (isShuffleOptions) {
+    if (clonedQ.type === 'single_choice' || clonedQ.type === 'multiple_choice') {
+      shuffleQuestionOptions(clonedQ);
+    } else if (clonedQ.type === 'true_false' && clonedQ.items) {
+      shuffleArray(clonedQ.items);
+    }
+  }
+
+  activeQuestions = [clonedQ];
   questionStates = {};
   score = 0;
   streak = 0;
@@ -2441,9 +2471,36 @@ function initEventListeners() {
     applyFiltersAndReset(0);
   });
 
-  // Shuffle Toggle
+  // Shuffle Questions Toggle
+  const shuffleQuestionsToggle = document.getElementById('shuffle-questions-toggle');
+  if (shuffleQuestionsToggle) {
+    shuffleQuestionsToggle.checked = isShuffleQuestions;
+    shuffleQuestionsToggle.addEventListener('change', (e) => {
+      isShuffleQuestions = e.target.checked;
+      localStorage.setItem('cnx_shuffle_questions', isShuffleQuestions);
+      applyFiltersAndReset(0);
+    });
+  }
+
+  // Shuffle Options Toggle
+  const shuffleOptionsToggle = document.getElementById('shuffle-options-toggle');
+  if (shuffleOptionsToggle) {
+    shuffleOptionsToggle.checked = isShuffleOptions;
+    shuffleOptionsToggle.addEventListener('change', (e) => {
+      isShuffleOptions = e.target.checked;
+      localStorage.setItem('cnx_shuffle_options', isShuffleOptions);
+      applyFiltersAndReset(0);
+    });
+  }
+
+  // Legacy Shuffle Toggle support
   document.getElementById('shuffle-toggle')?.addEventListener('change', (e) => {
-    isShuffled = e.target.checked;
+    isShuffleQuestions = e.target.checked;
+    isShuffleOptions = e.target.checked;
+    localStorage.setItem('cnx_shuffle_questions', isShuffleQuestions);
+    localStorage.setItem('cnx_shuffle_options', isShuffleOptions);
+    if (shuffleQuestionsToggle) shuffleQuestionsToggle.checked = isShuffleQuestions;
+    if (shuffleOptionsToggle) shuffleOptionsToggle.checked = isShuffleOptions;
     applyFiltersAndReset(0);
   });
 
@@ -2540,6 +2597,18 @@ function initEventListeners() {
     }
     // Filter to only wrong questions
     activeQuestions = JSON.parse(JSON.stringify(wrongQuestions));
+    if (isShuffleQuestions) {
+      shuffleArray(activeQuestions);
+    }
+    if (isShuffleOptions) {
+      activeQuestions.forEach(q => {
+        if (q.type === 'single_choice' || q.type === 'multiple_choice') {
+          shuffleQuestionOptions(q);
+        } else if (q.type === 'true_false' && q.items) {
+          shuffleArray(q.items);
+        }
+      });
+    }
     questionStates = {};
     score = 0;
     streak = 0;

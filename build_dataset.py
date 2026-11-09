@@ -142,3 +142,4 @@ if __name__ == '__main__':
     for q in questions:
         c = q['correct_answers'][0]
         print(f"Câu {q['q_num']:2d}: {letters[c]} -> {q['options'][c]}")
+
