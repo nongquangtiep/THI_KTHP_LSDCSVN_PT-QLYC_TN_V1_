@@ -329,6 +329,12 @@ function renderCurrentQuestion() {
     `;
     const headerLabel = document.getElementById('header-progress-label');
     if (headerLabel) headerLabel.textContent = 'Câu 0 / 0';
+    const arenaLabel = document.getElementById('arena-counter-text');
+    if (arenaLabel) arenaLabel.textContent = 'Câu 0 / 0';
+    const prevBtn = document.getElementById('btn-prev-q');
+    if (prevBtn) prevBtn.disabled = true;
+    const nextBtn = document.getElementById('btn-next-q');
+    if (nextBtn) nextBtn.disabled = true;
     hideFeedbackBanner();
     return;
   }
