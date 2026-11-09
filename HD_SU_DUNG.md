@@ -59,7 +59,6 @@ Sau đó truy cập: `http://localhost:8080` trên trình duyệt.
 - `index.html`: Giao diện ứng dụng phong cách Quizizz.
 - `style.css`: Toàn bộ hiệu ứng, thiết kế thẻ Quizizz màu sắc, chế độ sáng/tối (Dark/Light Mode).
 - `script.js`: Toàn bộ logic tương tác, chấm điểm tức thì, âm thanh Web Audio, pháo hoa confetti, phím tắt.
-- `questions.json`: File dữ liệu 240 câu hỏi định dạng JSON.
+- `questions.json`: File dữ liệu câu hỏi định dạng JSON.
 - `questions-data.js`: File dữ liệu câu hỏi nhúng trực tiếp dạng JS (giúp web chạy mượt mà ngay cả khi mở file offline mà không bị lỗi CORS).
-- `parse_all_questions.py`: Script trích xuất và phân tích toàn bộ câu hỏi từ 2 file Word `CHỦ NGHĨA XH-KH.docx` và `CNKHXH BAI6.docx`.
 - `run_app.bat`: Phím tắt mở nhanh trang web trên Windows.
