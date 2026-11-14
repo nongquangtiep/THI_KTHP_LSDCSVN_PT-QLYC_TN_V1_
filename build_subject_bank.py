@@ -90,3 +90,4 @@ window.QUIZ_QUESTIONS = window.SUBJECTS_DATABASE["lich_su_dang"].questions;
 
 if __name__ == '__main__':
     build_bank()
+

@@ -291,6 +291,72 @@
     .lock-input:focus {
       border-color: #6366f1;
     }
+
+    /* Responsive cho Mobile & Tablet */
+    @media (max-width: 768px) {
+      .admin-container {
+        padding: 0.75rem;
+      }
+      .admin-header {
+        padding: 1rem;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.85rem;
+      }
+      .admin-title-group h1 {
+        font-size: 1.15rem;
+      }
+      .admin-top-actions {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+      .status-badge {
+        width: 100%;
+        justify-content: center;
+        box-sizing: border-box;
+      }
+      .btn-action {
+        flex: 1;
+        justify-content: center;
+        padding: 0.55rem 0.75rem;
+        font-size: 0.8rem;
+      }
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.65rem;
+      }
+      .kpi-card {
+        padding: 0.85rem;
+      }
+      .kpi-value {
+        font-size: 1.5rem;
+      }
+      .admin-filter-bar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.65rem;
+      }
+      .filter-group {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .filter-group select,
+      .filter-group input {
+        flex: 1;
+      }
+      .admin-card-box {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+      }
+      .admin-table {
+        min-width: 650px;
+      }
+      .lock-box {
+        margin: 1rem;
+        padding: 1.75rem 1.25rem;
+      }
+    }
   </style>
 </head>
 <body>
@@ -595,3 +661,4 @@
   </script>
 </body>
 </html>
+

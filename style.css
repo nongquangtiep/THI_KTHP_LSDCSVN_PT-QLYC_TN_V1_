@@ -2601,22 +2601,33 @@ input:checked + .slider:before { transform: translateX(18px); }
   .header-actions-group {
     display: flex;
     align-items: center;
-    gap: 0.35rem;
+    gap: 0.3rem;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 1px;
+    max-width: calc(100% - 110px);
+  }
+
+  .header-actions-group::-webkit-scrollbar {
+    display: none;
   }
 
   .icon-btn {
-    width: 36px;
-    height: 36px;
-    font-size: 0.95rem;
-    border-radius: 10px;
+    width: 34px;
+    height: 34px;
+    font-size: 0.9rem;
+    border-radius: 9px;
     flex-shrink: 0;
   }
 
   .mode-switch-btn {
-    padding: 0.38rem 0.75rem;
-    font-size: 0.8rem;
+    padding: 0.35rem 0.65rem;
+    font-size: 0.78rem;
     white-space: nowrap;
     border-radius: var(--radius-full);
+    flex-shrink: 0;
   }
 
   /* --- PROGRESS BAR STRIP --- */
@@ -3466,4 +3477,175 @@ input:checked + .slider:before { transform: translateX(18px); }
   background: var(--primary-hover);
   transform: translateY(-1px);
 }
+
+/* ==========================================================================
+   COMPREHENSIVE RESPONSIVE ENHANCEMENTS (MOBILE & LAPTOP HARMONIZATION)
+   ========================================================================== */
+
+/* --- TABLET & MOBILE BREAKPOINT (< 768px) --- */
+@media (max-width: 768px) {
+  /* Subject Chips Bar on Mobile */
+  .subject-bar-container {
+    padding: 0 0.75rem;
+    margin: 0.5rem auto 0.25rem auto;
+    gap: 0.45rem;
+  }
+
+  .subject-bar-label {
+    font-size: 0.82rem;
+  }
+
+  .subject-chip {
+    padding: 0.38rem 0.72rem;
+    font-size: 0.78rem;
+    gap: 0.35rem;
+  }
+
+  .subject-chip .chip-icon {
+    font-size: 0.95rem;
+  }
+
+  .subject-chip .chip-badge {
+    font-size: 0.65rem;
+    padding: 0.08rem 0.35rem;
+  }
+
+  /* My Rank Banner on Mobile */
+  .my-rank-banner {
+    margin: 0.5rem 0.85rem 0.75rem 0.85rem;
+    padding: 0.75rem 0.85rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .my-rank-badge {
+    font-size: 0.95rem;
+    padding: 0.25rem 0.55rem;
+  }
+
+  .my-rank-details {
+    font-size: 0.8rem;
+  }
+
+  /* Empty Subject Arena on Mobile */
+  .subject-empty-arena {
+    padding: 2rem 1rem;
+    margin: 1rem auto;
+    border-radius: var(--radius-lg);
+  }
+
+  .empty-arena-icon {
+    font-size: 2.75rem;
+  }
+
+  .empty-arena-title {
+    font-size: 1.15rem;
+  }
+
+  .empty-arena-desc {
+    font-size: 0.88rem;
+  }
+
+  .empty-arena-steps {
+    padding: 1rem;
+    font-size: 0.82rem;
+  }
+}
+
+/* --- SMALL MOBILE BREAKPOINT (< 480px) --- */
+@media (max-width: 480px) {
+  /* Hide the text "Môn học:" to give max room for subject chips */
+  .subject-bar-label span:not(:first-child) {
+    display: none;
+  }
+
+  .subject-bar-label span {
+    font-size: 1.1rem;
+  }
+
+  .subject-chips {
+    gap: 0.4rem;
+  }
+
+  .subject-chip {
+    padding: 0.35rem 0.65rem;
+    font-size: 0.75rem;
+  }
+
+  /* Compact Hero Card Question on small phones */
+  .hero-question-title {
+    font-size: 1.02rem;
+    line-height: 1.45;
+  }
+
+  .qz-option-btn {
+    padding: 0.75rem 0.85rem;
+    gap: 0.75rem;
+  }
+
+  .qz-letter {
+    width: 32px;
+    height: 32px;
+    font-size: 0.9rem;
+    border-radius: 8px;
+  }
+
+  .qz-text {
+    font-size: 0.9rem;
+  }
+}
+
+/* --- LAPTOP & DESKTOP ENHANCEMENTS (>= 1024px) --- */
+@media (min-width: 1024px) {
+  .app-container {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 1.75rem 1rem 3.5rem 1rem;
+  }
+
+  .quiz-card-hero {
+    padding: 2.25rem 2.5rem;
+    border-radius: var(--radius-2xl);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .hero-question-title {
+    font-size: 1.35rem;
+    line-height: 1.55;
+  }
+
+  /* Single choice options grid - comfortable 2 columns on laptop */
+  .qz-options-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+
+  .qz-option-btn {
+    min-height: 80px;
+    padding: 1.15rem 1.4rem;
+    transition: all 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  .qz-option-btn:hover:not(.qz-disabled) {
+    transform: translateY(-3px) scale(1.01);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.15);
+  }
+
+  /* Leaderboard modal on laptop */
+  .leaderboard-modal {
+    max-width: 860px;
+    max-height: 85vh;
+  }
+
+  .podium-container {
+    padding: 1.75rem 1rem 2rem 1rem;
+    gap: 1.5rem;
+  }
+
+  .podium-card {
+    max-width: 240px;
+  }
+}
+
 

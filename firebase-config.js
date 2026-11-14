@@ -42,3 +42,4 @@ window.isFirebaseConfigured = function() {
          window.FIREBASE_CONFIG.databaseURL &&
          window.FIREBASE_CONFIG.databaseURL.indexOf("your-quiz-app") === -1;
 };
+
