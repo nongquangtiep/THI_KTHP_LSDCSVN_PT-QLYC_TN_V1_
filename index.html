@@ -12,7 +12,7 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <link rel="stylesheet" href="style.css?v=302">
+  <link rel="stylesheet" href="style.css?v=303">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
 </head>
 <body>
@@ -108,7 +108,38 @@
 
   <!-- Main Container -->
   <main class="app-container">
-    <!-- Subject Bar: Chọn Môn Học Trong Ngân Hàng Đề -->
+    <!-- Mobile Smart Navigation: 2 Dropdown Cards side-by-side (Thay thế vuốt ngang trên điện thoại) -->
+    <div class="mobile-nav-selector" id="mobile-nav-selector">
+      <div class="nav-select-card">
+        <div class="select-card-header">
+          <span class="select-card-label">📚 Môn học</span>
+        </div>
+        <div class="select-card-input-wrapper">
+          <select id="mobile-subject-select" class="nav-mobile-select" aria-label="Chọn môn học">
+            <option value="lich_su_dang">🏛️ Lịch sử ĐCSVN (45 câu)</option>
+            <option value="mang_lan">🌐 Công nghệ mạng LAN (Chờ đề)</option>
+            <option value="phan_tan">⚙️ Ứng dụng phân tán (Chờ đề)</option>
+            <option value="ql_yeu_cau">📊 PT & Quản lý yêu cầu (Chờ đề)</option>
+          </select>
+          <span class="select-chevron">▾</span>
+        </div>
+      </div>
+
+      <div class="nav-select-card">
+        <div class="select-card-header">
+          <span class="select-card-label">📑 Bài tập</span>
+        </div>
+        <div class="select-card-input-wrapper">
+          <select id="mobile-lesson-select" class="nav-mobile-select" aria-label="Chọn bài tập">
+            <option value="all">Tất cả bài (45 câu)</option>
+            <option value="1" selected>Bài 1 (45 câu)</option>
+          </select>
+          <span class="select-chevron">▾</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Subject Bar: Chọn Môn Học Trong Ngân Hàng Đề (Dành cho Laptop / Màn hình lớn) -->
     <div class="subject-bar-container">
       <div class="subject-bar-label">
         <span>📚 Môn học:</span>

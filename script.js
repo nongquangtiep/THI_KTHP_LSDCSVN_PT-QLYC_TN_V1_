@@ -366,6 +366,35 @@ function updateLessonTabsUI() {
   document.querySelectorAll('#lesson-tabs .tab-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.lesson === currentLesson);
   });
+  updateMobileSelectors();
+}
+
+function updateMobileSelectors() {
+  const mobSubSelect = document.getElementById('mobile-subject-select');
+  const mobLessonSelect = document.getElementById('mobile-lesson-select');
+
+  if (mobSubSelect) {
+    mobSubSelect.value = currentSubject;
+  }
+
+  if (mobLessonSelect) {
+    let lessonOptionsHtml = `<option value="all">Tất cả bài (${allQuestions.length} câu)</option>`;
+    if (window.SUBJECTS_DATABASE && window.SUBJECTS_DATABASE[currentSubject]) {
+      const sub = window.SUBJECTS_DATABASE[currentSubject];
+      (sub.lessons || []).forEach(l => {
+        if (l.id !== 'all') {
+          lessonOptionsHtml += `<option value="${l.id}">${escapeHtml(l.name)} (${l.count || 0} câu)</option>`;
+        }
+      });
+    } else {
+      for (let i = 1; i <= 6; i++) {
+        const count = allQuestions.filter(q => q.lesson_num === i).length;
+        lessonOptionsHtml += `<option value="${i}">Bài ${i} (${count} câu)</option>`;
+      }
+    }
+    mobLessonSelect.innerHTML = lessonOptionsHtml;
+    mobLessonSelect.value = currentLesson;
+  }
 }
 
 function updateLessonTabCounts() {
@@ -384,6 +413,7 @@ function updateLessonTabCounts() {
   if (countTxEl) {
     countTxEl.textContent = allQuestions.filter(q => q.is_thuong_xuyen).length;
   }
+  updateMobileSelectors();
 }
 
 // ================= THEME =================
@@ -2689,7 +2719,25 @@ function goToPrevQuestion() {
 
 // ================= EVENT LISTENERS =================
 function initEventListeners() {
-  // Subject Chips
+  // Mobile Smart Navigation Selectors
+  const mobSubSelect = document.getElementById('mobile-subject-select');
+  if (mobSubSelect) {
+    mobSubSelect.addEventListener('change', (e) => {
+      switchSubject(e.target.value);
+    });
+  }
+
+  const mobLessonSelect = document.getElementById('mobile-lesson-select');
+  if (mobLessonSelect) {
+    mobLessonSelect.addEventListener('change', (e) => {
+      currentLesson = e.target.value;
+      localStorage.setItem('cnx_current_lesson', currentLesson);
+      updateLessonTabsUI();
+      applyFiltersAndReset(0);
+    });
+  }
+
+  // Subject Chips (Desktop)
   document.querySelectorAll('#subject-chips .subject-chip').forEach(chip => {
     chip.addEventListener('click', () => {
       const sub = chip.dataset.subject;
