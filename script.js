@@ -481,6 +481,8 @@ function applyFiltersAndReset(targetIndex = 0) {
         shuffleQuestionOptions(q);
       } else if (q.type === 'true_false' && q.items) {
         shuffleArray(q.items);
+      } else if (q.type === 'drag_drop_match' && q.options_pool) {
+        shuffleArray(q.options_pool);
       }
     });
   }
@@ -2053,6 +2055,8 @@ function retrySingleQuestion(targetQid) {
       shuffleQuestionOptions(clonedQ);
     } else if (clonedQ.type === 'true_false' && clonedQ.items) {
       shuffleArray(clonedQ.items);
+    } else if (clonedQ.type === 'drag_drop_match' && clonedQ.options_pool) {
+      shuffleArray(clonedQ.options_pool);
     }
   }
 
@@ -2927,6 +2931,8 @@ function initEventListeners() {
           shuffleQuestionOptions(q);
         } else if (q.type === 'true_false' && q.items) {
           shuffleArray(q.items);
+        } else if (q.type === 'drag_drop_match' && q.options_pool) {
+          shuffleArray(q.options_pool);
         }
       });
     }

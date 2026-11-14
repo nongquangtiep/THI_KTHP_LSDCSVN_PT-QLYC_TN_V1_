@@ -532,9 +532,9 @@
         "q_num": 25,
         "is_thuong_xuyen": false,
         "test_group": null,
-        "type": "single_choice",
+        "type": "multiple_choice",
         "question": "Đảng Cộng sản Việt Nam ra đời là kết quả của: (chọn đáp án đúng và đầy đủ nhất)",
-        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "instruction": "Chọn các đáp án đúng",
         "options": [
           "A. Sự phát triển mạnh của phong trào yêu nước theo khuynh hướng vô sản",
           "B. Cuộc đấu tranh dân tộc và giai cấp quyết liệt của nhân dân Việt Nam",
@@ -637,9 +637,9 @@
         "q_num": 30,
         "is_thuong_xuyen": false,
         "test_group": null,
-        "type": "single_choice",
+        "type": "multiple_choice",
         "question": "Chọn đáp án đúng và đầy đủ nhất cho câu hỏi: Đảng lãnh đạo cách mạng giải phóng dân tộc, xây dựng và phát triển đất nước bằng gì?",
-        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "instruction": "Chọn các đáp án đúng",
         "options": [
           "A. Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội",
           "B. Chính sách cụ thể đặt ra trong từng thời kỳ lịch sử",
@@ -820,17 +820,13 @@
         "options": [
           "A. Thể hiện sự chuẩn bị tích cực, sáng tạo, bản lĩnh của lãnh tụ Nguyễn Ái Quốc",
           "B. Thế hiện vai trò lãnh đạo của Quốc tế cộng sản",
-          "C. Là kết quả của sự vận động, phát triển và thống nhất của phong trào cách mạng trong cả",
-          "D. nước",
-          "D. Sự đoàn kết, nhất trí của những chiến sĩ cách mạng tiên phong vì lợi ích của giai cấp và",
-          "?. dân tộc"
+          "C. Là kết quả của sự vận động, phát triển và thống nhất của phong trào cách mạng trong cả nước",
+          "D. Sự đoàn kết, nhất trí của những chiến sĩ cách mạng tiên phong vì lợi ích của giai cấp và dân tộc"
         ],
         "correct_answers": [
           0,
           2,
-          3,
-          4,
-          5
+          3
         ]
       },
       {
@@ -841,14 +837,21 @@
         "q_num": 39,
         "is_thuong_xuyen": false,
         "test_group": null,
-        "type": "single_choice",
+        "type": "drag_drop_match",
         "question": "Điền từ còn thiếu vào chỗ trống:",
-        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
-        "options": [
-          "A. đế quốc Mỹ chủ nghĩa tư bản thực dân Pháp chủ nghĩa đế quốc"
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "Nhiệm vụ chủ yếu, trước mắt của cách mạng Việt Nam được xác định trong cương lĩnh chính trị tháng 2/1930 là: \"Đánh đổ ... và bọn phong kiến, làm cho nước Nam được hoàn toàn độc lập\"",
+            "right": "đế quốc chủ nghĩa Pháp"
+          }
         ],
-        "correct_answers": [
-          0
+        "options_pool": [
+          "đế quốc chủ nghĩa Pháp",
+          "đế quốc Mỹ",
+          "chủ nghĩa tư bản",
+          "thực dân Pháp",
+          "chủ nghĩa đế quốc"
         ]
       },
       {
@@ -859,12 +862,32 @@
         "q_num": 40,
         "is_thuong_xuyen": false,
         "test_group": null,
-        "type": "single_choice",
+        "type": "drag_drop_match",
         "question": "Kéo thả đáp án vào các ô tương ứng để làm rõ nội dung của Cương lĩnh chính trị tháng 2/1930:",
-        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
-        "options": [],
-        "correct_answers": [
-          0
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "Lãnh đạo cách mạng",
+            "right": "“Đảng là đội tiên phong của giai cấp vô sản, phải thu phục cho được đại bộ phận của giai cấp mình.”"
+          },
+          {
+            "left": "Nhiệm vụ chủ yếu trước mắt của cách mạng",
+            "right": "“Đánh đổ đế quốc chủ nghĩa Pháp và bọn phong kiến, làm cho nước Nam được hoàn toàn độc lập.”"
+          },
+          {
+            "left": "Đường lối chiến lược",
+            "right": "“Chủ trương làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản.”"
+          },
+          {
+            "left": "Lực lượng cách mạng",
+            "right": "“Phải thu phục cho được đại bộ phận giai cấp mình, phải thu phục cho được đại bộ phận dân cày.”"
+          }
+        ],
+        "options_pool": [
+          "“Đảng là đội tiên phong của giai cấp vô sản, phải thu phục cho được đại bộ phận của giai cấp mình.”",
+          "“Đánh đổ đế quốc chủ nghĩa Pháp và bọn phong kiến, làm cho nước Nam được hoàn toàn độc lập.”",
+          "“Chủ trương làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản.”",
+          "“Phải thu phục cho được đại bộ phận giai cấp mình, phải thu phục cho được đại bộ phận dân cày.”"
         ]
       },
       {
@@ -898,17 +921,16 @@
         "test_group": null,
         "type": "multiple_choice",
         "question": "Trong Hội nghị thành lập Đảng tháng 2/1930, thành phần tham dự Hội nghị gồm: (Chọn 2 đáp án đúng)",
-        "instruction": "Chọn các đáp án đúng",
+        "instruction": "Sinh viên chọn 2 phương án đúng nhất",
         "options": [
-          "A. Sinh viên chọn 2 phương án đúng nhất",
           "A. 2 đại biểu của Đông Dương Cộng sản Đảng",
           "B. 2 đại biểu của An Nam Cộng sản Đảng, 2 đại biểu của Quốc tế Cộng sản",
           "C. 2 đại biểu của An Nam Cộng sản Đảng, 1 đại biểu của Quốc tế Cộng sản",
           "D. 3 đại biểu của Đông Dương Cộng sản Đảng"
         ],
         "correct_answers": [
-          1,
-          3
+          0,
+          2
         ]
       },
       {
@@ -919,16 +941,20 @@
         "q_num": 43,
         "is_thuong_xuyen": false,
         "test_group": null,
-        "type": "single_choice",
+        "type": "drag_drop_match",
         "question": "Điền từ còn thiếu vào chỗ trống để hoàn thiện nhận định sau:",
-        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
-        "options": [
-          "A. Chủ nghĩa yêu nước",
-          "B. Chủ nghĩa dân tộc",
-          "C. Liên minh công nông trí thức"
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "“____ kết hợp với phong trào công nhân và phong trào yêu nước đã dẫn tới việc thành lập Đảng” (Hồ Chí Minh toàn tập, sđd, T12, Tr 406)",
+            "right": "Chủ nghĩa Mác- Lênin"
+          }
         ],
-        "correct_answers": [
-          0
+        "options_pool": [
+          "Chủ nghĩa Mác- Lênin",
+          "Chủ nghĩa yêu nước",
+          "Chủ nghĩa dân tộc",
+          "Liên minh công nông trí thức"
         ]
       },
       {
@@ -941,18 +967,17 @@
         "test_group": null,
         "type": "multiple_choice",
         "question": "Ý nghĩa sự ra đời của Đảng Cộng sản Việt Nam là (chọn 3 đáp án SAI)",
-        "instruction": "Chọn các đáp án đúng",
+        "instruction": "Sinh viên chọn 3 phương án đúng nhất",
         "options": [
-          "A. Sinh viên chọn 3 phương án đúng nhất",
           "A. Đánh dấu sự trưởng thành của giai cấp công nhân sang giai đoạn tự phát",
           "B. Chấm dứt sự khủng hoảng về đường lối cứu nước",
           "C. Dẫn tới sự ra đời của nước Việt Nam dân chủ Cộng hòa",
           "D. Cách mạng Việt Nam trở thành một bộ phận khăng khít của cách mạng tư sản thế giới"
         ],
         "correct_answers": [
-          1,
-          3,
-          4
+          0,
+          2,
+          3
         ]
       },
       {
@@ -963,17 +988,21 @@
         "q_num": 45,
         "is_thuong_xuyen": false,
         "test_group": null,
-        "type": "single_choice",
+        "type": "drag_drop_match",
         "question": "Điền từ còn thiếu vào chỗ trống để hoàn thiện nhận định sau:",
-        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
-        "options": [
-          "A. trí thức",
-          "B. công nhân",
-          "C. tư sản",
-          "D. nông dân"
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "“Đảng là đội tiên phong của ____ giai cấp phải thu phục cho được đại bộ phận giai cấp mình, phải làm cho giai cấp mình lãnh đạo được dân chúng” (Đảng Cộng sản Việt Nam: Văn kiện Đảng toàn tập, sđd, T2, Tr4)",
+            "right": "vô sản"
+          }
         ],
-        "correct_answers": [
-          0
+        "options_pool": [
+          "vô sản",
+          "trí thức",
+          "công nhân",
+          "tư sản",
+          "nông dân"
         ]
       }
     ]
