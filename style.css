@@ -2698,103 +2698,20 @@ input:checked + .slider:before { transform: translateX(18px); }
     padding: 0.85rem 0.75rem calc(5.2rem + env(safe-area-inset-bottom, 0px));
   }
 
-  /* --- CONTROL TOOLBAR & MOBILE SMART NAVIGATION --- */
-  /* Ẩn hoàn toàn 2 thanh cuộn ngang (Môn học & Bài học) trên điện thoại */
-  .subject-bar-container {
-    display: none !important;
-  }
-
-  .lesson-tabs {
-    display: none !important;
-  }
-
-  /* Hiển thị Bộ chọn 2 cột thông minh (Không cần kéo ngang) */
-  .mobile-nav-selector {
-    display: grid !important;
-    grid-template-columns: 1fr 1fr;
-    gap: 0.65rem;
-    margin: 0.25rem 0 0.85rem 0;
-    width: 100%;
+  /* --- UNIFIED NAVIGATION & TOOLBAR (MOBILE) --- */
+  .app-nav-selector {
+    gap: 0.55rem;
+    margin: 0.35rem 0 0.85rem 0;
   }
 
   .nav-select-card {
-    background: var(--bg-card);
-    border: 1.5px solid var(--border-color);
-    border-radius: var(--radius-lg);
     padding: 0.5rem 0.75rem;
-    display: flex;
-    flex-direction: column;
-    box-shadow: var(--shadow-sm);
-    position: relative;
-    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
   }
 
-  .nav-select-card:focus-within {
-    border-color: var(--primary);
-    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.18);
-  }
-
-  .select-card-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 0.15rem;
-  }
-
-  .select-card-label {
-    font-size: 0.68rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: var(--text-muted);
-  }
-
-  .select-card-input-wrapper {
-    position: relative;
-    display: flex;
-    align-items: center;
-    width: 100%;
-  }
-
-  .nav-mobile-select {
-    width: 100%;
-    background: transparent;
-    border: none;
-    outline: none;
+  .nav-app-select {
     font-size: 0.88rem;
-    font-weight: 700;
-    color: var(--text-primary);
-    padding-right: 1.35rem;
-    cursor: pointer;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    overflow: hidden;
-    appearance: none;
-    -webkit-appearance: none;
     height: 30px;
     line-height: 30px;
-    font-family: inherit;
-  }
-
-  .nav-mobile-select option {
-    background-color: #ffffff;
-    color: #0f172a;
-    font-weight: 600;
-    padding: 8px 12px;
-  }
-
-  [data-theme="dark"] .nav-mobile-select option {
-    background-color: #131b2e;
-    color: #f8fafc;
-  }
-
-  .select-chevron {
-    position: absolute;
-    right: 0;
-    pointer-events: none;
-    font-size: 0.8rem;
-    color: var(--primary);
-    font-weight: 800;
   }
 
   .control-toolbar {
@@ -3362,102 +3279,116 @@ input:checked + .slider:before { transform: translateX(18px); }
   }
 }
 
-/* ================= MOBILE DUAL SELECTOR (HIDDEN ON DESKTOP) ================= */
-.mobile-nav-selector {
-  display: none;
-}
-
-/* ================= SUBJECT SELECTOR BAR (MULTI-SUBJECT BANK) ================= */
-.subject-bar-container {
+/* ================= UNIFIED SUBJECT & LESSON SELECTOR (ĐỒNG NHẤT LAPTOP & MOBILE) ================= */
+.app-nav-selector {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 0.85rem auto 1.15rem auto;
   max-width: 1200px;
-  margin: 0.75rem auto 0.35rem auto;
-  padding: 0 1rem;
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  flex-wrap: nowrap;
-  overflow-x: auto;
-  scrollbar-width: none;
-  -webkit-overflow-scrolling: touch;
+  width: 100%;
+  box-sizing: border-box;
 }
 
-.subject-bar-container::-webkit-scrollbar {
-  display: none;
-}
-
-.subject-bar-label {
-  font-size: 0.88rem;
-  font-weight: 700;
-  color: var(--text-secondary);
-  display: flex;
-  align-items: center;
-  gap: 0.35rem;
-  flex-shrink: 0;
-  white-space: nowrap;
-}
-
-.subject-chips {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  flex-wrap: nowrap;
-  flex: 1;
-  overflow-x: auto;
-  scrollbar-width: none;
-  -webkit-overflow-scrolling: touch;
-  padding: 3px 2px;
-}
-
-.subject-chips::-webkit-scrollbar {
-  display: none;
-}
-
-.subject-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  padding: 0.4rem 0.8rem;
-  border-radius: 9999px;
-  border: 1.5px solid var(--border-color);
+.nav-select-card {
   background: var(--bg-card);
-  color: var(--text-secondary);
-  font-size: 0.84rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 0.65rem 1.15rem;
+  display: flex;
+  flex-direction: column;
   box-shadow: var(--shadow-sm);
-  flex-shrink: 0;
-  white-space: nowrap;
+  position: relative;
+  transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+  box-sizing: border-box;
 }
 
-.subject-chip:hover {
+.nav-select-card:hover {
   border-color: var(--primary);
-  color: var(--text-primary);
-  transform: translateY(-1px);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
 }
 
-.subject-chip.active {
-  background: linear-gradient(135deg, var(--primary), #6366f1);
-  color: white;
-  border-color: transparent;
-  box-shadow: 0 4px 12px rgba(79, 70, 229, 0.35);
+.nav-select-card:focus-within {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-glow);
 }
 
-.subject-chip .chip-icon {
-  font-size: 1.05rem;
+.select-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.25rem;
 }
 
-.subject-chip .chip-badge {
+.select-card-label {
   font-size: 0.72rem;
-  padding: 0.15rem 0.45rem;
-  border-radius: 9999px;
-  background: rgba(0, 0, 0, 0.08);
-  font-weight: 700;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
 }
 
-.subject-chip.active .chip-badge {
-  background: rgba(255, 255, 255, 0.25);
-  color: white;
+.select-card-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  background: var(--primary-bg);
+  color: var(--primary);
+  padding: 0.1rem 0.55rem;
+  border-radius: var(--radius-full);
+}
+
+.select-card-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.nav-app-select {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  padding-right: 1.5rem;
+  cursor: pointer;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  appearance: none;
+  -webkit-appearance: none;
+  height: 34px;
+  line-height: 34px;
+  font-family: inherit;
+  color-scheme: light;
+}
+
+[data-theme="dark"] .nav-app-select {
+  color-scheme: dark;
+}
+
+.nav-app-select option {
+  background-color: #ffffff;
+  color: #0f172a;
+  font-weight: 600;
+  padding: 10px 14px;
+}
+
+[data-theme="dark"] .nav-app-select option {
+  background-color: #131b2e;
+  color: #f8fafc;
+}
+
+.select-chevron {
+  position: absolute;
+  right: 0;
+  pointer-events: none;
+  font-size: 0.85rem;
+  color: var(--primary);
+  font-weight: 800;
 }
 
 /* ================= LEADERBOARD CLOUD STATUS & PERSONAL RANK BANNER ================= */

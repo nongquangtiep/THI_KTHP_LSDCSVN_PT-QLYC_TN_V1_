@@ -366,18 +366,24 @@ function updateLessonTabsUI() {
   document.querySelectorAll('#lesson-tabs .tab-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.lesson === currentLesson);
   });
-  updateMobileSelectors();
+  updateAppSelectors();
 }
 
-function updateMobileSelectors() {
-  const mobSubSelect = document.getElementById('mobile-subject-select');
-  const mobLessonSelect = document.getElementById('mobile-lesson-select');
+function updateAppSelectors() {
+  const mainSubSelect = document.getElementById('main-subject-select') || document.getElementById('mobile-subject-select');
+  const mainLessonSelect = document.getElementById('main-lesson-select') || document.getElementById('mobile-lesson-select');
+  const subBadge = document.getElementById('unified-subject-badge');
+  const lessonBadge = document.getElementById('unified-lesson-badge');
 
-  if (mobSubSelect) {
-    mobSubSelect.value = currentSubject;
+  if (mainSubSelect) {
+    mainSubSelect.value = currentSubject;
   }
 
-  if (mobLessonSelect) {
+  if (subBadge) {
+    subBadge.textContent = `${allQuestions.length} câu`;
+  }
+
+  if (mainLessonSelect) {
     let lessonOptionsHtml = `<option value="all">Tất cả bài (${allQuestions.length} câu)</option>`;
     if (window.SUBJECTS_DATABASE && window.SUBJECTS_DATABASE[currentSubject]) {
       const sub = window.SUBJECTS_DATABASE[currentSubject];
@@ -392,8 +398,17 @@ function updateMobileSelectors() {
         lessonOptionsHtml += `<option value="${i}">Bài ${i} (${count} câu)</option>`;
       }
     }
-    mobLessonSelect.innerHTML = lessonOptionsHtml;
-    mobLessonSelect.value = currentLesson;
+    mainLessonSelect.innerHTML = lessonOptionsHtml;
+    mainLessonSelect.value = currentLesson;
+  }
+
+  if (lessonBadge) {
+    if (currentLesson === 'all') {
+      lessonBadge.textContent = `Tất cả (${allQuestions.length})`;
+    } else {
+      const selectedCount = allQuestions.filter(q => String(q.lesson_num) === String(currentLesson) || String(q.lesson) === String(currentLesson)).length;
+      lessonBadge.textContent = `Bài ${currentLesson} (${selectedCount})`;
+    }
   }
 }
 
@@ -413,7 +428,7 @@ function updateLessonTabCounts() {
   if (countTxEl) {
     countTxEl.textContent = allQuestions.filter(q => q.is_thuong_xuyen).length;
   }
-  updateMobileSelectors();
+  updateAppSelectors();
 }
 
 // ================= THEME =================
@@ -2719,31 +2734,24 @@ function goToPrevQuestion() {
 
 // ================= EVENT LISTENERS =================
 function initEventListeners() {
-  // Mobile Smart Navigation Selectors
-  const mobSubSelect = document.getElementById('mobile-subject-select');
-  if (mobSubSelect) {
-    mobSubSelect.addEventListener('change', (e) => {
+  // Unified Subject Selector (Đồng nhất cả Laptop & Mobile)
+  const mainSubSelect = document.getElementById('main-subject-select') || document.getElementById('mobile-subject-select');
+  if (mainSubSelect) {
+    mainSubSelect.addEventListener('change', (e) => {
       switchSubject(e.target.value);
     });
   }
 
-  const mobLessonSelect = document.getElementById('mobile-lesson-select');
-  if (mobLessonSelect) {
-    mobLessonSelect.addEventListener('change', (e) => {
+  // Unified Lesson Selector (Đồng nhất cả Laptop & Mobile)
+  const mainLessonSelect = document.getElementById('main-lesson-select') || document.getElementById('mobile-lesson-select');
+  if (mainLessonSelect) {
+    mainLessonSelect.addEventListener('change', (e) => {
       currentLesson = e.target.value;
       localStorage.setItem('cnx_current_lesson', currentLesson);
-      updateLessonTabsUI();
+      updateAppSelectors();
       applyFiltersAndReset(0);
     });
   }
-
-  // Subject Chips (Desktop)
-  document.querySelectorAll('#subject-chips .subject-chip').forEach(chip => {
-    chip.addEventListener('click', () => {
-      const sub = chip.dataset.subject;
-      switchSubject(sub);
-    });
-  });
 
   // Theme Toggle
   document.getElementById('theme-toggle')?.addEventListener('click', toggleTheme);

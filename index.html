@@ -12,7 +12,7 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <link rel="stylesheet" href="style.css?v=304">
+  <link rel="stylesheet" href="style.css?v=305">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
 </head>
 <body>
@@ -108,18 +108,19 @@
 
   <!-- Main Container -->
   <main class="app-container">
-    <!-- Mobile Smart Navigation: 2 Dropdown Cards side-by-side (Thay thế vuốt ngang trên điện thoại) -->
-    <div class="mobile-nav-selector" id="mobile-nav-selector">
+    <!-- Unified Subject & Lesson Selector (Đồng nhất 100% trên cả Laptop & Điện thoại) -->
+    <div class="app-nav-selector" id="app-nav-selector">
       <div class="nav-select-card">
         <div class="select-card-header">
           <span class="select-card-label">📚 Môn học</span>
+          <span class="select-card-badge" id="unified-subject-badge">45 câu</span>
         </div>
         <div class="select-card-input-wrapper">
-          <select id="mobile-subject-select" class="nav-mobile-select" aria-label="Chọn môn học">
+          <select id="main-subject-select" class="nav-app-select" aria-label="Chọn môn học">
             <option value="lich_su_dang">🏛️ Lịch sử ĐCSVN (45 câu)</option>
-            <option value="mang_lan">🌐 Công nghệ mạng LAN (Chờ đề)</option>
-            <option value="phan_tan">⚙️ Ứng dụng phân tán (Chờ đề)</option>
-            <option value="ql_yeu_cau">📊 PT & Quản lý yêu cầu (Chờ đề)</option>
+            <option value="mang_lan">🌐 Công nghệ mạng LAN (Chờ nạp đề)</option>
+            <option value="phan_tan">⚙️ Ứng dụng phân tán (Chờ nạp đề)</option>
+            <option value="ql_yeu_cau">📊 PT & Quản lý yêu cầu (Chờ nạp đề)</option>
           </select>
           <span class="select-chevron">▾</span>
         </div>
@@ -128,9 +129,10 @@
       <div class="nav-select-card">
         <div class="select-card-header">
           <span class="select-card-label">📑 Bài tập</span>
+          <span class="select-card-badge" id="unified-lesson-badge">Đang chọn</span>
         </div>
         <div class="select-card-input-wrapper">
-          <select id="mobile-lesson-select" class="nav-mobile-select" aria-label="Chọn bài tập">
+          <select id="main-lesson-select" class="nav-app-select" aria-label="Chọn bài tập">
             <option value="all">Tất cả bài (45 câu)</option>
             <option value="1" selected>Bài 1 (45 câu)</option>
           </select>
@@ -139,61 +141,9 @@
       </div>
     </div>
 
-    <!-- Subject Bar: Chọn Môn Học Trong Ngân Hàng Đề (Dành cho Laptop / Màn hình lớn) -->
-    <div class="subject-bar-container">
-      <div class="subject-bar-label">
-        <span>📚 Môn học:</span>
-      </div>
-      <div class="subject-chips" id="subject-chips">
-        <button class="subject-chip active" data-subject="lich_su_dang">
-          <span class="chip-icon">🏛️</span>
-          <span class="chip-name">Lịch sử ĐCSVN</span>
-          <span class="chip-badge" id="badge-sub-lsd">45 câu</span>
-        </button>
-        <button class="subject-chip" data-subject="mang_lan">
-          <span class="chip-icon">🌐</span>
-          <span class="chip-name">Công nghệ mạng LAN</span>
-          <span class="chip-badge" id="badge-sub-lan">Chờ nạp đề</span>
-        </button>
-        <button class="subject-chip" data-subject="phan_tan">
-          <span class="chip-icon">⚙️</span>
-          <span class="chip-name">Ứng dụng phân tán</span>
-          <span class="chip-badge" id="badge-sub-pt">Chờ nạp đề</span>
-        </button>
-        <button class="subject-chip" data-subject="ql_yeu_cau">
-          <span class="chip-icon">📊</span>
-          <span class="chip-name">PT & Quản lý yêu cầu</span>
-          <span class="chip-badge" id="badge-sub-yc">Chờ nạp đề</span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Toolbar: Lesson Tabs & Filters -->
+    <!-- Toolbar: Filters & Toggles -->
     <div class="control-toolbar">
-      <!-- Lesson Tabs -->
-      <div class="lesson-tabs" id="lesson-tabs">
-        <button class="tab-btn active" data-lesson="all">
-          Tất cả <span class="tab-count" id="count-all">30</span>
-        </button>
-        <button class="tab-btn" data-lesson="1">
-          Bài 1 <span class="tab-count" id="count-b1">30</span>
-        </button>
-        <button class="tab-btn" data-lesson="2">
-          Bài 2 <span class="tab-count" id="count-b2">0</span>
-        </button>
-        <button class="tab-btn" data-lesson="3">
-          Bài 3 <span class="tab-count" id="count-b3">0</span>
-        </button>
-        <button class="tab-btn" data-lesson="4">
-          Bài 4 <span class="tab-count" id="count-b4">0</span>
-        </button>
-        <button class="tab-btn" data-lesson="5">
-          Bài 5 <span class="tab-count" id="count-b5">0</span>
-        </button>
-        <button class="tab-btn" data-lesson="6">
-          Bài 6 <span class="tab-count" id="count-b6">0</span>
-        </button>
-      </div>
+      <!-- Filter Sub Row -->
 
       <!-- Filter Sub Row -->
       <div class="toolbar-sub-row">
