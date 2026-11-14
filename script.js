@@ -8,6 +8,9 @@ let allQuestions = [];
 let activeQuestions = [];
 let currentIndex = 0;
 
+let currentSubject = localStorage.getItem('cnx_current_subject') || 'lich_su_dang';
+let currentLeaderboardUnsubscribe = null;
+
 // Answer states per question: { [qid]: { isAnswered: bool, isCorrect: bool, userSelection: any } }
 let questionStates = {};
 
@@ -181,10 +184,26 @@ document.addEventListener('DOMContentLoaded', async () => {
   restoreSavedPreferences();
   await loadQuestionsData();
   initEventListeners();
-  applyFiltersAndReset(0);
+
+  if (allQuestions.length === 0 && window.SUBJECTS_DATABASE && window.SUBJECTS_DATABASE[currentSubject]) {
+    renderEmptySubjectArena(window.SUBJECTS_DATABASE[currentSubject]);
+  } else {
+    applyFiltersAndReset(0);
+  }
+
+  // Khởi tạo phiên làm bài realtime nếu có kết nối
+  initOrUpdateRealtimeSession();
 });
 
 function restoreSavedPreferences() {
+  const savedSubject = localStorage.getItem('cnx_current_subject');
+  if (savedSubject && window.SUBJECTS_DATABASE && window.SUBJECTS_DATABASE[savedSubject]) {
+    currentSubject = savedSubject;
+  }
+  document.querySelectorAll('#subject-chips .subject-chip').forEach(chip => {
+    chip.classList.toggle('active', chip.dataset.subject === currentSubject);
+  });
+
   const savedLesson = localStorage.getItem('cnx_current_lesson');
   if (savedLesson) {
     currentLesson = savedLesson;
@@ -206,9 +225,13 @@ function restoreSavedPreferences() {
   if (shuffleOptEl) shuffleOptEl.checked = isShuffleOptions;
 }
 
-// Load questions from window.QUIZ_QUESTIONS or fetch questions.json
+// Load questions from window.SUBJECTS_DATABASE or window.QUIZ_QUESTIONS or fetch
 async function loadQuestionsData() {
-  if (window.QUIZ_QUESTIONS && Array.isArray(window.QUIZ_QUESTIONS) && window.QUIZ_QUESTIONS.length > 0) {
+  if (window.SUBJECTS_DATABASE && window.SUBJECTS_DATABASE[currentSubject]) {
+    const subObj = window.SUBJECTS_DATABASE[currentSubject];
+    allQuestions = subObj.questions || [];
+    updateSubjectUI(subObj);
+  } else if (window.QUIZ_QUESTIONS && Array.isArray(window.QUIZ_QUESTIONS) && window.QUIZ_QUESTIONS.length > 0) {
     allQuestions = window.QUIZ_QUESTIONS;
   } else {
     try {
@@ -220,6 +243,129 @@ async function loadQuestionsData() {
     }
   }
   updateLessonTabCounts();
+}
+
+function switchSubject(subjectId) {
+  if (!window.SUBJECTS_DATABASE || !window.SUBJECTS_DATABASE[subjectId]) return;
+  currentSubject = subjectId;
+  localStorage.setItem('cnx_current_subject', subjectId);
+
+  document.querySelectorAll('#subject-chips .subject-chip').forEach(chip => {
+    chip.classList.toggle('active', chip.dataset.subject === subjectId);
+  });
+
+  const subObj = window.SUBJECTS_DATABASE[subjectId];
+  allQuestions = subObj.questions || [];
+  updateSubjectUI(subObj);
+
+  currentLesson = 'all';
+  updateLessonTabsUI();
+
+  // Reset quiz states
+  score = 0;
+  streak = 0;
+  maxStreak = 0;
+  questionStates = {};
+  updateScoreAndStreakUI();
+
+  const summaryScreen = document.getElementById('summary-screen');
+  if (summaryScreen) summaryScreen.style.display = 'none';
+
+  if (allQuestions.length === 0) {
+    renderEmptySubjectArena(subObj);
+  } else {
+    applyFiltersAndReset(0);
+  }
+
+  initOrUpdateRealtimeSession();
+}
+
+function updateSubjectUI(subObj) {
+  if (!subObj) return;
+
+  const titleEl = document.getElementById('brand-main-title');
+  if (titleEl) {
+    titleEl.innerHTML = `${escapeHtml(subObj.shortName || subObj.name)} <span style="color:var(--primary);">Quizizz</span> <span class="brand-badge" id="brand-total-badge">${allQuestions.length} Câu Chuẩn</span>`;
+  }
+  const subTitleEl = document.getElementById('brand-main-subtitle');
+  if (subTitleEl && subObj.description) {
+    subTitleEl.textContent = subObj.description;
+  }
+
+  // Cập nhật số lượng câu trên badge các môn
+  if (window.SUBJECTS_DATABASE) {
+    const badgeLsd = document.getElementById('badge-sub-lsd');
+    const badgeLan = document.getElementById('badge-sub-lan');
+    const badgePt = document.getElementById('badge-sub-pt');
+    const badgeYc = document.getElementById('badge-sub-yc');
+
+    if (badgeLsd && window.SUBJECTS_DATABASE['lich_su_dang']) {
+      badgeLsd.textContent = `${(window.SUBJECTS_DATABASE['lich_su_dang'].questions || []).length} câu`;
+    }
+    if (badgeLan && window.SUBJECTS_DATABASE['mang_lan']) {
+      const qLen = (window.SUBJECTS_DATABASE['mang_lan'].questions || []).length;
+      badgeLan.textContent = qLen > 0 ? `${qLen} câu` : 'Chờ nạp đề';
+    }
+    if (badgePt && window.SUBJECTS_DATABASE['phan_tan']) {
+      const qLen = (window.SUBJECTS_DATABASE['phan_tan'].questions || []).length;
+      badgePt.textContent = qLen > 0 ? `${qLen} câu` : 'Chờ nạp đề';
+    }
+    if (badgeYc && window.SUBJECTS_DATABASE['ql_yeu_cau']) {
+      const qLen = (window.SUBJECTS_DATABASE['ql_yeu_cau'].questions || []).length;
+      badgeYc.textContent = qLen > 0 ? `${qLen} câu` : 'Chờ nạp đề';
+    }
+  }
+}
+
+function renderEmptySubjectArena(subObj) {
+  const arena = document.getElementById('quizizz-arena');
+  const summaryScreen = document.getElementById('summary-screen');
+  if (summaryScreen) summaryScreen.style.display = 'none';
+  if (!arena) return;
+
+  arena.innerHTML = `
+    <div class="subject-empty-arena">
+      <div class="empty-arena-icon">${subObj.icon || '📚'}</div>
+      <div class="empty-arena-title">Môn: ${escapeHtml(subObj.name)}</div>
+      <div class="empty-arena-desc">
+        Hệ thống đã thiết kế sẵn sàng giao diện cho môn học này!
+        <br>Thư mục ngân hàng đề: <strong style="color:var(--primary);">${escapeHtml(subObj.folder)}</strong>
+      </div>
+      <div class="empty-arena-steps">
+        <strong>📋 Hướng dẫn nạp câu hỏi cho môn này:</strong>
+        <ol>
+          <li>Bạn chỉ cần gửi file tài liệu Word (<code>.docx</code>) hoặc nội dung câu hỏi trắc nghiệm (đáp án đúng bôi đỏ).</li>
+          <li>Lưu file vào thư mục: <code>Ngân Hàng Câu Hỏi\\${escapeHtml(subObj.folder)}\\</code></li>
+          <li>Chạy lệnh: <code>python import_bank.py</code> để nạp tự động vào giao diện làm bài!</li>
+        </ol>
+      </div>
+      <div style="display:flex; justify-content:center; gap:0.75rem; flex-wrap:wrap;">
+        <button class="btn-action" onclick="switchSubject('lich_su_dang')" style="background:#4f46e5; color:white; border:none; padding:0.65rem 1.25rem; border-radius:10px; font-weight:700; cursor:pointer;">
+          🏛️ Làm thử môn Lịch sử ĐCSVN (45 câu chuẩn)
+        </button>
+        <a href="admin.html" target="_blank" class="btn-admin-link">
+          📊 Bảng giám sát học viên realtime (Admin)
+        </a>
+      </div>
+    </div>
+  `;
+}
+
+function initOrUpdateRealtimeSession() {
+  if (window.RealtimeSync && window.RealtimeSync.isReady()) {
+    window.RealtimeSync.startSession({
+      playerName: getPlayerName(),
+      subject: currentSubject,
+      lesson: currentLesson,
+      totalQuestions: (activeQuestions && activeQuestions.length) || (allQuestions && allQuestions.length) || 30
+    });
+  }
+}
+
+function updateLessonTabsUI() {
+  document.querySelectorAll('#lesson-tabs .tab-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.lesson === currentLesson);
+  });
 }
 
 function updateLessonTabCounts() {
@@ -547,6 +693,24 @@ function handleSingleChoiceAnswer(q, selectedIdx) {
   updateScoreboard();
   updateProgressUI();
   updateDrawerCell(q.id);
+  syncCurrentProgressRealtime(q, isCorrect, selectedIdx);
+}
+
+function syncCurrentProgressRealtime(q, isCorrect, selectedIdx) {
+  if (window.RealtimeSync && window.RealtimeSync.isReady()) {
+    const answeredCount = Object.values(questionStates).filter(s => s && s.isAnswered).length;
+    const correctCount = Object.values(questionStates).filter(s => s && s.isCorrect).length;
+    window.RealtimeSync.updateProgress({
+      currentQuestion: currentIndex + 1,
+      totalQuestions: activeQuestions.length,
+      score: score,
+      streak: streak,
+      maxStreak: maxStreak,
+      correctCount: correctCount,
+      wrongCount: answeredCount - correctCount,
+      lastAnswer: q ? { qNum: q.q_num, isCorrect: isCorrect, selectedIdx: selectedIdx } : null
+    });
+  }
 }
 
 // Handle Multi Choice Toggle
@@ -624,6 +788,7 @@ function handleMultiChoiceSubmit(q) {
   updateScoreboard();
   updateProgressUI();
   updateDrawerCell(q.id);
+  syncCurrentProgressRealtime(q, isCorrect, null);
 }
 
 // ================= TYPE 2: TRUE / FALSE =================
@@ -771,6 +936,7 @@ function handleTrueFalseSubmit(q) {
   updateScoreboard();
   updateProgressUI();
   updateDrawerCell(q.id);
+  syncCurrentProgressRealtime(q, isCorrect, null);
 }
 
 // ================= TYPE 3: DRAG & DROP MATCH =================
@@ -995,6 +1161,7 @@ function handleMatchSubmit(q) {
   updateScoreboard();
   updateProgressUI();
   updateDrawerCell(q.id);
+  syncCurrentProgressRealtime(q, isCorrect, null);
 }
 
 // ================= TYPE 4: DRAG & DROP CATEGORIZE (2 COLUMNS) =================
@@ -1314,6 +1481,7 @@ function handleCategorizeSubmit(q) {
   updateScoreboard();
   updateProgressUI();
   updateDrawerCell(q.id);
+  syncCurrentProgressRealtime(q, isCorrect, null);
 }
 
 // ================= SHOW PREVIOUSLY ANSWERED STATE =================
@@ -1513,12 +1681,16 @@ function showCompletionScreen() {
 
     // Save to Leaderboard
     const playerName = getPlayerName();
+    const myPid = (window.RealtimeSync && window.RealtimeSync.getPlayerId()) || localStorage.getItem('cnxhkh_player_id');
     const lbEntry = {
       id: 'lb_' + Date.now() + '_' + Math.floor(Math.random() * 1000),
+      playerId: myPid,
       playerName: playerName,
+      subject: currentSubject,
       score: score,
       percentage: percent,
       correctCount: correctCount,
+      wrongCount: total - correctCount,
       totalQuestions: total,
       maxStreak: maxStreak,
       lesson: currentLesson,
@@ -1529,6 +1701,18 @@ function showCompletionScreen() {
       timestamp: Date.now()
     };
     saveLeaderboardEntry(lbEntry);
+
+    // Báo cáo hoàn thành bài thi cho realtime tracker
+    if (window.RealtimeSync) {
+      window.RealtimeSync.finishSession({
+        finalScore: score,
+        score: score,
+        correctCount: correctCount,
+        wrongCount: total - correctCount,
+        percentage: percent,
+        totalQuestions: total
+      });
+    }
 
     // Announce Rank on Summary Screen
     const rank = getPlayerRankInLeaderboard(lbEntry.id, currentLesson);
@@ -2108,6 +2292,11 @@ function saveLeaderboardEntry(entry) {
       list.length = 100;
     }
     localStorage.setItem(LEADERBOARD_STORAGE_KEY, JSON.stringify(list));
+
+    // Đồng bộ tức thì lên đám mây Firebase Realtime Database đa thiết bị
+    if (window.RealtimeSync) {
+      window.RealtimeSync.saveLeaderboardScore(entry);
+    }
   } catch (e) {
     console.error('Lỗi khi lưu bảng xếp hạng:', e);
   }
@@ -2148,7 +2337,38 @@ function openLeaderboardModal() {
     currentLeaderboardScope = 'all';
   }
   updateLeaderboardScopeTabsUI();
-  renderLeaderboard();
+
+  // Kiểm tra trạng thái Online / Offline
+  const cloudStatusEl = document.getElementById('leaderboard-cloud-status');
+  const cloudIconEl = document.getElementById('cloud-status-icon');
+  const cloudTextEl = document.getElementById('cloud-status-text');
+
+  if (window.RealtimeSync && window.RealtimeSync.isConfigured()) {
+    if (cloudStatusEl) {
+      cloudStatusEl.className = 'leaderboard-cloud-status cloud-status-online';
+      if (cloudIconEl) cloudIconEl.textContent = '🟢';
+      if (cloudTextEl) cloudTextEl.textContent = 'Trực tuyến • Bảng xếp hạng đồng bộ toàn mạng (Realtime giữa các máy)';
+    }
+
+    // Đăng ký lắng nghe realtime từ Firebase
+    if (currentLeaderboardUnsubscribe) {
+      currentLeaderboardUnsubscribe();
+    }
+    currentLeaderboardUnsubscribe = window.RealtimeSync.subscribeLeaderboard(
+      currentSubject,
+      currentLeaderboardScope,
+      function(onlineEntries) {
+        renderLeaderboard(onlineEntries);
+      }
+    );
+  } else {
+    if (cloudStatusEl) {
+      cloudStatusEl.className = 'leaderboard-cloud-status cloud-status-offline';
+      if (cloudIconEl) cloudIconEl.textContent = '🟠';
+      if (cloudTextEl) cloudTextEl.textContent = 'Cục bộ • Chưa cấu hình Firebase (Xem file firebase-config.js để kích hoạt BXH Online đa thiết bị)';
+    }
+    renderLeaderboard();
+  }
 
   const overlay = document.getElementById('leaderboard-modal-overlay');
   if (overlay) {
@@ -2158,6 +2378,10 @@ function openLeaderboardModal() {
 }
 
 function closeLeaderboardModal() {
+  if (currentLeaderboardUnsubscribe) {
+    currentLeaderboardUnsubscribe();
+    currentLeaderboardUnsubscribe = null;
+  }
   const overlay = document.getElementById('leaderboard-modal-overlay');
   if (overlay) {
     overlay.classList.remove('active');
@@ -2171,19 +2395,52 @@ function updateLeaderboardScopeTabsUI() {
   });
 }
 
-function renderLeaderboard() {
+function renderLeaderboard(customEntries) {
   const podiumEl = document.getElementById('leaderboard-podium');
   const tableBodyEl = document.getElementById('ranking-table-body');
   const tableWrapperEl = document.getElementById('ranking-table-wrapper');
   const emptyStateEl = document.getElementById('leaderboard-empty-state');
+  const myRankBanner = document.getElementById('my-rank-banner');
+  const myRankBadge = document.getElementById('my-rank-badge');
+  const myRankTitle = document.getElementById('my-rank-title');
+  const myRankDetails = document.getElementById('my-rank-details');
+
   if (!podiumEl || !tableBodyEl) return;
 
-  const allEntries = getLeaderboardEntries();
+  let allEntries = customEntries;
+  if (!allEntries || !Array.isArray(allEntries)) {
+    allEntries = getLeaderboardEntries();
+  }
+
   let filtered = currentLeaderboardScope === 'all' 
     ? allEntries 
-    : allEntries.filter(e => e.lesson === currentLeaderboardScope);
+    : allEntries.filter(e => String(e.lesson) === String(currentLeaderboardScope) || e.lesson === 'all');
 
   filtered.sort((a, b) => (b.score - a.score) || (b.percentage - a.percentage) || ((b.maxStreak || 0) - (a.maxStreak || 0)));
+
+  // Nhận diện người chơi hiện tại trên thiết bị này
+  const myPid = (window.RealtimeSync && window.RealtimeSync.getPlayerId()) || localStorage.getItem('cnxhkh_player_id');
+  const currentName = getPlayerName().toLowerCase().trim();
+
+  let myRankIndex = -1;
+  filtered.forEach((e, idx) => {
+    if ((e.playerId && e.playerId === myPid) || (e.playerName && e.playerName.toLowerCase().trim() === currentName)) {
+      e.isCurrentPlayer = true;
+      if (myRankIndex === -1) myRankIndex = idx;
+    }
+  });
+
+  // Hiển thị banner vị trí của bạn
+  if (myRankBanner && myRankIndex >= 0) {
+    const myEntry = filtered[myRankIndex];
+    const rankNum = myRankIndex + 1;
+    myRankBanner.style.display = 'flex';
+    if (myRankBadge) myRankBadge.textContent = `#${rankNum}`;
+    if (myRankTitle) myRankTitle.textContent = `Thứ hạng của bạn: Hạng #${rankNum} / ${filtered.length} học viên`;
+    if (myRankDetails) myRankDetails.textContent = `Điểm số: ${(myEntry.score || 0).toLocaleString()} • Độ chính xác: ${myEntry.percentage}% • Chuỗi đúng tối đa: 🔥 ${myEntry.maxStreak || 0}`;
+  } else if (myRankBanner) {
+    myRankBanner.style.display = 'none';
+  }
 
   if (filtered.length === 0) {
     podiumEl.innerHTML = '';
@@ -2432,6 +2689,14 @@ function goToPrevQuestion() {
 
 // ================= EVENT LISTENERS =================
 function initEventListeners() {
+  // Subject Chips
+  document.querySelectorAll('#subject-chips .subject-chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      const sub = chip.dataset.subject;
+      switchSubject(sub);
+    });
+  });
+
   // Theme Toggle
   document.getElementById('theme-toggle')?.addEventListener('click', toggleTheme);
 

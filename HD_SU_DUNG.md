@@ -1,61 +1,84 @@
-# HỆ THỐNG TRẮC NGHIỆM LỊCH SỬ ĐẢNG - BÀI 1 (PHONG CÁCH QUIZIZZ)
+# HỆ THỐNG TRẮC NGHIỆM ĐA MÔN HỌC & GIÁM SÁT REALTIME (PHONG CÁCH QUIZIZZ)
 
-Ứng dụng web ôn thi trắc nghiệm môn Lịch sử Đảng Cộng sản Việt Nam phong cách Quizizz với **toàn bộ 30 câu hỏi trắc nghiệm** được trích xuất tự động và chuẩn xác 100% từ tài liệu:
-- `Bài 1.docx` (30 câu trắc nghiệm 4 phương án A, B, C, D; đáp án bôi đỏ trong tài liệu là đáp án đúng).
-
----
-
-## ⚡ TÍNH NĂNG NỔI BẬT (PHONG CÁCH QUIZIZZ)
-
-1. **Chọn đáp án là biết ngay kết quả (Instant Feedback)**:
-   - Khi bấm vào đáp án A, B, C, D:
-     - **Nếu chọn ĐÚNG**: Thẻ lập tức sáng **Xanh lá (Emerald)** rực rỡ, phát âm thanh chúc mừng vui tai (chime), hiệu ứng pháo hoa giấy (confetti), tăng điểm số và tăng chuỗi đúng (**🔥 Streak**).
-     - **Nếu chọn SAI**: Thẻ bạn chọn rung nhẹ và chuyển sang **Đỏ**, đồng thời **Đáp án chuẩn đã được bôi đỏ trong tài liệu Word** sẽ lập tức phát sáng **Xanh lá** kèm nhãn `✓ CHÍNH XÁC` để bạn nhận biết và ghi nhớ ngay lập tức!
-   - Hiển thị thanh thông báo kết quả tức thì cùng nút **"Câu tiếp theo ➜"** (hoặc bấm phím **Space / Enter**).
-
-2. **Nhận diện chuẩn xác đáp án bôi đỏ trong tài liệu Word**:
-   - Tất cả 30 đáp án có định dạng màu chữ đỏ (`C:FF0000`, `RGB:255,0,0`) trong file Word gốc `Bài 1.docx` đã được script parser trích xuất chuẩn xác 100%.
-   - Mỗi câu gồm 4 phương án (A, B, C, D) với 1 đáp án đúng duy nhất.
-
-3. **Chế độ luyện tập & Xáo trộn thông minh (Tránh học vẹt)**:
-   - **🔀 Đảo câu hỏi (Shuffle Questions)**: Ngẫu nhiên hóa thứ tự xuất hiện của các câu hỏi (1 -> 30) trong bài làm.
-   - **🔀 Đảo đáp án (Shuffle Options A-B-C-D)**: Xáo trộn vị trí các phương án lựa chọn trong từng câu hỏi. Đáp án đúng bôi đỏ sẽ liên tục hoán đổi vị trí (khi là A, khi là C, B, D...), buộc người học phải đọc hiểu nội dung chứ không thể học vẹt nhớ vị trí.
-   - **Lưu tùy chọn (Persistent Memory)**: Tùy chọn đảo câu hỏi & đảo đáp án được bật mặc định và tự động lưu vào trình duyệt (localStorage).
-   - **Tự chuyển câu**: Tự động nhảy sang câu tiếp theo sau khi chọn đáp án đúng.
-   - **Xem lại câu sai**: Kết thúc bài thi có thể xem danh sách đối chiếu phương án bạn đã chọn với đáp án chuẩn bôi đỏ, hoặc bấm "Làm lại câu này" để ôn riêng các câu làm sai (đáp án tiếp tục được đảo mới).
-
-4. **Thanh tiến độ & Bảng điều hướng câu hỏi (Drawer Navigator)**:
-   - Theo dõi phần trăm hoàn thành bài luyện tập.
-   - Bảng danh sách câu hỏi 1 -> 30: Màu xanh cho câu làm đúng, màu đỏ cho câu làm sai, bấm vào số bất kỳ để nhảy ngay tới câu đó.
-
-5. **Phím tắt tiện lợi**:
-   - Bấm phím `1`, `2`, `3`, `4` hoặc `A`, `B`, `C`, `D` để chọn đáp án tương ứng.
-   - Bấm `Enter`, `Space` hoặc `Mũi tên phải (➜)` để chuyển sang câu tiếp theo.
-   - Bấm `Mũi tên trái (⬅)` để quay lại câu trước.
+Hệ thống trắc nghiệm tương tác phản hồi tức thì phong cách Quizizz tích hợp **Ngân Hàng Đề Đa Môn Học** và **Bảng Xếp Hạng Online Đồng Bộ Realtime Đa Thiết Bị**.
 
 ---
 
-## 🚀 HƯỚNG DẪN CHẠY TRANG WEB
+## ⚡ CÁC TÍNH NĂNG MỚI NỔI BẬT
 
-### Cách 1: Mở trực tiếp (Không cần cài đặt, nhanh nhất)
-1. Trong thư mục dự án, nhấp đúp vào file `run_app.bat` hoặc nhấp đúp trực tiếp vào file `index.html`.
-2. Trang web sẽ mở ra ngay trên trình duyệt mặc định.
+### 1. 🌐 Bảng Xếp Hạng Online Đồng Bộ Thời Gian Thực (Multi-Device Shared Leaderboard)
+- **Ai vào cũng thấy được vị trí của mình**: Khi bất kỳ học viên nào hoàn thành bài thi trên máy tính, điện thoại hay tablet của họ, kết quả lập tức được đồng bộ lên máy chủ đám mây (Firebase Realtime Database hoàn toàn miễn phí).
+- **Xem thứ hạng chung toàn mạng**: Mở Bảng xếp hạng (`🏆`), bạn sẽ thấy ngay danh sách thứ hạng của TẤT CẢ các học viên từ khắp các máy khác cùng tham gia.
+- **Tự động nhận diện thiết bị & Đánh dấu vị trí**:
+  - Tự động ghim banner nổi bật: **"🎯 Thứ hạng của bạn: Hạng #X / N học viên • Điểm: ... • Độ chính xác: ...%"**
+  - Đánh dấu nhãn **"Bạn"** và viền nổi bật tại vị trí của bạn trên Bục vinh danh Podium (🥇 🥈 🥉) hoặc trong Bảng điểm.
+  - Khi có học viên mới nộp bài, thứ hạng trên màn hình của tất cả mọi người sẽ tự động cập nhật ngay lập tức mà không cần bấm F5 tải lại trang.
 
-### Cách 2: Chạy qua Local Server
-Mở terminal / PowerShell tại thư mục này và gõ:
+### 2. 📚 Ngân Hàng Câu Hỏi Đa Môn Học (Question Bank)
+Hỗ trợ chọn và chuyển đổi nhanh giữa các môn học trong thư mục `Ngân Hàng Câu Hỏi`:
+1. 🏛️ **Lịch sử ĐCSVN**: Đã có sẵn 45 câu hỏi chuẩn trích xuất từ tài liệu Word gốc `Bài 1.docx` (đáp án bôi đỏ là đáp án đúng, hỗ trợ cả câu 1 đáp án và nhiều đáp án).
+2. 🌐 **Công nghệ mạng LAN**: Đã dựng sẵn giao diện & cấu trúc, sẵn sàng tiếp nhận đề.
+3. ⚙️ **Phát triển ứng dụng phân tán**: Đã dựng sẵn giao diện & cấu trúc, sẵn sàng tiếp nhận đề.
+4. 📊 **Phân tích và Quản lý yêu cầu**: Đã dựng sẵn giao diện & cấu trúc, sẵn sàng tiếp nhận đề.
+
+---
+
+## 📥 HƯỚNG DẪN CUNG CẤP & NẠP ĐỀ THI TỪ FILE WORD CHO CÁC MÔN
+
+Khi bạn có câu hỏi cho bất kỳ môn học nào:
+1. Mở thư mục `d:\Bài Kiểm Tra LMS\TN\Ngân Hàng Câu Hỏi\`
+2. Thả file tài liệu Word (`.docx`) vào thư mục môn học tương ứng:
+   - `Công nghệ mạng LAN\` (ví dụ: `Bài 1.docx`, `Chương 1.docx`,...)
+   - `Phát triển ứng dụng phân tán\`
+   - `Phân tích và Quản lý yêu cầu\`
+   - `Lịch sử ĐCSVN\`
+3. **Quy ước trong file Word**:
+   - Mỗi câu ghi rõ: `Câu 1: ...`, `Câu 2: ...`
+   - Các phương án ghi rõ: `A. ...`, `B. ...`, `C. ...`, `D. ...`
+   - **Đáp án đúng chỉ cần bôi màu đỏ** (hệ thống tự động phát hiện mã màu đỏ chính xác 100%).
+4. Chạy lệnh nạp tự động trong PowerShell / Terminal:
+   ```powershell
+   python import_bank.py
+   ```
+   Hệ thống sẽ tự động quét toàn bộ các thư mục con, trích xuất tất cả câu hỏi và cập nhật ngay lập tức lên web!
+
+---
+
+## ☁️ HƯỚNG DẪN 3 BƯỚC BẬT ĐỒNG BỘ BXH ONLINE (MIỄN PHÍ 100%)
+
+Để học viên ở các máy khác nhau (kể cả dùng điện thoại hoặc mạng ngoài) cùng thấy điểm của nhau trên BXH Online, bạn chỉ cần liên kết một dự án Firebase miễn phí (mất 2 phút):
+
+1. **Bước 1**: Truy cập [https://console.firebase.google.com](https://console.firebase.google.com) và đăng nhập tài khoản Google. Bấm **"Add project"** (Tạo dự án mới, đặt tên tùy ý, ví dụ `quiz-lms`).
+2. **Bước 2**:
+   - Ở thanh menu bên trái, vào **Build** -> chọn **Realtime Database**.
+   - Bấm nút **Create Database** -> Chọn vị trí (ví dụ `Singapore` hoặc `United States`) -> Chọn **Start in test mode** -> Bấm **Enable**.
+3. **Bước 3**:
+   - Bấm vào biểu tượng **Bánh răng cài đặt (Project settings)** ở góc trên bên trái.
+   - Tại mục **Your apps**, bấm vào biểu tượng Web (`</>`) để đăng ký ứng dụng Web.
+   - Copy đoạn mã `firebaseConfig = { apiKey: "...", ... }` và dán thay thế vào file `firebase-config.js` trong thư mục dự án.
+
+> **Ghi chú**: Nếu chưa cấu hình Firebase, hệ thống vẫn hoạt động 100% trơn tru ở chế độ **Cục bộ (Offline)**, điểm số sẽ lưu an toàn trong trình duyệt của máy hiện tại.
+
+---
+
+## 📊 BẢNG ĐIỀU KHIỂN GIÁM SÁT GIÁO VIÊN (ADMIN LIVE TRACKER)
+
+- Mở file `admin.html` trên trình duyệt (hoặc bấm vào biểu tượng `📊` trên thanh tiêu đề của trang chính).
+- **Mật khẩu đăng nhập mặc định**: `admin123` (có thể đổi trong `firebase-config.js`).
+- **Tính năng giám sát giáo viên**:
+  - **Live Tracker**: Xem trực tiếp danh sách học viên đang làm bài theo thời gian thực (đang ở câu số mấy, điểm hiện tại, số câu đúng/sai, chuỗi đúng).
+  - **Bảng Xếp Hạng Toàn Mạng**: Xếp thứ hạng từ cao xuống thấp của toàn bộ người thi.
+  - **Xuất báo cáo Excel / CSV**: Bấm nút `📥 Xuất Excel/CSV` để tải file tổng kết kết quả thi.
+
+---
+
+## 🚀 CÁCH KHỞI CHẠY TRANG WEB
+
+### Cách 1: Mở trực tiếp (Nhanh nhất)
+Nhấp đúp chuột vào file `run_app.bat` hoặc mở thẳng file `index.html`.
+
+### Cách 2: Chạy qua Local Web Server
 ```powershell
 python -m http.server 8080
 ```
 Sau đó truy cập: `http://localhost:8080` trên trình duyệt.
-
----
-
-## 📁 CẤU TRÚC CÁC FILE CHÍNH
-
-- `index.html`: Giao diện ứng dụng phong cách Quizizz.
-- `style.css`: Toàn bộ hiệu ứng, thiết kế thẻ Quizizz màu sắc, chế độ sáng/tối (Dark/Light Mode).
-- `script.js`: Toàn bộ logic tương tác, chấm điểm tức thì, âm thanh Web Audio, pháo hoa confetti, phím tắt.
-- `questions.json`: File dữ liệu 30 câu hỏi định dạng JSON.
-- `questions-data.js`: File dữ liệu 30 câu hỏi nhúng trực tiếp dạng JS (giúp web chạy mượt mà ngay cả khi mở file offline mà không bị lỗi CORS).
-- `build_dataset.py`: Script tự động trích xuất bộ câu hỏi từ file docx.
-- `run_app.bat`: Phím tắt mở nhanh trang web trên Windows.

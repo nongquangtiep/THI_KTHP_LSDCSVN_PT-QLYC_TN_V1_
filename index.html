@@ -54,7 +54,7 @@
       <div class="header-actions">
         <div class="header-actions-group">
           <!-- Leaderboard Button -->
-          <button class="icon-btn" id="leaderboard-toggle-btn" title="Bảng xếp hạng điểm số (Top cao thủ)">
+          <button class="icon-btn" id="leaderboard-toggle-btn" title="Bảng xếp hạng điểm số (Top cao thủ toàn mạng)">
             <span>🏆</span>
           </button>
 
@@ -62,6 +62,11 @@
           <button class="icon-btn" id="history-toggle-btn" title="Xem lịch sử làm bài">
             <span>🕒</span>
           </button>
+
+          <!-- Admin Live Tracker Link -->
+          <a href="admin.html" target="_blank" class="icon-btn" title="Trang giám sát thi trực tuyến (Giáo viên / Admin)" style="display:inline-flex; align-items:center; justify-content:center; text-decoration:none;">
+            <span>📊</span>
+          </a>
 
           <!-- Reload Quiz In-Place Button -->
           <button class="icon-btn" id="reload-page-btn" title="Làm mới bài tập hiện tại (Tải lại tại chỗ)">
@@ -103,6 +108,35 @@
 
   <!-- Main Container -->
   <main class="app-container">
+    <!-- Subject Bar: Chọn Môn Học Trong Ngân Hàng Đề -->
+    <div class="subject-bar-container">
+      <div class="subject-bar-label">
+        <span>📚 Môn học:</span>
+      </div>
+      <div class="subject-chips" id="subject-chips">
+        <button class="subject-chip active" data-subject="lich_su_dang">
+          <span class="chip-icon">🏛️</span>
+          <span class="chip-name">Lịch sử ĐCSVN</span>
+          <span class="chip-badge" id="badge-sub-lsd">45 câu</span>
+        </button>
+        <button class="subject-chip" data-subject="mang_lan">
+          <span class="chip-icon">🌐</span>
+          <span class="chip-name">Công nghệ mạng LAN</span>
+          <span class="chip-badge" id="badge-sub-lan">Chờ nạp đề</span>
+        </button>
+        <button class="subject-chip" data-subject="phan_tan">
+          <span class="chip-icon">⚙️</span>
+          <span class="chip-name">Ứng dụng phân tán</span>
+          <span class="chip-badge" id="badge-sub-pt">Chờ nạp đề</span>
+        </button>
+        <button class="subject-chip" data-subject="ql_yeu_cau">
+          <span class="chip-icon">📊</span>
+          <span class="chip-name">PT & Quản lý yêu cầu</span>
+          <span class="chip-badge" id="badge-sub-yc">Chờ nạp đề</span>
+        </button>
+      </div>
+    </div>
+
     <!-- Toolbar: Lesson Tabs & Filters -->
     <div class="control-toolbar">
       <!-- Lesson Tabs -->
@@ -338,10 +372,29 @@
           <span class="modal-icon">🏆</span>
           <div>
             <h2 class="modal-title">Bảng Xếp Hạng Điểm Số</h2>
-            <p class="modal-subtitle">Vinh danh thành tích cao nhất của các học viên</p>
+            <p class="modal-subtitle">Vinh danh thành tích cao nhất của các học viên toàn mạng</p>
           </div>
         </div>
         <button class="modal-close-btn" id="leaderboard-modal-close" title="Đóng">✕</button>
+      </div>
+
+      <!-- Cloud Realtime Sync Status Badge -->
+      <div style="padding: 0.6rem 1.75rem 0 1.75rem;">
+        <div class="leaderboard-cloud-status cloud-status-offline" id="leaderboard-cloud-status">
+          <span id="cloud-status-icon">☁️</span>
+          <span id="cloud-status-text">Đang kết nối Bảng xếp hạng Online...</span>
+        </div>
+      </div>
+
+      <!-- Highlight Banner: Vị Trí Của Bạn -->
+      <div class="my-rank-banner" id="my-rank-banner" style="display: none;">
+        <div class="my-rank-info">
+          <span class="my-rank-badge" id="my-rank-badge">#1</span>
+          <div>
+            <div style="font-weight: 800; font-size: 0.95rem;" id="my-rank-title">Thứ hạng của bạn</div>
+            <div class="my-rank-details" id="my-rank-details">Bạn đang dẫn đầu bảng xếp hạng!</div>
+          </div>
+        </div>
       </div>
 
       <!-- Player Profile & Scope Filter Strip -->
@@ -405,9 +458,15 @@
     </div>
   </div>
 
+  <!-- Firebase SDKs (Compat version for broad browser compatibility) -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+  <!-- Realtime Config & Sync -->
+  <script src="firebase-config.js?v=300"></script>
+  <script src="realtime-sync.js?v=300"></script>
   <!-- Data file loaded first for local file:// compatibility -->
-  <script src="questions-data.js?v=252.5"></script>
+  <script src="questions-data.js?v=300"></script>
   <!-- Application Logic -->
-  <script src="script.js?v=252.5"></script>
+  <script src="script.js?v=300"></script>
 </body>
 </html>
