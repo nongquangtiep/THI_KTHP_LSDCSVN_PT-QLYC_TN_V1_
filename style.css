@@ -6,6 +6,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap');
 
 :root {
+  color-scheme: light;
   /* Color Palette - Light Mode */
   --bg-primary: #f8fafc;
   --bg-secondary: #ffffff;
@@ -72,6 +73,7 @@
 }
 
 [data-theme="dark"] {
+  color-scheme: dark;
   --bg-primary: #0b0f19;
   --bg-secondary: #131b2e;
   --bg-tertiary: #1e293b;
@@ -514,6 +516,36 @@ button,
   font-family: inherit;
   cursor: pointer;
   outline: none;
+}
+
+/* Universal Select & Option Theme Styling (Đảm bảo độ tương phản cao, chống chữ trắng nền trắng) */
+select {
+  color-scheme: light;
+}
+
+[data-theme="dark"] select {
+  color-scheme: dark;
+}
+
+select option {
+  background-color: #ffffff;
+  color: #0f172a;
+  padding: 8px 12px;
+}
+
+[data-theme="dark"] select option {
+  background-color: #1e293b;
+  color: #f8fafc;
+}
+
+.custom-select option {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+[data-theme="dark"] .custom-select option {
+  background-color: #1e293b;
+  color: #f8fafc;
 }
 
 .toolbar-toggles {
@@ -2742,6 +2774,18 @@ input:checked + .slider:before { transform: translateX(18px); }
     height: 30px;
     line-height: 30px;
     font-family: inherit;
+  }
+
+  .nav-mobile-select option {
+    background-color: #ffffff;
+    color: #0f172a;
+    font-weight: 600;
+    padding: 8px 12px;
+  }
+
+  [data-theme="dark"] .nav-mobile-select option {
+    background-color: #131b2e;
+    color: #f8fafc;
   }
 
   .select-chevron {
