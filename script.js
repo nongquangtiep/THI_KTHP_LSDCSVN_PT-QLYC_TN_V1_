@@ -178,6 +178,73 @@ function animateConfetti() {
   }
 }
 
+// ================= MODERN TOAST NOTIFICATION SYSTEM =================
+function showToast(message, type = 'warning', title = null) {
+  let container = document.getElementById('toast-container');
+  if (!container) {
+    container = document.createElement('div');
+    container.id = 'toast-container';
+    container.className = 'toast-container';
+    document.body.appendChild(container);
+  }
+
+  const icons = {
+    warning: '⚠️',
+    error: '❌',
+    success: '🎉',
+    info: '💡'
+  };
+
+  const titles = {
+    warning: 'Nhắc nhở',
+    error: 'Lỗi',
+    success: 'Thành công',
+    info: 'Thông báo'
+  };
+
+  const toast = document.createElement('div');
+  toast.className = `app-toast toast-${type}`;
+  toast.innerHTML = `
+    <div class="toast-icon">${icons[type] || '💡'}</div>
+    <div class="toast-content">
+      <div class="toast-title">${title || titles[type] || 'Thông báo'}</div>
+      <div class="toast-msg">${escapeHtml(message)}</div>
+    </div>
+    <button class="toast-close" title="Đóng">&times;</button>
+  `;
+
+  let isClosed = false;
+  const closeToast = () => {
+    if (isClosed) return;
+    isClosed = true;
+    toast.classList.add('toast-hide');
+    setTimeout(() => {
+      if (toast.parentNode) toast.parentNode.removeChild(toast);
+    }, 260);
+  };
+
+  toast.querySelector('.toast-close').addEventListener('click', (e) => {
+    e.stopPropagation();
+    closeToast();
+  });
+
+  toast.addEventListener('click', closeToast);
+
+  container.appendChild(toast);
+
+  // Play gentle buzz for warning
+  if (type === 'warning' || type === 'error') {
+    playSound('wrong');
+  }
+
+  setTimeout(closeToast, 3500);
+}
+
+// Graceful fallback: Any legacy window.alert calls are automatically intercepted into modern Toast
+window.alert = function(msg) {
+  showToast(msg, 'warning', 'Nhắc nhở');
+};
+
 // ================= INITIALIZATION =================
 document.addEventListener('DOMContentLoaded', async () => {
   initTheme();
@@ -782,7 +849,7 @@ function handleMultiChoiceToggle(q, optIdx, btn) {
 function handleMultiChoiceSubmit(q) {
   if (questionStates[q.id]?.isAnswered) return;
   if (multiSelectionBuffer.length === 0) {
-    alert(`Vui lòng chọn các đáp án bạn cho là đúng.`);
+    showToast('Vui lòng chọn các đáp án bạn cho là đúng.', 'warning', 'Nhắc nhở');
     return;
   }
 
@@ -934,7 +1001,7 @@ function handleTrueFalseSubmit(q) {
   const answeredCount = Object.keys(userMap).length;
 
   if (answeredCount < q.items.length) {
-    alert(`Vui lòng chọn Đúng hoặc Sai cho tất cả ${q.items.length} phát biểu trước khi ấn kiểm tra! (Hiện đã chọn: ${answeredCount}/${q.items.length})`);
+    showToast(`Vui lòng chọn Đúng hoặc Sai cho tất cả ${q.items.length} phát biểu trước khi ấn kiểm tra! (Hiện đã chọn: ${answeredCount}/${q.items.length})`, 'warning', 'Nhắc nhở');
     return;
   }
 
@@ -1177,7 +1244,16 @@ function assignMatchOption(q, pairIdx, text, container) {
 function handleMatchSubmit(q) {
   const map = questionStates[q.id]?.userSelection || {};
   if (Object.keys(map).length < q.pairs.length) {
-    alert('Vui lòng ghép đầy đủ các vế câu hỏi trước khi kiểm tra.');
+    showToast('Vui lòng ghép đầy đủ các vế câu hỏi trước khi kiểm tra!', 'warning', 'Nhắc nhở');
+    
+    // Rung lắc & làm nổi bật các ô còn trống để thu hút sự chú ý
+    const unfilledSlots = document.querySelectorAll('.dnd-qz-slot:not(.filled)');
+    unfilledSlots.forEach(slot => {
+      slot.classList.remove('slot-highlight-missing');
+      void slot.offsetWidth; // trigger reflow
+      slot.classList.add('slot-highlight-missing');
+      setTimeout(() => slot.classList.remove('slot-highlight-missing'), 1200);
+    });
     return;
   }
 
@@ -1487,7 +1563,7 @@ function handleCategorizeSubmit(q) {
   const placedCount = Object.keys(map).length;
 
   if (placedCount < requiredItems.length) {
-    alert('Vui lòng phân loại các mục vào 2 cột trước khi kiểm tra (phương án gây nhiễu để nguyên ở ngoài).');
+    showToast('Vui lòng phân loại các mục vào 2 cột trước khi kiểm tra (phương án gây nhiễu để nguyên ở ngoài).', 'warning', 'Nhắc nhở');
     return;
   }
 
@@ -2127,7 +2203,7 @@ function saveHistoryEntry(entry) {
 function clearAllHistory() {
   const history = getHistoryList();
   if (history.length === 0) {
-    alert('Hiện chưa có lịch sử làm bài nào để xóa.');
+    showToast('Hiện chưa có lịch sử làm bài nào để xóa.', 'info', 'Thông báo');
     return;
   }
   if (confirm('Bạn có chắc chắn muốn xóa toàn bộ lịch sử các lần làm bài? Dữ liệu đã xóa không thể khôi phục.')) {
@@ -2249,7 +2325,7 @@ function practiceWrongFromHistory(attemptId) {
   const list = getHistoryList();
   const attempt = list.find(a => a.id === attemptId);
   if (!attempt || !attempt.wrongQIds || attempt.wrongQIds.length === 0) {
-    alert('Không tìm thấy danh sách câu sai của lượt làm này.');
+    showToast('Không tìm thấy danh sách câu sai của lượt làm này.', 'info', 'Thông báo');
     return;
   }
 
@@ -2257,7 +2333,7 @@ function practiceWrongFromHistory(attemptId) {
   const wrongSet = new Set(attempt.wrongQIds);
   const targetQuestions = allQuestions.filter(q => wrongSet.has(q.id));
   if (targetQuestions.length === 0) {
-    alert('Không tìm thấy dữ liệu câu hỏi tương ứng trong ngân hàng câu hỏi.');
+    showToast('Không tìm thấy dữ liệu câu hỏi tương ứng trong ngân hàng câu hỏi.', 'warning', 'Thông báo');
     return;
   }
 
@@ -2354,7 +2430,7 @@ function saveLeaderboardEntry(entry) {
 function resetLeaderboard() {
   const list = getLeaderboardEntries();
   if (list.length === 0) {
-    alert('Hiện chưa có dữ liệu bảng xếp hạng nào để xóa.');
+    showToast('Hiện chưa có dữ liệu bảng xếp hạng nào để xóa.', 'info', 'Thông báo');
     return;
   }
   if (confirm('Bạn có chắc chắn muốn xóa toàn bộ lịch sử điểm số trên Bảng xếp hạng?')) {
@@ -2887,11 +2963,11 @@ function initEventListeners() {
     if (input) {
       const val = input.value.trim();
       if (!val) {
-        alert('Vui lòng nhập tên của bạn (tối đa 25 ký tự).');
+        showToast('Vui lòng nhập tên của bạn (tối đa 25 ký tự).', 'warning', 'Nhắc nhở');
         return;
       }
       setPlayerName(val);
-      alert('Đã cập nhật tên người chơi thành công!');
+      showToast('Đã cập nhật tên người chơi thành công!', 'success', 'Thành công');
     }
   });
 
@@ -2900,7 +2976,7 @@ function initEventListeners() {
       const val = e.target.value.trim();
       if (val) {
         setPlayerName(val);
-        alert('Đã cập nhật tên người chơi thành công!');
+        showToast('Đã cập nhật tên người chơi thành công!', 'success', 'Thành công');
       }
     }
   });
@@ -2917,7 +2993,7 @@ function initEventListeners() {
   document.getElementById('btn-review-mistakes')?.addEventListener('click', () => {
     const wrongQuestions = activeQuestions.filter(q => !questionStates[q.id]?.isCorrect);
     if (wrongQuestions.length === 0) {
-      alert('Tuyệt vời! Bạn không có câu nào làm sai cả.');
+      showToast('Tuyệt vời! Bạn không có câu nào làm sai cả.', 'success', 'Chúc mừng');
       return;
     }
     // Filter to only wrong questions
