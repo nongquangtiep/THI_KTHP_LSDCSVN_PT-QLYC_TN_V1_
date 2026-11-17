@@ -47,7 +47,7 @@ def is_red_run(r):
             return True
     return False
 
-def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1):
+def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_start=1):
     doc = docx.Document(file_path)
     elements = []
     for child in doc.element.body:
@@ -80,21 +80,68 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1):
 
     parsed_questions = []
 
-    for b in q_blocks:
+    for b_idx, b in enumerate(q_blocks):
         q_num = b['q_num']
         prompt = b['prompt']
         items = b['items']
+        q_id = id_start + b_idx
 
         tables = [el for kind, el in items if kind == 'table']
+        p_texts = [clean_text(el.text) for kind, el in items if kind == 'p' and clean_text(el.text)]
 
-        if tables:
-            # Dạng câu hỏi kéo thả ghép vế / điền từ với bảng (Drag and drop match)
+        # 1. Dạng câu hỏi Đúng / Sai (True / False)
+        is_tf = any(p.lower().rstrip('.') in ['đúng', 'sai'] for p in p_texts) or 'đúng/sai' in prompt.lower()
+        if is_tf and not tables:
+            items_tf = []
+            curr_statement = None
+            for kind, el in items:
+                if kind != 'p': continue
+                txt = clean_text(el.text)
+                if not txt: continue
+                txt_lower = txt.lower().rstrip('.')
+                if txt_lower in ['đúng', 'sai']:
+                    if curr_statement:
+                        items_tf.append({
+                            'statement': curr_statement,
+                            'correct': (txt_lower == 'đúng')
+                        })
+                        curr_statement = None
+                else:
+                    if curr_statement:
+                        curr_statement += ' ' + txt
+                    else:
+                        curr_statement = txt
+
+            q_obj = {
+                'id': q_id,
+                'subject': subject_id,
+                'lesson': lesson_name,
+                'lesson_num': lesson_num,
+                'q_num': q_num,
+                'is_thuong_xuyen': False,
+                'test_group': None,
+                'type': 'true_false',
+                'question': prompt,
+                'instruction': 'Xác định tính Đúng / Sai cho từng nhận định',
+                'items': items_tf
+            }
+            parsed_questions.append(q_obj)
+
+        # 2. Dạng câu hỏi kéo thả ghép vế / điền từ với bảng (Drag and drop match)
+        elif tables:
             table = tables[0]
             pool_candidates = []
+            context_paragraphs = []
+
             for kind, el in items:
                 if kind == 'p':
                     raw_txt = el.text
                     if not raw_txt: continue
+                    clean_p = clean_text(raw_txt)
+                    if len(clean_p) > 100 or '___' in clean_p:
+                        context_paragraphs.append(clean_p)
+                        continue
+
                     chunks = [clean_text(c) for c in re.split(r'[\t\n\r]+', raw_txt) if clean_text(c)]
                     for c in chunks:
                         if re.match(r'^Sinh viên chọn.*', c, re.IGNORECASE):
@@ -120,8 +167,12 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1):
                 if c not in options_pool:
                     options_pool.append(c)
 
+            full_question = prompt
+            if context_paragraphs:
+                full_question = prompt + "\n\n" + "\n\n".join(context_paragraphs)
+
             q_obj = {
-                'id': q_num,
+                'id': q_id,
                 'subject': subject_id,
                 'lesson': lesson_name,
                 'lesson_num': lesson_num,
@@ -129,14 +180,15 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1):
                 'is_thuong_xuyen': False,
                 'test_group': None,
                 'type': 'drag_drop_match',
-                'question': prompt if prompt else 'Kéo thả đáp án vào ô tương ứng:',
+                'question': full_question if full_question else 'Kéo thả đáp án vào ô tương ứng:',
                 'instruction': 'Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống',
                 'pairs': pairs,
                 'options_pool': options_pool
             }
             parsed_questions.append(q_obj)
+
+        # 3. Dạng trắc nghiệm chuẩn (Single choice / Multiple choice)
         else:
-            # Dạng trắc nghiệm chuẩn (Single choice / Multiple choice)
             options = []
             custom_instruction = None
 
@@ -145,7 +197,7 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1):
                 txt = clean_text(el.text)
                 if not txt: continue
 
-                # Nhận diện dòng hướng dẫn (Prompt/Instruction), không coi là phương án lựa chọn!
+                # Nhận diện dòng hướng dẫn
                 if re.match(r'^Sinh viên chọn \d+ phương án.*', txt, re.IGNORECASE):
                     custom_instruction = txt
                     continue
@@ -187,7 +239,7 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1):
             instruction = custom_instruction if custom_instruction else default_inst
 
             q_obj = {
-                'id': q_num,
+                'id': q_id,
                 'subject': subject_id,
                 'lesson': lesson_name,
                 'lesson_num': lesson_num,
@@ -225,7 +277,6 @@ def scan_and_rebuild():
             print(f"Bỏ qua thư mục chưa định nghĩa: {folder_name}")
             continue
 
-        # Tìm các file .docx trong thư mục môn học
         docx_files = [f for f in os.listdir(folder_path) if f.lower().endswith('.docx') and not f.startswith('~$')]
         if not docx_files:
             continue
@@ -233,7 +284,11 @@ def scan_and_rebuild():
         all_subject_questions = []
         lessons_info = [{"id": "all", "name": "Tất cả", "count": 0}]
 
-        for docx_idx, docx_name in enumerate(sorted(docx_files)):
+        def sort_key(fname):
+            m = re.search(r'\d+', fname)
+            return int(m.group(0)) if m else 999
+
+        for docx_idx, docx_name in enumerate(sorted(docx_files, key=sort_key)):
             docx_path = os.path.join(folder_path, docx_name)
             lesson_title = os.path.splitext(docx_name)[0]
             lesson_num = docx_idx + 1
@@ -243,7 +298,7 @@ def scan_and_rebuild():
                 lesson_num = int(m_num.group(0))
 
             print(f"-> Đang xử lý [{subjects[subject_id]['name']}] - {docx_name}...")
-            qs = parse_docx(docx_path, subject_id, lesson_title, lesson_num)
+            qs = parse_docx(docx_path, subject_id, lesson_title, lesson_num, id_start=len(all_subject_questions) + 1)
             all_subject_questions.extend(qs)
             lessons_info.append({
                 "id": str(lesson_num),

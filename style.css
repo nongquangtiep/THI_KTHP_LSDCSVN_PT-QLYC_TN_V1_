@@ -704,6 +704,7 @@ input:checked + .slider:before { transform: translateX(18px); }
   color: var(--text-primary);
   line-height: 1.5;
   margin-bottom: 0.75rem;
+  white-space: pre-line;
 }
 
 .hero-instruction {
