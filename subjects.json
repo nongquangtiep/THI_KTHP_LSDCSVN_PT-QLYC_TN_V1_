@@ -6,12 +6,12 @@
     "icon": "🏛️",
     "folder": "Lịch sử ĐCSVN",
     "description": "Ôn thi trắc nghiệm Lịch sử Đảng Cộng sản Việt Nam (30 câu chuẩn theo tài liệu Bài 1)",
-    "badge": "89 câu",
+    "badge": "91 câu",
     "lessons": [
       {
         "id": "all",
         "name": "Tất cả",
-        "count": 89
+        "count": 91
       },
       {
         "id": "1",
@@ -21,7 +21,7 @@
       {
         "id": "2",
         "name": "Bài 2",
-        "count": 44
+        "count": 46
       }
     ],
     "questions": [
@@ -537,9 +537,9 @@
         "q_num": 25,
         "is_thuong_xuyen": false,
         "test_group": null,
-        "type": "multiple_choice",
+        "type": "single_choice",
         "question": "Đảng Cộng sản Việt Nam ra đời là kết quả của: (chọn đáp án đúng và đầy đủ nhất)",
-        "instruction": "Chọn các đáp án đúng",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
         "options": [
           "A. Sự phát triển mạnh của phong trào yêu nước theo khuynh hướng vô sản",
           "B. Cuộc đấu tranh dân tộc và giai cấp quyết liệt của nhân dân Việt Nam",
@@ -642,9 +642,9 @@
         "q_num": 30,
         "is_thuong_xuyen": false,
         "test_group": null,
-        "type": "multiple_choice",
+        "type": "single_choice",
         "question": "Chọn đáp án đúng và đầy đủ nhất cho câu hỏi: Đảng lãnh đạo cách mạng giải phóng dân tộc, xây dựng và phát triển đất nước bằng gì?",
-        "instruction": "Chọn các đáp án đúng",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
         "options": [
           "A. Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội",
           "B. Chính sách cụ thể đặt ra trong từng thời kỳ lịch sử",
@@ -2015,6 +2015,57 @@
           "Ngày 9/8/1945",
           "Ngày 15/8/1945",
           "Ngày 13/8/1945"
+        ]
+      },
+      {
+        "id": 90,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 2",
+        "lesson_num": 2,
+        "q_num": 45,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Chọn nội dung có trong Hội nghị Trung ương 8 (tháng 5/1941) của Đảng:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Cuộc cách mạng trước mắt của Việt Nam là một cuộc cách mạng giải phóng dân tộc, hoãn cách mạng ruộng đất",
+          "B. Cuộc cách mạng trước mắt của Việt Nam là một cuộc cách mạng tư sản dân quyền, có tính chất thổ địa và phản đế",
+          "C. Nhiệm vụ trước mắt của cách mạng là giành ruộng đất cho dân cày, tạm gác nhiệm vụ giải phóng dân tộc",
+          "D. Nhiệm vụ trước mắt của cách mạng: thực hiện đồng thời 2 nhiệm vụ là giải phóng dân tộc và giành ruộng đất cho dân cày"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 91,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 2",
+        "lesson_num": 2,
+        "q_num": 46,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "question": "Xác định tính ĐÚNG/SAI của các khẳng định sau đây:",
+        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "items": [
+          {
+            "statement": "Khi Chiến tranh thế giới thứ hai bùng nổ (9/1939), Đảng Cộng sản Đông Dương rút vào hoạt động bí mật",
+            "correct": true
+          },
+          {
+            "statement": "Phong trào đấu tranh đòi tự do, dân chủ, cơm áo, hòa bình (1936-1939) được thực hiện dưới hình thức đấu tranh kết hợp",
+            "correct": true
+          },
+          {
+            "statement": "Hội nghị Ban Chấp hành Trung ương Đảng (tháng 7/1936) xác định mục tiêu cách mạng là giải phóng dân tộc",
+            "correct": false
+          },
+          {
+            "statement": "Chủ nghĩa phát xít hình thành ở Đức, Italia, Nhật",
+            "correct": true
+          }
         ]
       }
     ]

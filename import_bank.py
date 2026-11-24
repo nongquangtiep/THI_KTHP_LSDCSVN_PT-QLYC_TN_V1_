@@ -232,7 +232,7 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
             if not correct_answers:
                 correct_answers = [0]
 
-            is_multi = len(correct_answers) > 1 or ('chọn' in prompt.lower() and ('đáp án đúng' in prompt.lower() or 'đáp án sai' in prompt.lower()))
+            is_multi = len(correct_answers) > 1 or bool(re.search(r'chọn\s+[2-9]\s+(đáp án|phương án)', prompt.lower()))
             q_type = 'multiple_choice' if is_multi else 'single_choice'
             
             default_inst = 'Chọn các đáp án đúng' if is_multi else 'Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)'
