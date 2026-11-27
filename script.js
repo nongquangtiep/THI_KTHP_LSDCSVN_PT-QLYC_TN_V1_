@@ -443,6 +443,16 @@ function updateAppSelectors() {
   const lessonBadge = document.getElementById('unified-lesson-badge');
 
   if (mainSubSelect) {
+    if (window.SUBJECTS_DATABASE) {
+      Array.from(mainSubSelect.options).forEach(opt => {
+        const sub = window.SUBJECTS_DATABASE[opt.value];
+        if (sub) {
+          const qCount = (sub.questions || []).length;
+          const countLabel = qCount > 0 ? `${qCount} câu` : 'Chờ đề';
+          opt.textContent = `${sub.icon || '📚'} ${sub.name} (${countLabel})`;
+        }
+      });
+    }
     mainSubSelect.value = currentSubject;
   }
 
@@ -550,6 +560,8 @@ function applyFiltersAndReset(targetIndex = 0) {
         shuffleArray(q.items);
       } else if (q.type === 'drag_drop_match' && q.options_pool) {
         shuffleArray(q.options_pool);
+      } else if (q.type === 'drag_drop_categorize' && q.all_items) {
+        shuffleArray(q.all_items);
       }
     });
   }
@@ -2133,6 +2145,8 @@ function retrySingleQuestion(targetQid) {
       shuffleArray(clonedQ.items);
     } else if (clonedQ.type === 'drag_drop_match' && clonedQ.options_pool) {
       shuffleArray(clonedQ.options_pool);
+    } else if (clonedQ.type === 'drag_drop_categorize' && clonedQ.all_items) {
+      shuffleArray(clonedQ.all_items);
     }
   }
 
@@ -3009,6 +3023,8 @@ function initEventListeners() {
           shuffleArray(q.items);
         } else if (q.type === 'drag_drop_match' && q.options_pool) {
           shuffleArray(q.options_pool);
+        } else if (q.type === 'drag_drop_categorize' && q.all_items) {
+          shuffleArray(q.all_items);
         }
       });
     }

@@ -6,12 +6,12 @@
     "icon": "🏛️",
     "folder": "Lịch sử ĐCSVN",
     "description": "Ôn thi trắc nghiệm Lịch sử Đảng Cộng sản Việt Nam (30 câu chuẩn theo tài liệu Bài 1)",
-    "badge": "91 câu",
+    "badge": "139 câu",
     "lessons": [
       {
         "id": "all",
         "name": "Tất cả",
-        "count": 91
+        "count": 139
       },
       {
         "id": "1",
@@ -22,6 +22,11 @@
         "id": "2",
         "name": "Bài 2",
         "count": 46
+      },
+      {
+        "id": "3",
+        "name": "Bài 3",
+        "count": 48
       }
     ],
     "questions": [
@@ -2066,6 +2071,1126 @@
             "statement": "Chủ nghĩa phát xít hình thành ở Đức, Italia, Nhật",
             "correct": true
           }
+        ]
+      },
+      {
+        "id": 92,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 1,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Tình hình nước Việt Nam Dân chủ Cộng hòa sau Cách mạng tháng Tám năm 1945 được ví như:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Nước sôi lửa nóng",
+          "B. Trứng nước",
+          "C. Ngàn cân treo sợi tóc",
+          "D. Nước sôi lửa bỏng"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 93,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 2,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Những thuận lợi cơ bản của nước Việt Nam Dân chủ Cộng hòa sau Cách mạng tháng Tám năm 1945 là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Hệ thống chính quyền dày dặn kinh nghiệm quản lý",
+          "B. Kinh tế ổn định",
+          "C. Phong trào cách mạng trong nước phát triển mạnh mẽ",
+          "D. Việt Nam trở thành quốc gia độc lập tự do"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 94,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 3,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Kẻ thù chính của Cách mạng Việt Nam được xác định trong Chỉ thị Kháng chiến kiến quốc ngày 25/11/1945 là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Giặc đói và giặc dốt",
+          "B. Thực dân Anh xâm lược",
+          "C. Thực dân Pháp xâm lược",
+          "D. Tưởng giới thạch và tay sai"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 95,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 4,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Để củng cố chính quyền, Nhà nước Việt Nam tổ chức cuộc bầu cử toàn quốc lần đầu tiên vào năm nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. 1946",
+          "B. 1975",
+          "C. 1954",
+          "D. 1945"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 96,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 5,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Những nhiệm vụ trước mắt được Đảng xác định trong bản Chỉ thị kháng chiến kiến quốc ngày 25/11/1945 là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Củng cố chính quyền, chống thực dân Pháp, bài trừ nội phản, cải thiện đời sống của nhân dân",
+          "B. Đánh đuổi quân Tưởng",
+          "C. Hòa hoãn với thực dân Pháp",
+          "D. Mở lớp học các cấp"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 97,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 6,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Chọn câu trả lời đúng và đầy đủ nhất: Cách mạng Việt Nam giai đoạn từ 1945 - 1947 với nội dung cơ bản của đường lối kháng chiến là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Kháng chiến toàn dân",
+          "B. Dựa trên sức mạnh toàn dân, toàn diện, lâu dài và dựa vào sức mình là chính",
+          "C. Lâu dài, toàn diện",
+          "D. Kháng chiến trường kỳ"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 98,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 7,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Tại Đại hội đại biểu toàn quốc lần thứ II (2/1951), Đảng ra hoạt động công khai và quyết định đổi tên thành:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Đảng Cộng sản Đông Dương",
+          "B. Hội nghiên cứu Chủ nghĩa Mác - Lê nin",
+          "C. Đảng Cộng sản Việt Nam",
+          "D. Đảng Lao động Việt Nam"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 99,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 8,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Ai đã được cử làm Tư lệnh kiêm Bí thư Đảng ủy chiến dịch Điện Biên Phủ?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Võ Nguyên Giáp",
+          "B. Phạm Văn Đồng",
+          "C. Văn Tiến Dũng",
+          "D. Nguyễn Chí Thanh"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 100,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 9,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Phương châm \"Đánh chắc, tiến chắc\" và \"đánh chắc thắng\" xuất hiện trong chiến dịch nào sau đây:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Chiến dịch Biên giới",
+          "B. Chiến dịch Điện Biên Phủ",
+          "C. Chiến dịch Việt Bắc",
+          "D. Chiến dịch Hồ Chí Minh"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 101,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 10,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Ngay sau khi chiến dịch Điện Biên Phủ kết thúc, Hội nghị quốc tế về chấm dứt chiến tranh ở Đông Dương đã diễn ra tại đâu:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Pari",
+          "B. New York",
+          "C. Postdam",
+          "D. Giơnevơ"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 102,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 11,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Nhiệm vụ chính của cách mạng Việt Nam giai đoạn 1951 - 1954 là đánh đuổi:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Đế quốc Pháp xâm lược",
+          "B. Bọn phong kiến phản động",
+          "C. Giai cấp công nhân",
+          "D. Giai cấp tư sản"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 103,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 12,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Chính cương của Đảng Lao động Việt Nam được thông qua tại Đại hội II (2/1951) đã xác định nền tảng của cách mạng là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Giai cấp nông dân, giai cấp tư sản, lao động trí óc",
+          "B. Giai cấp công nhân, giai cấp nông dân, lao động trí óc",
+          "C. Giai cấp công nhân, tầng lớp trí thức và phong kiến",
+          "D. Giai cấp nông dân, phong kiến và lao động trí óc"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 104,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 13,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Miền Bắc bắt đầu tiến lên chủ nghĩa xã hội từ năm bao nhiêu?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. 1954",
+          "B. 1945",
+          "C. 1975",
+          "D. 1986"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 105,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 14,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Trong giai đoạn hiện nay, để bảo vệ thành quả của các cuộc cách mạng, đất nước ta cần đặt dưới sự lãnh đạo của:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Giai cấp nông dân",
+          "B. Giai cấp công nhân",
+          "C. Nhà nước xã hội chủ nghĩa",
+          "D. Đảng Cộng sản"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 106,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 15,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Kết quả của cuộc kháng chiến chống thực dân Pháp và can thiệp Mỹ là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Thành lập Đảng Cộng sản Việt Nam",
+          "B. Giải phóng hoàn toàn miền Bắc",
+          "C. Giải phóng hoàn toàn miền Nam",
+          "D. Thành lập nhà nước Việt Nam dân chủ cộng hòa"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 107,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 16,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Một trong những khó khăn, thách thức đối với nước Việt Nam Dân chủ Cộng Hòa sau Cách mạng tháng Tám năm 1945 là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Chủ nghĩa xã hội rơi vào khủng hoảng ở nhiều nước xã hội chủ nghĩa",
+          "B. Khoảng 95% dân số mù chữ",
+          "C. Tình trạng vi phạm pháp luật, vượt biên trái phép diễn ra phổ biến",
+          "D. Thực dân Pháp quay trở lại xâm lược miền Bắc Việt Nam"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 108,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 17,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Chỉ thị Kháng chiến kiến quốc của Ban chấp hành Trung ương Đảng ra đời năm nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. 1947",
+          "B. 1945",
+          "C. 1946",
+          "D. 1948"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 109,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 18,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Mục tiêu của cuộc cách mạng Đông Dương năm 1945 là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Xây dựng chủ nghĩa xã hội",
+          "B. Dân tộc giải phóng",
+          "C. Giải phóng giai cấp nông dân",
+          "D. Giải phóng dân cày"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 110,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 19,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Sau 2/9/1945, nhiệm vụ lớn, quan trọng, cấp bách mà Đảng, Chính phủ và chủ tịch Hồ Chí Minh chỉ ra là (chọn nhiều đáp án): (Sinh viên chọn 2 phương án đúng nhất)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Chống giặc nội phản",
+          "B. Chống đế quốc Mỹ",
+          "C. Chống lại phong kiến, phản động",
+          "D. Chống giặc đói, đẩy lùi nạn đói"
+        ],
+        "correct_answers": [
+          0,
+          3
+        ]
+      },
+      {
+        "id": 111,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 20,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Chính cương của Đảng Lao động Việt Nam được thông qua tại Đại hội II (2/1951) đã xác định xã hội Việt Nam gồm 3 tính chất, đó là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Thuộc địa, dân chủ, xã hội chủ nghĩa",
+          "B. Dân tộc, dân chủ, xã hội chủ nghĩa",
+          "C. Dân chủ nhân dân, một phần thuộc địa và nửa phong kiến",
+          "D. Phong kiến, dân tộc, dân chủ"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 112,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 21,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Cuộc chiến đấu mở đầu cho cuộc kháng chiến chống Pháp của quân và dân ta tại Hà Nội diễn ra trong bao nhiêu ngày?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. 60 ngày đêm",
+          "B. 30 ngày đêm",
+          "C. 90 ngày đêm",
+          "D. 12 ngày đêm"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 113,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 22,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Chính cương của Đảng Lao động Việt Nam được thông qua tại Đại hội II (2/1951) đã xác định động lực của cách mạng gồm 4 giai cấp, tầng lớp đó là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Nông dân, tư sản, tiểu tư sản, địa chủ phong kiến",
+          "B. Công nhân, trí thức, địa chủ phong kiến, tư sản",
+          "C. Công nhân, nông dân, trí thức, địa chủ phong kiến",
+          "D. Công nhân, nông dân, tiểu tư sản, tư sản dân tộc"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 114,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 23,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Bài học kinh nghiệm nào của Đảng trong lãnh đạo kháng chiến chống thực dân Pháp xâm lược có thể được áp dụng cho cách mạng Việt Nam trong giai đoạn hiện nay?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Phải luôn thực hiện kháng chiến trường kỳ",
+          "B. Đề ra đường lối đúng đắn, sáng tạo, phù hợp với thực tiễn lịch sử của cuộc kháng chiến ngay từ những ngày đầu",
+          "C. Cần có tầng lớp trí thức lãnh đạo cách mạng",
+          "D. Cần có giai cấp nông dân lên lãnh đạo"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 115,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 24,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Đại hội đại biểu toàn quốc lần thứ II (2/1951), đã thông qua bản Chính cương của Đảng lao động Việt Nam do ai soạn thảo:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Chủ tịch Hồ Chí Minh",
+          "B. Võ Nguyên Giáp",
+          "C. Lê Duẩn",
+          "D. Trường Chinh"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 116,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 25,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Cuộc kháng chiến chống Pháp giai đoạn 1951 - 1954 nhằm giải quyết mâu thuẫn:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Nhân dân Việt Nam với giai cấp tư sản",
+          "B. Nhân dân Việt Nam với chủ nghĩa đế quốc xâm lược",
+          "C. Giai cấp công nhân với giai cấp nông dân",
+          "D. Giai cấp công nhân với giai cấp tư sản"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 117,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 26,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Chọn câu trả lời đúng và đầy đủ nhất: Năm 1945, Chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của chủ tịch Hồ Chí Minh xác định nhiệm vụ trước mắt là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Diệt giặc dốt",
+          "B. Diệt giặc đói, diệt giặc dốt, diệt giặc ngoại xâm",
+          "C. Diệt giặc đói",
+          "D. Diệt giặc ngoại xâm"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 118,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 27,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Bài học kinh nghiệm nào của Đảng trong lãnh đạo kháng chiến chống thực dân Pháp xâm lược có thể được áp dụng cho cách mạng Việt Nam trong giai đoạn hiện nay",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Luôn coi trọng công tác xây dựng, chỉnh đốn Đảng",
+          "B. Luôn đề cao vai trò lãnh đạo của Nhà nước",
+          "C. Luôn phát triển giai cấp nông dân đông đảo nhất trong xã hội",
+          "D. Luôn đề cao vai trò lãnh đạo của giai cấp công nhân"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 119,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 28,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Cuộc cách mạng nào đã đưa Việt Nam bước sang kỷ nguyên mới – Kỷ nguyên độc lập dân tộc gắn liền với chủ nghĩa xã hội?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Cách mạng tháng Tám",
+          "B. Cách mạng Xô viết Nghệ Tĩnh",
+          "C. Cách mạng giải phóng miền Nam",
+          "D. Chiến dịch Điện Biên Phủ"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 120,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 29,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Vận dụng kiến thức đã được học, em hãy cho biết chiến dịch nào đã đưa cuộc kháng chiến chống thực dân Pháp của nhân dân ta từ thế bị động chuyển sang thế chủ động trên chiến trường:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Chiến dịch Điện Biên Phủ",
+          "B. Chiến dịch Quang Trung",
+          "C. Chiến dịch Biên Giới",
+          "D. Chiến dịch Việt Bắc"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 121,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 30,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Hiệp ước Trùng Khánh (Hiệp ước Hoa – Pháp) ký ngày 28/2/1946 có nội dung gì tác động đến cách mạng Việt Nam?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Đưa quân đội Pháp vào xâm chiếm Việt Nam",
+          "B. Quân Pháp đưa quân đội ra Bắc vĩ tuyến 16 thay thế cho quân Tưởng làm nhiệm vụ giải giáp quân đội Nhật",
+          "C. Quân Tưởng cho 20.000 quân vào giải giáp quân đội Nhật từ vĩ tuyến 16 trở vào Nam",
+          "D. Quân Tưởng và quân Pháp cùng thực hiện nhiệm vụ giải giáp quân đội Nhật"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 122,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 31,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Tình hình Việt Nam sau Cách mạng Tháng Tám năm 1945 là (Chọn 2 đáp án đúng): (Sinh viên chọn 2 phương án đúng nhất)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Nền văn hóa xã hội ngày càng ổn định và phát triển",
+          "B. Hệ thống chính quyền mới được thiết lập, còn rất non trẻ, thiếu thốn, yếu kém về nhiều mặt",
+          "C. Việt Nam trở thành quốc gia độc lập, tự do",
+          "D. Kinh tế phát triển về mọi mặt"
+        ],
+        "correct_answers": [
+          1,
+          2
+        ]
+      },
+      {
+        "id": 123,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 32,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Những khó khăn của Việt Nam sau Cách mạng Tháng Tám năm 1945 là: (Chọn 2 đáp án đúng) (Sinh viên chọn 2 phương án đúng nhất)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Các nước trên thế giới hầu hết công nhận sự tồn tại của Nhà nước Việt Nam dân chủ cộng hòa",
+          "B. Không có nước nào ủng hộ lập trường độc lập và công nhận pháp lý của Nhà nước Việt Nam dân chủ cộng hòa",
+          "C. Hệ thống chính quyền mới được thiết lập, còn rất non trẻ, thiếu thốn, yếu kém về nhiều mặt",
+          "D. Việt Nam nhận được sự viện trợ và giúp đỡ của bạn bè trên thế giới"
+        ],
+        "correct_answers": [
+          1,
+          2
+        ]
+      },
+      {
+        "id": 124,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 33,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_categorize",
+        "question": "Kéo thả đáp án đúng vào cột dưới đây:",
+        "instruction": "Kéo thả hoặc chạm chọn từng nội dung để phân loại vào 2 cột tương ứng",
+        "categories": [
+          {
+            "title": "1) Chống giặc dốt, xóa nạn mù chữ",
+            "items": [
+              "Phát động phong trào Bình dân học vụ",
+              "Toàn dân xây dựng nếp sống mới, đời sống văn hóa mới để đẩy lùi các tệ nạn hủ tục, thói quen cũ"
+            ]
+          },
+          {
+            "title": "2) Chống giặc đói, đẩy lùi nạn đói",
+            "items": [
+              "Tăng gia sản xuất ngay",
+              "Lập hũ gạo tiết kiệm"
+            ]
+          }
+        ],
+        "all_items": [
+          {
+            "text": "Phát động phong trào Bình dân học vụ",
+            "category": "1) Chống giặc dốt, xóa nạn mù chữ"
+          },
+          {
+            "text": "Toàn dân xây dựng nếp sống mới, đời sống văn hóa mới để đẩy lùi các tệ nạn hủ tục, thói quen cũ",
+            "category": "1) Chống giặc dốt, xóa nạn mù chữ"
+          },
+          {
+            "text": "Tăng gia sản xuất ngay",
+            "category": "2) Chống giặc đói, đẩy lùi nạn đói"
+          },
+          {
+            "text": "Lập hũ gạo tiết kiệm",
+            "category": "2) Chống giặc đói, đẩy lùi nạn đói"
+          }
+        ]
+      },
+      {
+        "id": 125,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 34,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "question": "Tìm ra đáp án ĐÚNG/SAI trong các nhận định về mục tiêu của cuộc kháng chiến giai đoạn 1945–1946 mà Đảng ta xác định:",
+        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "items": [
+          {
+            "statement": "Đánh đổ thực dân Pháp xâm lược, giành nền độc lập, tự do, thống nhất hoàn toàn",
+            "correct": true
+          },
+          {
+            "statement": "Xây dựng nền kinh tế xã hội chủ nghĩa",
+            "correct": false
+          },
+          {
+            "statement": "Xây dựng chế độ Tư bản chủ nghĩa",
+            "correct": false
+          },
+          {
+            "statement": "Vì nền tự do dân chủ và góp phần bảo vệ hòa bình thế giới",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "id": 126,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 35,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_categorize",
+        "question": "Kéo thả đáp án đúng vào cột dưới đây:",
+        "instruction": "Kéo thả hoặc chạm chọn từng nội dung để phân loại vào 2 cột tương ứng",
+        "categories": [
+          {
+            "title": "1) Kháng chiến toàn dân",
+            "items": [
+              "Đem toàn bộ sức dân, tài dân, lực dân",
+              "Động viên toàn dân tích cực tham gia kháng chiến"
+            ]
+          },
+          {
+            "title": "2) Kháng chiến toàn diện",
+            "items": [
+              "Đánh địch trên mọi lĩnh vực không chỉ bằng quân sự mà cả chính trị, kinh tế, văn hóa, tư tưởng, ngoại giao",
+              "Động viên và phát huy mọi tiềm năng, sức mạnh của dân tộc, mọi nguồn lực vật chất và tinh thần"
+            ]
+          }
+        ],
+        "all_items": [
+          {
+            "text": "Đem toàn bộ sức dân, tài dân, lực dân",
+            "category": "1) Kháng chiến toàn dân"
+          },
+          {
+            "text": "Động viên toàn dân tích cực tham gia kháng chiến",
+            "category": "1) Kháng chiến toàn dân"
+          },
+          {
+            "text": "Đánh địch trên mọi lĩnh vực không chỉ bằng quân sự mà cả chính trị, kinh tế, văn hóa, tư tưởng, ngoại giao",
+            "category": "2) Kháng chiến toàn diện"
+          },
+          {
+            "text": "Động viên và phát huy mọi tiềm năng, sức mạnh của dân tộc, mọi nguồn lực vật chất và tinh thần",
+            "category": "2) Kháng chiến toàn diện"
+          }
+        ]
+      },
+      {
+        "id": 127,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 36,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "question": "Xác định đáp án ĐÚNG/SAI trong các nhận định sau về nội dung: Năm 1945 chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của chủ tịch Hồ Chí Minh đã xác định nhiệm vụ trước mắt là:",
+        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "items": [
+          {
+            "statement": "Diệt giặc đói, diệt giặc dốt và diệt giặc ngoại xâm",
+            "correct": true
+          },
+          {
+            "statement": "Khẩn trương xây dựng một xã hội dân giàu nước mạnh, dân chủ, công bằng, văn minh",
+            "correct": false
+          },
+          {
+            "statement": "Tiêu diệt đế quốc Mỹ xâm lược",
+            "correct": false
+          },
+          {
+            "statement": "Thực hiện xây dựng đất nước theo chủ nghĩa tư bản",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": 128,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 37,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Mục tiêu của đường lối kháng chiến chống thực dân Pháp xâm lược từ 1945 – 1946 là: (Chọn 3 đáp án đúng) (Sinh viên chọn 3 phương án đúng nhất)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Kháng chiến toàn diện",
+          "B. Kháng kiến chớp nhoáng",
+          "C. Kháng chiến toàn dân",
+          "D. Kháng chiến lâu dài"
+        ],
+        "correct_answers": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "id": 129,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 38,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Những thuận lợi của Việt Nam sau Cách mạng Tháng Tám năm 1945 là: (Chọn 2 đáp án đúng) (Sinh viên chọn 2 phương án đúng nhất)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Đảng Cộng sản Việt Nam trở thành Đảng lãnh đạo cách mạng trên cả nước",
+          "B. Việt Nam trở thành quốc gia độc lập, tự do",
+          "C. Nền kinh tế Việt Nam phát triển mạnh mẽ",
+          "D. Việt Nam đối diện với các giặc đói, giặc dốt và giặc ngoại xâm"
+        ],
+        "correct_answers": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": 130,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 39,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Trong đường lối kháng chiến của Đảng ta, kháng chiến toàn dân là (Chọn 02 đáp án đúng): (Sinh viên chọn 2 phương án đúng nhất)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Là đem toàn bộ sức dân, tài dân, lực dân",
+          "B. Động viên toàn dân tích cực tham gia kháng chiến",
+          "C. Kêu gọi giai cấp công nhân tích cực tham gia kháng chiến",
+          "D. Kêu gọi giai cấp nông nhân tích cực tham gia kháng chiến"
+        ],
+        "correct_answers": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": 131,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 40,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Lựa chọn và điền cụm từ thích hợp vào chỗ trống để hoàn thiện nội dung phương hướng chiến lược của cách mạng được Đảng xác định trong Luận cương chính trị (tháng 10/1930):",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "Tính chất của cách mạng Đông Dương lúc đầu là một cuộc _______, có tính chất _______. Sau đó sẽ tiếp tục phát triển, bỏ qua thời kỳ tư bổn mà tranh đấu thẳng lên con đường xã hội chủ nghĩa.",
+            "right": "Cách mạng tư sản dân quyền - thổ địa và phản đế"
+          }
+        ],
+        "options_pool": [
+          "Cách mạng tư sản dân quyền - thổ địa và phản đế",
+          "Cách mạng tư sản dân quyền - độc lập dân tộc và phản đế",
+          "Cách mạng dân tộc dân chủ nhân dân - độc lập dân tộc và phản đế",
+          "Cách mạng dân tộc dân chủ nhân dân - thổ địa và phản đế"
+        ]
+      },
+      {
+        "id": 132,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 41,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Phong trào đấu tranh đòi tự do, dân chủ, cơm áo, hòa bình (1936-1939) được thực hiện dưới các hình thức nào? (Chọn 3 đáp án đúng)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Tổ chức các cuộc mít tinh để tập hợp \"dân nguyện\"",
+          "B. Đấu tranh trên mặt trận báo chí",
+          "C. Đấu tranh nghị trường",
+          "D. Đấu tranh trên mặt trận quân sự"
+        ],
+        "correct_answers": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "id": 133,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 42,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "question": "Xác định tính ĐÚNG/SAI của các khẳng định sau đây:",
+        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "items": [
+          {
+            "statement": "Chủ nghĩa phát xít hình thành ở Đức, Italia, Nhật",
+            "correct": true
+          },
+          {
+            "statement": "Phong trào đấu tranh đòi tự do, dân chủ, cơm áo, hòa bình (1936-1939) được thực hiện dưới hình thức đấu tranh kết hợp",
+            "correct": true
+          },
+          {
+            "statement": "Khi Chiến tranh thế giới thứ hai bùng nổ (9/1939), Đảng Cộng sản Đông Dương rút vào hoạt động bí mật",
+            "correct": true
+          },
+          {
+            "statement": "Hội nghị Ban Chấp hành Trung ương Đảng (tháng 7/1936) xác định mục tiêu cách mạng là giải phóng dân tộc",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": 134,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 43,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "question": "Tìm ra đáp án ĐÚNG/SAI trong nội dung Chỉ thị Kháng chiến kiến quốc năm 1945 của Ban chấp hành trung ương Đảng:",
+        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "items": [
+          {
+            "statement": "Khẩn trương xây dựng, củng cố chính quyền cách mạng",
+            "correct": true
+          },
+          {
+            "statement": "Chống giặc đói, đẩy lùi nạn đói là nhiệm vụ lớn, quan trọng, cấp bách lúc bấy giờ",
+            "correct": true
+          },
+          {
+            "statement": "Củng cố và xây dựng Nhà nước phong kiến",
+            "correct": false
+          },
+          {
+            "statement": "Xóa bỏ cơ chế tập trung quan liêu, bao cấp",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": 135,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 44,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "question": "Tìm ra đáp án ĐÚNG/SAI trong nội dung đường lối kháng chiến chống thực dân Pháp:",
+        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "items": [
+          {
+            "statement": "Chỉ tiến hành kháng chiến trên lĩnh vực văn hóa",
+            "correct": false
+          },
+          {
+            "statement": "Kêu gọi tất cả các giai cấp tham gia vào cuộc kháng chiến",
+            "correct": true
+          },
+          {
+            "statement": "Tiến hành kháng chiến toàn dân, toàn diện lâu dài",
+            "correct": true
+          },
+          {
+            "statement": "Kháng chiến dựa vào sức mình là chính",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "id": 136,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 45,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Trong đường lối kháng chiến của Đảng ta, kháng chiến toàn dân là (Chọn 02 đáp án đúng):",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Động viên toàn dân tích cực tham gia kháng chiến",
+          "B. Kêu gọi giai cấp nông dân tích cực tham gia kháng chiến",
+          "C. Là đem toàn bộ sức dân, tài dân, lực dân",
+          "D. Kêu gọi giai cấp công nhân tích cực tham gia kháng chiến"
+        ],
+        "correct_answers": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": 137,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 46,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Mục tiêu của đường lối kháng chiến chống thực dân Pháp xâm lược từ 1945 – 1946 là: (Chọn 3 đáp án đúng)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Kháng chiến toàn dân",
+          "B. Kháng kiến chớp nhoáng",
+          "C. Kháng chiến lâu dài",
+          "D. Kháng chiến toàn diện"
+        ],
+        "correct_answers": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "id": 138,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 47,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Ý nghĩa sự ra đời của Đảng Cộng sản Việt Nam là (chọn 2 đáp án ĐÚNG)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Cách mạng Việt Nam trở thành một bộ phận khăng khít của cách mạng vô sản thế giới",
+          "B. Đánh dấu sự trưởng thành của giai cấp công nhân sang giai đoạn tự phát",
+          "C. Chấm dứt sự khủng hoảng về đường lối cứu nước",
+          "D. Dẫn tới sự ra đời của nước Việt Nam dân chủ Cộng hòa"
+        ],
+        "correct_answers": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": 139,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 48,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Hãy chọn 02 đáp án đúng về kinh nghiệm nổi bật của Đảng trong lãnh đạo hai năm 1945 – 1946:",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Tăng cường đại đoàn kết dân tộc, dựa vào sự ủng hộ vật chất là chính trị, tinh thần đoàn kết toàn dân",
+          "B. Phát triển thực lực cách mạng",
+          "C. Xây dựng nền kinh tế xã hội chủ nghĩa",
+          "D. Ổn định nền văn hóa xã hội chủ nghĩa"
+        ],
+        "correct_answers": [
+          0,
+          1
         ]
       }
     ]

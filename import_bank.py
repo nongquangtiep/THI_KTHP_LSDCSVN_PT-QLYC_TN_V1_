@@ -101,8 +101,9 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
                 txt_lower = txt.lower().rstrip('.')
                 if txt_lower in ['đúng', 'sai']:
                     if curr_statement:
+                        clean_stmt = re.sub(r'\s*[-–—]+>\s*$', '', curr_statement).strip()
                         items_tf.append({
-                            'statement': curr_statement,
+                            'statement': clean_stmt,
                             'correct': (txt_lower == 'đúng')
                         })
                         curr_statement = None
@@ -127,7 +128,7 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
             }
             parsed_questions.append(q_obj)
 
-        # 2. Dạng câu hỏi kéo thả ghép vế / điền từ với bảng (Drag and drop match)
+        # 2. Dạng câu hỏi bảng: Phân loại 2 cột (drag_drop_categorize) hoặc Ghép vế / Điền từ (drag_drop_match)
         elif tables:
             table = tables[0]
             pool_candidates = []
@@ -148,6 +149,70 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
                             continue
                         pool_candidates.append(c)
 
+            # Kiểm tra xem có phải bảng Phân loại 2 cột (Hàng 0 là tiêu đề 2 cột không bôi đỏ, Hàng 1+ chứa các ý bôi đỏ ở cả 2 cột)
+            def cell_has_red(cell):
+                return any(is_red_run(r) for p in cell.paragraphs for r in p.runs)
+
+            is_categorize_table = (
+                len(table.rows) >= 2
+                and len(table.rows[0].cells) == 2
+                and not cell_has_red(table.rows[0].cells[0])
+                and not cell_has_red(table.rows[0].cells[1])
+                and (cell_has_red(table.rows[1].cells[0]) or cell_has_red(table.rows[1].cells[1]))
+            )
+
+            full_question = prompt
+            if context_paragraphs:
+                full_question = prompt + "\n\n" + "\n\n".join(context_paragraphs)
+
+            if is_categorize_table:
+                col_titles = [
+                    clean_text(table.rows[0].cells[0].text),
+                    clean_text(table.rows[0].cells[1].text)
+                ]
+                categories = [
+                    {'title': col_titles[0], 'items': []},
+                    {'title': col_titles[1], 'items': []}
+                ]
+                all_items = []
+                seen_texts = set()
+
+                for row in table.rows[1:]:
+                    for col_idx in range(2):
+                        if col_idx < len(row.cells):
+                            for p in row.cells[col_idx].paragraphs:
+                                item_txt = clean_text(p.text)
+                                if item_txt and item_txt not in seen_texts:
+                                    seen_texts.add(item_txt)
+                                    categories[col_idx]['items'].append(item_txt)
+                                    all_items.append({
+                                        'text': item_txt,
+                                        'category': col_titles[col_idx]
+                                    })
+
+                # Nếu có phương án gây nhiễu trước bảng, đưa vào all_items với category = None
+                for c in pool_candidates:
+                    if c not in seen_texts:
+                        seen_texts.add(c)
+                        all_items.append({'text': c, 'category': None})
+
+                q_obj = {
+                    'id': q_id,
+                    'subject': subject_id,
+                    'lesson': lesson_name,
+                    'lesson_num': lesson_num,
+                    'q_num': q_num,
+                    'is_thuong_xuyen': False,
+                    'test_group': None,
+                    'type': 'drag_drop_categorize',
+                    'question': full_question if full_question else 'Kéo thả đáp án đúng vào cột dưới đây:',
+                    'instruction': 'Kéo thả hoặc chạm chọn từng nội dung để phân loại vào 2 cột tương ứng',
+                    'categories': categories,
+                    'all_items': all_items
+                }
+                parsed_questions.append(q_obj)
+                continue
+
             pairs = []
             for row in table.rows:
                 if len(row.cells) >= 2:
@@ -166,10 +231,6 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
             for c in pool_candidates:
                 if c not in options_pool:
                     options_pool.append(c)
-
-            full_question = prompt
-            if context_paragraphs:
-                full_question = prompt + "\n\n" + "\n\n".join(context_paragraphs)
 
             q_obj = {
                 'id': q_id,
