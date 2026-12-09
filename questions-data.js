@@ -11,12 +11,12 @@ window.SUBJECTS_DATABASE = {
     "icon": "🏛️",
     "folder": "Lịch sử ĐCSVN",
     "description": "Ôn thi trắc nghiệm Lịch sử Đảng Cộng sản Việt Nam (30 câu chuẩn theo tài liệu Bài 1)",
-    "badge": "139 câu",
+    "badge": "223 câu",
     "lessons": [
       {
         "id": "all",
         "name": "Tất cả",
-        "count": 139
+        "count": 223
       },
       {
         "id": "1",
@@ -31,7 +31,17 @@ window.SUBJECTS_DATABASE = {
       {
         "id": "3",
         "name": "Bài 3",
-        "count": 48
+        "count": 47
+      },
+      {
+        "id": "4",
+        "name": "Bài 4",
+        "count": 40
+      },
+      {
+        "id": "5",
+        "name": "Bài 5",
+        "count": 45
       }
     ],
     "questions": [
@@ -3118,28 +3128,6 @@ window.SUBJECTS_DATABASE = {
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "multiple_choice",
-        "question": "Trong đường lối kháng chiến của Đảng ta, kháng chiến toàn dân là (Chọn 02 đáp án đúng):",
-        "instruction": "Chọn các đáp án đúng",
-        "options": [
-          "A. Động viên toàn dân tích cực tham gia kháng chiến",
-          "B. Kêu gọi giai cấp nông dân tích cực tham gia kháng chiến",
-          "C. Là đem toàn bộ sức dân, tài dân, lực dân",
-          "D. Kêu gọi giai cấp công nhân tích cực tham gia kháng chiến"
-        ],
-        "correct_answers": [
-          0,
-          2
-        ]
-      },
-      {
-        "id": 137,
-        "subject": "lich_su_dang",
-        "lesson": "Bài 3",
-        "lesson_num": 3,
-        "q_num": 46,
-        "is_thuong_xuyen": false,
-        "test_group": null,
-        "type": "multiple_choice",
         "question": "Mục tiêu của đường lối kháng chiến chống thực dân Pháp xâm lược từ 1945 – 1946 là: (Chọn 3 đáp án đúng)",
         "instruction": "Chọn các đáp án đúng",
         "options": [
@@ -3155,11 +3143,11 @@ window.SUBJECTS_DATABASE = {
         ]
       },
       {
-        "id": 138,
+        "id": 137,
         "subject": "lich_su_dang",
         "lesson": "Bài 3",
         "lesson_num": 3,
-        "q_num": 47,
+        "q_num": 46,
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "multiple_choice",
@@ -3177,11 +3165,11 @@ window.SUBJECTS_DATABASE = {
         ]
       },
       {
-        "id": 139,
+        "id": 138,
         "subject": "lich_su_dang",
         "lesson": "Bài 3",
         "lesson_num": 3,
-        "q_num": 48,
+        "q_num": 47,
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "multiple_choice",
@@ -3196,6 +3184,1934 @@ window.SUBJECTS_DATABASE = {
         "correct_answers": [
           0,
           1
+        ]
+      },
+      {
+        "id": 139,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 1,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Sau 1954, Cương lĩnh của Trung ương Đảng đã xác định chủ trương chuyển miền Bắc sang giai đoạn mới khi:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Kết thúc cách mạng dân chủ tư sản, mở đầu cuộc cách mạng xã hội chủ nghĩa",
+          "B. Kết thúc cách mạng dân tộc dân chủ nhân dân, mở đầu cách mạng dân chủ tư sản",
+          "C. Kết thúc cách mạng dân tộc dân chủ nhân dân, mở đầu cuộc cách mạng xã hội chủ nghĩa",
+          "D. Kết thúc cuộc cách mạng xã hội chủ nghĩa, mở đầu cuộc cách mạng dân tộc dân chủ nhân dân"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 140,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 2,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Sau ngày hiệp định Giơnevơ (7/1954) được ký kết, đặc điểm lớn nhất của cách mạng Việt Nam là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Đất nước bị chia cắt làm hai miền, có hai chế độ chính trị khác nhau",
+          "B. Cả nước tiến lên con đường chủ nghĩa xã hội",
+          "C. Miền Bắc bị đế quốc Mỹ xâm lược",
+          "D. Miền Nam đi theo con đường chủ nghĩa xã hội"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 141,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 3,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Mặt trận dân tộc giải phóng miền Nam Việt Nam ra đời khi nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. 1945",
+          "B. 1954",
+          "C. 1960",
+          "D. 1965"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 142,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 4,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Hiệp định Giơnevơ về chấm dứt chiến tranh, lập lại hòa bình ở Đông Dương đã quy định:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Nước Mỹ thay chân nước Pháp tiếp quản miền Nam Việt Nam, xây dựng chế độ mới ở miền Nam Việt Nam",
+          "B. Pháp và các nước tham dự Hội nghị cam kết tôn trọng các quyền cơ bản của Việt Nam, Lào và Campuchia là độc lập, chủ quyền và toàn vẹn lãnh thổ, không can thiệp vào nội bộ của các nước đó",
+          "C. Pháp công nhận Việt Nam, Lào, Campuchia là 3 nước tự do và cam kết ko can thiệp vào công việc của các nước này",
+          "D. Pháp công nhận sự tồn tại của nhà nước phong kiến Việt Nam, chế độ phong kiến mới do vua Bảo Đại là người đứng đầu"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 143,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 5,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Đại hội đại biểu toàn quốc lần thứ III (9/1960) của Đảng Cộng sản đã đưa ra đường lối chiến lược chung của cách mạng cả nước là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Cách mạng dân tộc dân chủ nhân dân",
+          "B. Tiến hành đồng thời và kết hợp chặt chẽ hai chiến lược cách mạng: cách mạng xã hội chủ nghĩa ở miền Bắc và cách mạng dân tộc dân chủ nhân dân ở miền Nam",
+          "C. Tiến hành ba cuộc cách mạng: Cách mạng về quan hệ sản xuất, cách mạng khoa học kỹ thuật và cách mạng về tư tưởng văn hóa",
+          "D. Cách mạng tư sản dân quyền và thổ địa cách mạng"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 144,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 6,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Năm 1960, Đại hội đại biểu toàn quốc lần thứ III của Đảng đã xác định mục tiêu trước mắt của cả nước là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Giải phóng hai miền Nam – Bắc",
+          "B. Giải phóng miền Bắc, hòa bình, thống nhất Tổ quốc",
+          "C. Giải phóng miền Nam, hòa bình, thống nhất Tổ quốc",
+          "D. Xây dựng chủ nghĩa xã hội ở miền Nam"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 145,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 7,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Sự kiện chiến lược “Vịnh Bắc Bộ” ngày 5/8/1964 của đế quốc Mỹ nhằm mục đích gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Lấy cớ dùng hải quân và không quân đánh phá miền Bắc Việt Nam, thực hiện chiến tranh phá hoại lần thứ nhất",
+          "B. Đánh phá phong trào cách mạng ở miền Nam Việt Nam",
+          "C. Đánh vào bệnh viện Bạch Mai",
+          "D. Đánh phá vào miền Trung của Việt Nam"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 146,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 8,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Câu nói: \"Chiến tranh có thể kéo dài 5 năm, 10 năm, 20 năm hoặc lâu hơn nữa. Hà Nội, Hải Phòng và một số thành phố, xí nghiệp có thể bị tàn phá, song nhân dân Việt Nam quyết không sợ! Không có gì quý hơn độc lập tự do\" được Chủ tịch Hồ Chí Minh nói trong bài viết nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Lời kêu gọi kháng chiến chống Mỹ (17/7/1966)",
+          "B. Lời kêu gọi toàn quốc kháng chiến (19/12/1946)",
+          "C. Thư chúc Tết (1/1/1969)",
+          "D. Bản di chúc của Chủ tịch Hồ Chí Minh"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 147,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 9,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Khẩu hiệu “Thóc không thiếu một cân, quân không thiếu một người” dùng để chỉ hoạt động nào sau đây:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Sự chi viện của hậu phương miền Bắc đối với tiền tuyến miền Nam trong những năm kháng chiến chống Mỹ",
+          "B. Miền bắc chống phá thực dân Pháp xâm lược",
+          "C. Sự gian khổ của miền Bắc khi chống lại chiến tranh phá hoại của đế quốc Mỹ",
+          "D. Sự chi viện của miền Nam cho miền Bắc chống chiến tranh phá hoại của đế quốc Mỹ"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 148,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 10,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Đế quốc Mỹ buộc phải chấm dứt không điều kiện đánh phá miền Bắc bằng không quân và hải quân vào thời gian nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. 1965",
+          "B. 1967",
+          "C. 1966",
+          "D. 1968"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 149,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 11,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Khẩu hiệu: “Thần tốc, thần tốc hơn nữa, táo bạo táo bạo hơn nữa, tranh thủ từng giờ, từng phút xốc tới mặt trận, giải phóng miền Nam. Quyết chiến và toàn thắng” xuất hiện trong chiến dịch nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Chiến dịch Huế – Đà Nẵng",
+          "B. Chiến dịch Điện Biên Phủ",
+          "C. Chiến dịch Hồ Chí Minh",
+          "D. Chiến dịch Tây Nguyên"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 150,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 12,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Chiến dịch nào là chiến dịch mở đầu cho cuộc Tổng tiến công và nổi dậy mùa Xuân năm 1975?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Chiến dịch Hồ Chí Minh",
+          "B. Chiến dịch Huế – Đà Nẵng",
+          "C. Chiến dịch Tây Nguyên",
+          "D. Chiến dịch Điện Biên Phủ"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 151,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 13,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Vì sao nói thắng lợi của phong trào \"Đồng Khởi\" (1960) là bước nhảy vọt có ý nghĩa lịch sử của cách mạng miền Nam?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Vì đã chuyển cách mạng miền Nam từ thế giữ gìn lực lượng sang thế tiến công",
+          "B. Vì đã làm lung lay tận gốc chính quyền của Việt Nam Cộng hòa",
+          "C. Vì đã đánh dấu sự thất bại hoàn toàn của đế quốc Mỹ ở miền Nam Việt Nam",
+          "D. Vì đã đánh bại âm mưu xâm lược của đế quốc Mỹ"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 152,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 14,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Bài học kinh nghiệm lãnh đạo nào của Đảng trong thời kỳ 1954–1975 có thể vận dụng trong giai đoạn hiện nay?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Giương cao ngọn cờ độc lập dân tộc và thực hiện xây dựng hai miền Nam Bắc với các chế độ khác nhau",
+          "B. Giương cao ngọn cờ độc lập dân tộc và phát huy vai trò hậu phương miền Nam vững chắc",
+          "C. Giương cao ngọn cờ độc lập dân tộc và chủ nghĩa xã hội nhằm phát huy sức mạnh toàn dân đánh Mỹ, cả nước đánh Mỹ",
+          "D. Giương cao ngọn cờ độc lập dân tộc và lãnh đạo miền Nam tiến hành xây dựng chủ nghĩa xã hội"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 153,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 15,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Chọn câu trả lời đúng và đầy đủ nhất: Bài học kinh nghiệm của cuộc Tổng tiến công và nổi dậy mùa xuân năm 1975 đối với cách mạng Việt Nam hiện nay là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Hết sức coi trọng công tác xây dựng Đảng, xây dựng lực lượng cách mạng ở miền Nam và lực lượng chiến đấu trong cả nước",
+          "B. Giương cao ngọn cờ độc lập dân tộc và lãnh đạo miền Nam tiến hành xây dựng chủ nghĩa xã hội",
+          "C. Coi trọng công tác xây dựng Đảng ở từng miền Bắc – Trung – Nam",
+          "D. Giương cao ngọn cờ độc lập dân tộc và phát huy vai trò hậu phương miền Nam vững chắc"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 154,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 16,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Sau 7/1954 Đảng ta xác định kẻ thù trực tiếp của nhân dân Việt Nam là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Thực dân Pháp",
+          "B. Chế độ Thực dân phong kiến",
+          "C. Đế quốc Mỹ",
+          "D. Phát xít Nhật"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 155,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 17,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Ai là người soạn thảo: “Đề cương đường lối cách mạng Việt Nam ở miền Nam” (8/1956)?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Lê Duẩn",
+          "B. Phạm Văn Đồng",
+          "C. Phạm Hùng",
+          "D. Trường Chinh"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 156,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 18,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Đảng Cộng sản phát động cuộc kháng chiến chống đế quốc Mỹ trên phạm vi toàn quốc bắt đầu từ năm nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. 1968",
+          "B. 1973",
+          "C. 1970",
+          "D. 1965"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 157,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 19,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Đường lối Cách mạng xã hội chủ nghĩa ở miền Bắc được thông qua tại Đại hội Đảng lần thứ mấy?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Đại hội đại biểu toàn quốc lần thứ II (2/1951)",
+          "B. Đại hội đại biểu toàn quốc lần thứ V (3/1982)",
+          "C. Đại hội đại biểu toàn quốc lần thứ III (9/1960)",
+          "D. Đại hội đại biểu toàn quốc lần thứ IV (12/1976)"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 158,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 20,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Quân dân miền Bắc đã đập tan cuộc tập kích chiến lược bằng B52 trên bầu trời Hà Nội tạo nên trận \"Điện Biên Phủ trên không\" vào thời gian nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. 1971",
+          "B. 1970",
+          "C. 1973",
+          "D. 1972"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 159,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 21,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Lá cờ chiến thắng đã được cắm trên Dinh Độc Lập vào ngày tháng năm nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. 1/6/1975",
+          "B. 2/9/1975",
+          "C. 30/4/1975",
+          "D. 1/5/1975"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 160,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 22,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Cuộc kháng chiến nào của Việt Nam đã làm thất bại âm mưu và thủ đoạn của chủ nghĩa đế quốc tiến công vào chủ nghĩa xã hội và cách mạng thế giới?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Kháng chiến chống thực dân Pháp",
+          "B. Kháng chiến chống quân Nguyên – Mông",
+          "C. Kháng chiến chống Mỹ",
+          "D. Kháng chiến chống phát xít Nhật"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 161,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 23,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Sau 1954 Đế quốc Mỹ với âm mưu biến miền Nam Việt Nam thành:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Thành trì của chủ nghĩa xã hội",
+          "B. Tay sai của thực dân Pháp",
+          "C. Thuộc địa kiểu mới của đế quốc Mỹ",
+          "D. Căn cứ địa cách mạng của Pháp"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 162,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 24,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Đế quốc Mỹ đã quyết định đưa quân viễn chinh Mỹ và quân các nước đồng minh vào chiến trường miền Nam trong chiến lược chiến tranh nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Chiến lược Việt Nam hóa chiến tranh",
+          "B. Chiến lược chiến tranh cục bộ",
+          "C. Chiến lược chiến tranh đơn phương",
+          "D. Chiến lược chiến tranh đặc biệt"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 163,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 25,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Hiệp định Pari về chấm dứt chiến tranh lập lại hòa bình ở Việt Nam được ký khi nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. 1973",
+          "B. 1971",
+          "C. 1974",
+          "D. 1972"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 164,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 26,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Miền Bắc được lập lại hòa bình sau sự kiện nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Hiệp định Pari được ký kết (27/1/1973)",
+          "B. \"Điện Biên Phủ trên không\" (12/1972)",
+          "C. Tổng tiến công nổi dậy tết Mậu Thân (31/1/1968)",
+          "D. Giải phóng hoàn toàn miền Nam thống nhất đất nước (30/4/1975)"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 165,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 27,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Thắng lợi nào của cách mạng Việt Nam đã mở ra kỷ nguyên mới cho dân tộc: kỷ nguyên cả nước hòa bình, thống nhất, cùng đi lên chủ nghĩa xã hội?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Tổng tiến công và nổi dậy mùa xuân 1975",
+          "B. Chiến tranh cục bộ năm 1968",
+          "C. Thắng lợi cách mạng Tháng Tám 1945",
+          "D. Chiến dịch Điện Biên Phủ 1954"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 166,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 28,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Những thuận lợi trong nước sau ngày Hiệp định Giơnevơ được ký kết (7/1954) là: (Chọn 02 đáp án)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Nhân dân cả nước có ý chí độc lập thống nhất đất nước",
+          "B. Đất nước bị chia cắt làm hai miền, có chế độ chính trị khác nhau",
+          "C. Miền Bắc hoàn toàn giải phóng, làm căn cứ địa hậu phương cho cả nước",
+          "D. Kinh tế miền Bắc nghèo nàn lạc hậu"
+        ],
+        "correct_answers": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": 167,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 29,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "question": "Lựa chọn đáp án ĐÚNG/SAI trong nhiệm vụ chủ yếu của Bộ Chính trị đề ra sau 1954 là:",
+        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "items": [
+          {
+            "statement": "Tăng cường và mở rộng hoạt động quan hệ quốc tế",
+            "correct": true
+          },
+          {
+            "statement": "Miền Bắc hàn gắn vết thương chiến tranh, phục hồi kinh tế quốc dân, ổn định đời sống nhân dân",
+            "correct": true
+          },
+          {
+            "statement": "Đưa miền Nam tiến hành xây dựng chủ nghĩa xã hội",
+            "correct": false
+          },
+          {
+            "statement": "Phát triển nền kinh tế - xã hội ở miền Nam",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": 168,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 30,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_categorize",
+        "question": "Kéo thả đáp án đúng vào cột dưới đây: Sau năm 1954 tình hình đất nước Việt Nam có những thuận lợi và khó khăn là:",
+        "instruction": "Kéo thả hoặc chạm chọn từng nội dung để phân loại vào 2 cột tương ứng",
+        "categories": [
+          {
+            "title": "1) Những khó khăn của Việt Nam sau 1954:",
+            "items": [
+              "Kinh tế miền Bắc nghèo nàn, lạc hậu",
+              "Đất nước chia làm hai miền, có chế độ chính trị khác nhau"
+            ]
+          },
+          {
+            "title": "2) Những thuận lợi của Việt Nam sau 1954:",
+            "items": [
+              "Miền Bắc hoàn toàn giải phóng, làm căn cứ địa hậu phương cho cả nước",
+              "Thế và lực của cách mạng lớn mạnh hơn trước sau chín năm kháng chiến"
+            ]
+          }
+        ],
+        "all_items": [
+          {
+            "text": "Kinh tế miền Bắc nghèo nàn, lạc hậu",
+            "category": "1) Những khó khăn của Việt Nam sau 1954:"
+          },
+          {
+            "text": "Đất nước chia làm hai miền, có chế độ chính trị khác nhau",
+            "category": "1) Những khó khăn của Việt Nam sau 1954:"
+          },
+          {
+            "text": "Miền Bắc hoàn toàn giải phóng, làm căn cứ địa hậu phương cho cả nước",
+            "category": "2) Những thuận lợi của Việt Nam sau 1954:"
+          },
+          {
+            "text": "Thế và lực của cách mạng lớn mạnh hơn trước sau chín năm kháng chiến",
+            "category": "2) Những thuận lợi của Việt Nam sau 1954:"
+          }
+        ]
+      },
+      {
+        "id": 169,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 31,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Chọn 03 đáp án đúng về đường lối chung của cách mạng Việt Nam giai đoạn 1961–1965 là: (Chọn 03 đáp án)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Xây dựng chủ nghĩa xã hội ở miền Nam, hoàn thành cuộc cách mạng dân chủ nhân dân ở miền Bắc",
+          "B. Tiến hành cách mạng dân tộc dân chủ nhân dân ở miền Nam",
+          "C. Thực hiện thống nhất nước nhà, hoàn thành độc lập và dân chủ trong cả nước",
+          "D. Đẩy mạnh cách mạng xã hội chủ nghĩa ở miền Bắc"
+        ],
+        "correct_answers": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": 170,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 32,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "question": "Xác định đáp án ĐÚNG/SAI về mối quan hệ và nhiệm vụ cách mạng của hai miền Nam – Bắc giai đoạn 1965-1975:",
+        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "items": [
+          {
+            "statement": "Miền Nam là tiền tuyến lớn",
+            "correct": true
+          },
+          {
+            "statement": "Miền Bắc là hậu phương lớn",
+            "correct": true
+          },
+          {
+            "statement": "Miền Bắc là tiền tuyến lớn",
+            "correct": false
+          },
+          {
+            "statement": "Miền Nam là hậu phương lớn",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": 171,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 33,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Đại hội lần thứ III (1960) của Đảng xác định đường lối chiến lược chung của cách mạng Việt Nam trong giai đoạn 1960 - 1965 là: (Chọn 02 đáp án)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Cách mạng xã hội chủ nghĩa ở miền Nam",
+          "B. Cách mạng dân tộc dân chủ nhân dân ở miền Bắc",
+          "C. Cách mạng xã hội chủ nghĩa ở miền Bắc",
+          "D. Cách mạng dân tộc dân chủ nhân dân ở miền Nam"
+        ],
+        "correct_answers": [
+          2,
+          3
+        ]
+      },
+      {
+        "id": 172,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 34,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Đại hội III (1960) đã đề ra đường lối chung trong thời kỳ quá độ lên chủ nghĩa xã hội ở miền Bắc là: (Chọn 03 đáp án đúng)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Đoàn kết toàn dân, phát huy truyền thống yêu nước, lao động cần cù của nhân dân",
+          "B. Xây dựng cuộc sống ấm no, hạnh phúc ở miền Bắc",
+          "C. Phát triển nền kinh tế tư bản chủ nghĩa ở miền Bắc",
+          "D. Đoàn kết với các nước xã hội chủ nghĩa, đưa miền Bắc tiến nhanh, tiến mạnh, tiến vững chắc"
+        ],
+        "correct_answers": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": 173,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 35,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "question": "Xác định đáp án ĐÚNG/SAI về tinh thần của nhân dân trong cuộc đấu tranh chống chiến tranh phá hoại của đế quốc Mỹ xâm lược:",
+        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "items": [
+          {
+            "statement": "“Vì chủ nghĩa xã hội”",
+            "correct": true
+          },
+          {
+            "statement": "“Tất cả vì miền Nam ruột thịt”",
+            "correct": true
+          },
+          {
+            "statement": "“Quyết tâm đánh thắng giặc Mỹ xâm lược”",
+            "correct": true
+          },
+          {
+            "statement": "“Đấu tranh vì giai cấp công – nông”",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": 174,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 36,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Những khó khăn trong nước Sau ngày Hiệp định Giơnevơ được ký kết (7/1954) là: (Chọn 02 đáp án)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Đất nước bị chia cắt làm hai miền, có chế độ chính trị khác nhau",
+          "B. Miền Bắc hoàn toàn giải phóng, làm căn cứ địa hậu phương cho cả nước",
+          "C. Đất nước thống nhất, hoàn toàn độc lập",
+          "D. Đế quốc Mỹ trở thành kẻ thù trực tiếp của nhân dân Việt Nam"
+        ],
+        "correct_answers": [
+          0,
+          3
+        ]
+      },
+      {
+        "id": 175,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 37,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Điền những từ còn thiếu vào chỗ trống để hoàn thiện câu nói trong Thư chúc mừng năm mới (1969) của chủ tịch Hồ Chí Minh:",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "\"Vì độc lập, vì tự do, đánh cho Mỹ _________, đánh cho ngụy _________.\"",
+            "right": "Cút, nhào"
+          }
+        ],
+        "options_pool": [
+          "Cút, nhào",
+          "Chết, run",
+          "Chạy, sợ"
+        ]
+      },
+      {
+        "id": 176,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 38,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Trong quá trình chỉ đạo thực tiễn của Đảng Cộng sản cần tránh những biểu hiện nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Tin vào tương lai tươi sáng",
+          "B. Lạc quan vào thành công",
+          "C. Tin tưởng vào thành công của cách mạng",
+          "D. Biểu hiện nóng vội, chủ quan, duy ý chí trong xây dựng chủ nghĩa xã hội"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 177,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 39,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Chủ trương xuyên suốt quá trình lãnh đạo của Đảng Cộng sản Việt Nam trong cuộc kháng chiến chống Mỹ cứu nước và trong giai đoạn hiện nay là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Xây dựng chính quyền nhân dân",
+          "B. Giương cao ngọn cờ độc lập dân tộc và chủ nghĩa xã hội",
+          "C. Giương cao tinh thần đấu tranh chống giặc nội xâm",
+          "D. Xây dựng chế độ xã hội mới"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 178,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 40,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Thắng lợi vĩ đại của cuộc Tổng tiến công và nổi dậy mùa xuân năm 1975 đã kết thúc cuộc cách mạng:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Cách mạng xã hội chủ nghĩa trên phạm vi cả nước",
+          "B. Cách mạng tư sản trên phạm vi cả nước",
+          "C. Cách mạng dân tộc dân chủ nhân dân trên phạm vi cả nước",
+          "D. Cách mạng vô sản trên phạm vi cả nước"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 179,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 1,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Đại hội nào của Đảng Cộng sản Việt Nam đã tổng kết nguyên nhân thắng lợi, ý nghĩa lịch sử và những kinh nghiệm của cuộc kháng chiến chống Mỹ, cứu nước?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Đại hội VI",
+          "B. Đại hội V",
+          "C. Đại hội III",
+          "D. Đại hội IV"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 180,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 2,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Đại hội lần thứ IV của Đảng họp trong thời gian nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Tháng 4/1977",
+          "B. Tháng 4/1975",
+          "C. Tháng 12/1975",
+          "D. Tháng 12/1976"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 181,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 3,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Chủ trương quan trọng nhất đặt ra trong Hội nghị lần thứ 24 Ban Chấp hành Trung ương Đảng khóa III (8/1975)?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Thực hiện đường lối đổi mới",
+          "B. Tập trung xây dựng chủ nghĩa xã hội ở miền Bắc",
+          "C. Tập trung lực lượng đánh Mỹ cứu nước",
+          "D. Tích cực, khẩn trương hoàn thành thống nhất nước nhà"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 182,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 4,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Ngày 25/4/1976, ở Việt Nam đã diễn ra sự kiện lịch sử quan trọng gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Kì họp thứ nhất Quốc hội khóa VI",
+          "B. Tổng tuyển cử bầu Quốc hội chung",
+          "C. Đại hội đại biểu toàn quốc lần thứ IV của Đảng Cộng sản Việt Nam",
+          "D. Hội nghị hiệp thương chính trị thống nhất đất nước"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 183,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 5,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Nội dung nào dưới đây không phải là ý nghĩa của việc hoàn thành thống nhất đất nước về mặt nhà nước?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Hoàn thành cách mạng dân tộc dân chủ nhân dân",
+          "B. Tiếp tục hoàn thành thống nhất đất nước trên tất cả các lĩnh vực",
+          "C. Hoàn thành cách mạng xã hội chủ nghĩa",
+          "D. Tạo khả năng to lớn để bảo vệ tổ quốc và mở rộng quan hệ ngoại giao"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 184,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 6,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Đâu không phải là thuận lợi cơ bản của Việt Nam sau năm 1975?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Cách mạng dân tộc dân chủ nhân dân hoàn thành trên phạm vi cả nước",
+          "B. Các thế lực thù địch chống phá cách mạng đã được dẹp yên",
+          "C. Đất nước đã hoà bình, thống nhất",
+          "D. Uy tín Việt Nam trên thế giới được nâng cao"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 185,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 7,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Nội dung nào dưới đây phản ánh không đúng về ý nghĩa của việc hoàn thành thống nhất đất nước về mặt nhà nước (1975 - 1976)?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Tạo nên những khả năng to lớn để bảo vệ Tổ quốc và mở rộng quan hệ quốc tế",
+          "B. Tạo điều kiện thuận lợi để tiếp tục hoàn thành thống nhất trên các lĩnh vực còn lại",
+          "C. Tạo nên sức mạnh tổng hợp cho cả dân tộc",
+          "D. Tạo điều kiện thuận lợi để Việt Nam gia nhập ASEAN"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 186,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 8,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "So với việc ưu tiên phát triển công nghiệp nặng được đề ra trong Đại hội IV năm 1976, trong giai đoạn hiện nay, đường lối phát triển kinh tế đặt ra ưu tiên phát triển:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Công nghiệp nặng",
+          "B. Nông nghiệp",
+          "C. Phát triển kinh tế công - nông - thương nghiệp, dịch vụ một cách hợp lý",
+          "D. Công nghiệp nhẹ"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 187,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 9,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Hội nghị nào của Ban chấp hành Trung ương Đảng khóa V quyết định phải dứt khoát xóa bỏ cơ chế tập trung quan liêu bao cấp, thực hiện hạch toán kinh doanh xã hội chủ nghĩa?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Hội nghị lần thứ mười (5/1986)",
+          "B. Hội nghị lần thứ chín (12/1985)",
+          "C. Hội nghị lần thứ tám (6/1985)",
+          "D. Hội nghị Bộ chính trị (4/1988)"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 188,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 10,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Nội dung Hội nghị Trung ương 8 (6/1985) là gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Khoán sản phẩm cho người lao động",
+          "B. Xóa bỏ cơ chế tập trung, quan liêu bao cấp",
+          "C. Giải quyết vấn đề phân phối lưu thông",
+          "D. Giao quyền chủ động sản xuất kinh doanh và quyền tự chủ về tài chính cho các doanh nghiệp quốc doanh"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 189,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 11,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Sau đại thắng mùa Xuân 1975, nhiệm vụ cấp thiết hàng đầu của cả nước ta là gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Thống nhất nước nhà về mặt Nhà nước",
+          "B. Mở rộng quan hệ giao lưu với các nước",
+          "C. Ổn định tình hình chính trị - xã hội ở miền Nam",
+          "D. Khắc phục hậu quả chiến tranh và phát triển kinh tế"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 190,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 12,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Chọn các đáp án đúng trong những đáp án dưới đây: Mục tiêu cơ bản của kế hoạch phát triển kinh tế và văn hóa (1976 - 1980) là: (Sinh viên chọn 2 phương án đúng nhất)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Xây dựng một bước cơ sở vật chất - kĩ thuật của chủ nghĩa xã hội",
+          "B. Thực hiện đường lối đổi mới",
+          "C. Cải thiện một bước đời sống vật chất và văn hóa của nhân dân lao động",
+          "D. Cải tạo xã hội chủ nghĩa trong các vùng mới giải phóng ở miền Nam"
+        ],
+        "correct_answers": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": 191,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 13,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Nền kinh tế của ta sau 5 năm vẫn còn mất cân đối, sản xuất phát triển chậm, thu nhập quốc dân và năng suất lao động thấp, đời sống nhân dân còn gặp nhiều khó khăn. Đó là những hạn chế của thời kì nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Thực hiện kế hoạch 5 năm lần 1 (1960 - 1965)",
+          "B. Thực hiện kế hoạch 5 năm (1981 - 1985)",
+          "C. Thời kì khôi phục kinh tế miền Bắc (1968 - 1973)",
+          "D. Thực hiện kế hoạch 5 năm (1976 - 1980)"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 192,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 14,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "(Chọn đáp án sai) Thành tựu nổi bật trong tổng kết chặng đường 10 năm (1975 - 1986) là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Thành tựu quan trọng trong xây dựng chủ nghĩa xã hội",
+          "B. Thực hiện thành công đường lối đổi mới",
+          "C. Giành thắng lợi to lớn trong sự nghiệp bảo vệ Tổ quốc và làm nghĩa vụ quốc tế",
+          "D. Thực hiện thắng lợi chủ trương thống nhất nước nhà về mặt nhà nước"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 193,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 15,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Nội dung nào không phản ánh tình trạng khủng hoảng trầm trọng về kinh tế đất nước ta trong thời kì 1980 - 1985?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Vấn đề lương thực chưa được giải quyết",
+          "B. Văn hóa - giáo dục chưa được coi trọng",
+          "C. Đời sống nhân dân còn khó khăn, chưa ổn định",
+          "D. Hàng tiêu dùng còn khan hiếm"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 194,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 16,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Đại hội nào đã đổi tên Đảng Lao động Việt Nam thành Đảng Cộng sản Việt Nam?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Đại hội IV",
+          "B. Đại hội V",
+          "C. Đại hội III",
+          "D. Đại hội VI"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 195,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 17,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Một trong những đặc điểm lớn của cách mạng Việt Nam trong giai đoạn mới được đặt ra trong Đại hội lần thứ IV (1976) của Đảng ta là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Miền Bắc bắt tay vào xây dựng chủ nghĩa xã hội",
+          "B. Nền kinh tế đạt được nhiều thành tựu rực rỡ",
+          "C. Nền kinh tế phổ biến sản xuất nhỏ tiến thẳng lên chủ nghĩa xã hội, bỏ qua giai đoạn phát triển tư bản chủ nghĩa",
+          "D. Thực hiện nền kinh tế tập trung, quan liêu, bao cấp"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 196,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 18,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Trong những năm đầu sau kháng chiến chống Mỹ thắng lợi, nhiệm vụ trọng tâm của Việt Nam là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Hoàn thành thống nhất đất nước về mặt nhà nước",
+          "B. Đi lên xây dựng CNXH",
+          "C. Thành lập chính quyền ở những vùng mới giải phóng",
+          "D. Xây dựng và củng cố chính quyền cách mạng"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 197,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 19,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Đại hội toàn quốc lần thứ V của Đảng Cộng sản Việt Nam họp vào thời gian nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Từ ngày 27 đến 31/3/1982",
+          "B. Từ ngày 27 đến 31/3/1980",
+          "C. Từ ngày 27 đến 31/3/1981",
+          "D. Từ ngày 27 đến 31/3/1985"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 198,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 20,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Từ năm 1946 đến 1980, đã ba lần Quốc hội thông qua Hiến pháp, đó là những Hiến pháp nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Hiến pháp 1946; Hiến pháp 1960; Hiến pháp 1980",
+          "B. Hiến pháp 1946; Hiến pháp 1975; Hiến pháp 1980",
+          "C. Hiến pháp 1946; Hiến pháp 1976; Hiến pháp 1980",
+          "D. Hiến pháp 1946; Hiến pháp 1959; Hiến pháp 1980"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 199,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 21,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Một trong những nhiệm vụ cơ bản của kế hoạch phát triển kinh tế và văn hóa (1976 - 1980) là gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Xây dựng cơ sở vật chất-kỹ thuật của chủ nghĩa xã hội",
+          "B. Xây dựng nền văn hóa đậm đà bản sắc văn hóa dân tộc",
+          "C. Thực hiện đổi mới",
+          "D. Xây dựng nền kinh tế nhiều thành phần"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 200,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 22,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Nguyên nhân chủ yếu dẫn đến sự khủng hoảng trầm trọng về kinh tế - xã hội trong những năm 1980 - 1985?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Do hậu quả chiến tranh",
+          "B. Do sai lầm, khuyết điểm trong việc lãnh đạo, quản lí",
+          "C. Do quan hệ giữa Việt Nam và Trung Quốc không bình thường",
+          "D. Do chính sách cấm vận của Mĩ"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 201,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 23,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Quốc hội nước Việt Nam thống nhất ra đời sau cuộc Tổng tuyển cử bầu Quốc hội chung của cả nước (25/4/1976) là Quốc hội khoá mấy?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Khoá V",
+          "B. Khoá VII",
+          "C. Khoá IV",
+          "D. Khoá VI"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 202,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 24,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Đại hội lần thứ IV của Đảng đã xác định mục tiêu bao trùm của cách mạng xã hội chủ nghĩa ở Việt Nam là?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc",
+          "B. Xây dựng chế độ làm chủ tập thể xã hội chủ nghĩa",
+          "C. Hoàn thành cuộc cách mạng dân chủ nhân dân",
+          "D. Hoàn thành cách mạng xã hội chủ nghĩa"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 203,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 25,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Đại hội lần thứ V của Đảng đã khẳng định điều gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Thực hiện công nghiệp hóa và hiện đại hóa đất nước",
+          "B. Thực hiện công cuộc đổi mới đất nước",
+          "C. Thực hiện công cuộc đổi mới",
+          "D. Tiếp tục thực hiện đường lối cách mạng xã hội chủ nghĩa đã vạch ra từ Đại hội lần thứ IV"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 204,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 26,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Tên nước Cộng hòa Xã hội chủ nghĩa Việt Nam ra đời từ khi nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Tại Đại hội đại biểu toàn quốc lần thứ IV của Đảng (12/1976)",
+          "B. Tại Kì họp đầu tiên Quốc hội khóa VI (7/1976)",
+          "C. Tại Hội nghị lần thứ 24 Ban Chấp hành Trung ương Đảng (9/1975)",
+          "D. Trong “Tuyên ngôn độc lập” (02/09/1945)"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 205,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 27,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Quân đội nhân dân Việt Nam đã giúp các lực lượng cách mạng Cam-pu-chia giải phóng thủ đô Phnôm Pênh vào thời gian nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Ngày 22/12/1978",
+          "B. Ngày 7/1/1979",
+          "C. Ngày 18/3/1979",
+          "D. Ngày 17/2/1979"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 206,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 28,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Tại Đại hội Đảng V, nội dung, bước đi, cách làm để thực hiện công nghiệp hóa xã hội chủ nghĩa trong chặng đường đầu tiên của thời kỳ quá độ lên CNXH ở nước ta được xác định là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Tập trung phát triển nông nghiệp, coi nông nghiệp là mặt trận hàng đầu",
+          "B. Đầu tư cơ sở vật chất kỹ thuật cho phát triển công nghiệp nhẹ",
+          "C. Đổi mới cơ chế quản lý kinh tế, giải quyết vấn đề phân phối và lưu thông",
+          "D. Phát triển nền kinh tế nhiều thành phần dưới sự điều tiết của nhà nước"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 207,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 29,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Ý nghĩa quan trọng nhất của kì họp thứ nhất Quốc hội nước Việt Nam thống nhất (24/6- 3/7/1976) là:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Tạo điều kiện để hoàn thành thống nhất đất nước trên các lĩnh vực còn lại",
+          "B. Đề ra chủ trương biện pháp để cả nước đi lên chủ nghĩa xã hội",
+          "C. Tạo điều kiện để cả nước đi lên chủ nghĩa xã hội",
+          "D. Hoàn thành thống nhất đất nước về mặt nhà nước"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 208,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 30,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Khắc phục những hạn chế trong chủ trương phát triển kinh tế đặt ra tại Đại hội V, hiện nay, Đảng chủ trương:",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Không cần thiết duy trì nền kinh tế nhiều thành phần",
+          "B. Ưu tiên phát triển công nghiệp nặng",
+          "C. Chỉ ưu tiên, tập trung phát triển kinh tế nhà nước",
+          "D. Chủ trương phát triển nền kinh tế hàng hóa nhiều thành phần"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 209,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 31,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Điền từ còn thiếu vào chỗ trống để hoàn thành nhận định sau:",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "Giai đoạn 1975-1981, Đảng và Nhà nước ta tập trung đẩy mạnh công cuộc cải tạo xã hội chủ nghĩa ở miền Nam, đặc biệt là cải tạo _____và kinh tế tư bản tư doanh.",
+            "right": "Tư sản công thương nghiệp"
+          }
+        ],
+        "options_pool": [
+          "Tư sản công thương nghiệp",
+          "Kinh tế tập thể",
+          "Kinh tế thị trường",
+          "Hợp tác xã nông nghiệp",
+          "Doanh nghiệp nhà nước"
+        ]
+      },
+      {
+        "id": 210,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 32,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Cuộc chiến đấu bảo vệ Tổ quốc ở biên giới Tây Nam và phía Bắc vào cuối thập niên 1970 có ý nghĩa gì? (chọn 2 đáp án đúng)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Góp phần mở rộng ảnh hưởng của Việt Nam tại khu vực Đông Nam Á",
+          "B. Thể hiện quyết tâm bảo vệ độc lập, chủ quyền và toàn vẹn lãnh thổ của dân tộc",
+          "C. Khẳng định vai trò lãnh đạo đúng đắn của Đảng trong sự nghiệp bảo vệ Tổ quốc",
+          "D. Đưa Việt Nam trở thành thành viên chính thức của ASEAN"
+        ],
+        "correct_answers": [
+          1,
+          2
+        ]
+      },
+      {
+        "id": 211,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 33,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_categorize",
+        "question": "Kéo thả các đáp án đúng vào các cột sau:",
+        "instruction": "Kéo thả hoặc chạm chọn từng nội dung để phân loại vào 2 cột tương ứng",
+        "categories": [
+          {
+            "title": "Nội dung Đại hội IV là:",
+            "items": [
+              "Tổng kết quá trình kháng chiến chống Mỹ, cứu nước",
+              "Đề ra phương hướng, nhiệm vụ cách mạng trong thời kỳ mới",
+              "Thông qua Kế hoạch 5 năm lần thứ hai (1976–1980)"
+            ]
+          },
+          {
+            "title": "Ý nghĩa của Đại hội IV (1976) là:",
+            "items": [
+              "Khẳng định thắng lợi hoàn toàn của cách mạng dân tộc, dân chủ nhân dân",
+              "Đánh dấu bước chuyển sang thời kỳ cả nước cùng tiến lên chủ nghĩa xã hội",
+              "Là Đại hội đầu tiên sau khi đất nước thống nhất"
+            ]
+          }
+        ],
+        "all_items": [
+          {
+            "text": "Tổng kết quá trình kháng chiến chống Mỹ, cứu nước",
+            "category": "Nội dung Đại hội IV là:"
+          },
+          {
+            "text": "Đề ra phương hướng, nhiệm vụ cách mạng trong thời kỳ mới",
+            "category": "Nội dung Đại hội IV là:"
+          },
+          {
+            "text": "Thông qua Kế hoạch 5 năm lần thứ hai (1976–1980)",
+            "category": "Nội dung Đại hội IV là:"
+          },
+          {
+            "text": "Khẳng định thắng lợi hoàn toàn của cách mạng dân tộc, dân chủ nhân dân",
+            "category": "Ý nghĩa của Đại hội IV (1976) là:"
+          },
+          {
+            "text": "Đánh dấu bước chuyển sang thời kỳ cả nước cùng tiến lên chủ nghĩa xã hội",
+            "category": "Ý nghĩa của Đại hội IV (1976) là:"
+          },
+          {
+            "text": "Là Đại hội đầu tiên sau khi đất nước thống nhất",
+            "category": "Ý nghĩa của Đại hội IV (1976) là:"
+          }
+        ]
+      },
+      {
+        "id": 212,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 34,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Thực hiện nghị quyết của Đại hội V, Hội nghị Trung ương 6 (7/1984) chủ trương tập trung một số vấn đề cấp bách về phân phối và lưu thông là: (chọn 2 đáp án đúng)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Thực hiện điều chỉnh giá cả, tiền lương, tài chính cho phù hợp với thực tế",
+          "B. Tách rời phát triển kinh tế với tăng cường quốc phòng",
+          "C. Đẩy mạnh thu mua nắm nguồn hàng, quản lý chặt chẽ thị trường tự do",
+          "D. Phải tiến hành cải cách kinh tế thị trường triệt để"
+        ],
+        "correct_answers": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": 213,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 35,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "question": "Hãy chỉ ra các phát biểu sau là Đúng hay Sai:",
+        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "items": [
+          {
+            "statement": "Đại hội V đã khởi xướng công cuộc đổi mới trên tất cả các lĩnh vực",
+            "correct": false
+          },
+          {
+            "statement": "Đại hội V diễn ra khi cả nước đang chuyển từ chiến tranh sang thời bình, đối mặt nhiều khó khăn kinh tế - xã hội",
+            "correct": true
+          },
+          {
+            "statement": "Đại hội V diễn ra trong bối cảnh đất nước vừa hoàn thành thống nhất và bước vào thời kỳ đổi mới toàn diện",
+            "correct": false
+          },
+          {
+            "statement": "Đại hội V của Đảng diễn ra vào tháng 3 năm 1982 tại Hà Nội",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "id": 214,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 36,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Trong giai đoạn 1975–1981, Nhà nước ta đã thực hiện những chính sách kinh tế nào? (chọn 2 đáp án đúng)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Áp dụng mô hình kinh tế kế hoạch hóa tập trung, quan liêu, bao cấp",
+          "B. Thực hiện cải tạo xã hội chủ nghĩa đối với nông nghiệp, công thương nghiệp tư bản tư doanh",
+          "C. Xóa bỏ hoàn toàn kinh tế tư nhân, chỉ giữ lại kinh tế quốc doanh",
+          "D. Phát triển kinh tế thị trường theo định hướng xã hội chủ nghĩa"
+        ],
+        "correct_answers": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": 215,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 37,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Những nhiệm vụ cơ bản được xác định tại Đại hội V (1982) của Đảng là: (chọn 2 đáp án đúng)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Ổn định và phát triển kinh tế, cải thiện đời sống nhân dân",
+          "B. Giữ vững an ninh quốc phòng, tăng cường xây dựng Đảng",
+          "C. Tập trung phát triển dịch vụ và du lịch",
+          "D. Mở rộng quan hệ ngoại giao với các nước tư bản phát triển"
+        ],
+        "correct_answers": [
+          0,
+          1
+        ]
+      },
+      {
+        "id": 216,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 38,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Sau Đại thắng mùa Xuân 1975, Đảng ta xác định nhiệm vụ trọng tâm của cả nước là gì? (chọn 2 đáp án đúng)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Khắc phục hậu quả chiến tranh, ổn định đời sống nhân dân",
+          "B. Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước",
+          "C. Bắt đầu tiến trình xây dựng chủ nghĩa xã hội trên cả nước",
+          "D. Tiến hành thống nhất đất nước về mặt nhà nước"
+        ],
+        "correct_answers": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": 217,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 39,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Đại hội IV của Đảng đã xác định mục tiêu tổng quát của cách mạng Việt Nam là gì? (chọn 3 đáp án đúng)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Thực hiện công nghiệp hóa xã hội chủ nghĩa, đưa nước ta trở thành nước công nghiệp",
+          "B. Đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước",
+          "C. Xây dựng đất nước thống nhất, độc lập, dân chủ và giàu mạnh",
+          "D. Cả nước tiến lên chủ nghĩa xã hội"
+        ],
+        "correct_answers": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "id": 218,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 40,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Đâu là nội dung, bước đi để thực hiện công nghiệp hóa xã hội chủ nghĩa trong chặng đường đầu tiên được đề ra tại Đại hội V (1982) của Đảng? (chọn 2 đáp án đúng)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Cải cách hành chính theo mô hình phương Tây",
+          "B. Kết hợp nông nghiệp, công nghiệp hàng tiêu dùng và công nghiệp nặng trong cơ cấu công nông nghiệp hợp lý",
+          "C. Tự do hóa thương mại và tư nhân hóa doanh nghiệp nhà nước",
+          "D. Tập trung sức phát triển mạnh nông nghiệp, coi nông nghiệp là mặt trận hàng đầu"
+        ],
+        "correct_answers": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": 219,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 41,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "question": "Hãy chỉ ra các phát biểu sau là Đúng hay Sai:",
+        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "items": [
+          {
+            "statement": "Đại hội V đề ra kế hoạch phát triển kinh tế 5 năm (1981–1985)",
+            "correct": true
+          },
+          {
+            "statement": "Đại hội V nhấn mạnh yêu cầu giữ vững quốc phòng, an ninh, và trật tự xã hội",
+            "correct": true
+          },
+          {
+            "statement": "Đại hội V chủ trương xóa bỏ hoàn toàn kinh tế tư nhân trong thời kỳ quá độ",
+            "correct": false
+          },
+          {
+            "statement": "Đại hội V xác định mục tiêu trước mắt là ổn định kinh tế và cải thiện đời sống nhân dân",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "id": 220,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 42,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Điền từ còn thiếu vào chỗ trống để hoàn thành nhận định sau:",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "Sau ngày giải phóng miền Nam (30/4/1975), nhiệm vụ trọng tâm của cách mạng Việt Nam là xây dựng ______ và bảo vệ vững chắc Tổ quốc xã hội chủ nghĩa.\"",
+            "right": "Chủ nghĩa xã hội"
+          }
+        ],
+        "options_pool": [
+          "Chủ nghĩa xã hội",
+          "Nền dân chủ tư sản",
+          "Chủ nghĩa tư bản",
+          "Kinh tế thị trường"
+        ]
+      },
+      {
+        "id": 221,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 43,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Đại hội III (1960) đã đề ra đường lối chung trong thời kỳ quá độ lên chủ nghĩa xã hội ở miền Bắc là: (Chọn 03 đáp án đúng)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Đoàn kết toàn dân, phát huy truyền thống yêu nước, lao động cần cù của nhân dân",
+          "B. Đoàn kết với các nước xã hội chủ nghĩa, đưa miền Bắc tiến nhanh, tiến mạnh, tiến vững chắc",
+          "C. Phát triển nền kinh tế tư bản chủ nghĩa ở miền Bắc",
+          "D. Xây dựng cuộc sống ấm no, hạnh phúc ở miền Bắc"
+        ],
+        "correct_answers": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": 222,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 44,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Chọn đáp án 03 đáp án đúng về những phong trào thực hiện nghị quyết của Đảng và theo Lời kêu gọi của chủ tịch Hồ Chí Minh giai đoạn 1965 – 1968:",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Phong trào \"Thanh niên làm theo lời Bác\"",
+          "B. Phong trào \"Tay cày, tay súng\"",
+          "C. Phong trào \"Ba sẵn sàng\"",
+          "D. Phong trào \"nhằm thẳng quân thù mà bắn\""
+        ],
+        "correct_answers": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": 223,
+        "subject": "lich_su_dang",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 45,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "question": "Tìm ra đáp án ĐÚNG/SAI về những thuận lợi của Việt Nam sau cách mạng Tháng Tám năm 1945:",
+        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "items": [
+          {
+            "statement": "Đảng Cộng sản trở thành Đảng cầm quyền lãnh đạo cách mạng trong cả nước",
+            "correct": true
+          },
+          {
+            "statement": "Hệ thống chính quyền cách mạng mới được thiết lập, còn rất non trẻ về mọi mặt",
+            "correct": false
+          },
+          {
+            "statement": "Các hủ tục lạc hậu, thói hư, tật xấu, tệ nạn xã hội chưa được khắc phục",
+            "correct": false
+          },
+          {
+            "statement": "Hình thành hệ thống chính quyền cách mạng với bộ máy thống nhất từ Trung ương đến cơ sở, ra sức phục vụ lợi ích của Tổ quốc, nhân dân",
+            "correct": true
+          }
         ]
       }
     ]

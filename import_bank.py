@@ -101,7 +101,7 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
                 txt_lower = txt.lower().rstrip('.')
                 if txt_lower in ['đúng', 'sai']:
                     if curr_statement:
-                        clean_stmt = re.sub(r'\s*[-–—]+>\s*$', '', curr_statement).strip()
+                        clean_stmt = re.sub(r'\s*(?:[-–—]+>?|:)\s*$', '', curr_statement).strip()
                         items_tf.append({
                             'statement': clean_stmt,
                             'correct': (txt_lower == 'đúng')
@@ -161,9 +161,21 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
                 and (cell_has_red(table.rows[1].cells[0]) or cell_has_red(table.rows[1].cells[1]))
             )
 
+            def norm_blank(s):
+                return re.sub(r'[\s_."\u201c\u201d]+', '', s).lower()
+
+            table_left_norms = {
+                norm_blank(clean_text(r.cells[0].text))
+                for r in table.rows if len(r.cells) >= 1
+            }
+            filtered_contexts = [
+                cp for cp in context_paragraphs
+                if norm_blank(cp) not in table_left_norms
+            ]
+
             full_question = prompt
-            if context_paragraphs:
-                full_question = prompt + "\n\n" + "\n\n".join(context_paragraphs)
+            if filtered_contexts:
+                full_question = prompt + "\n\n" + "\n\n".join(filtered_contexts)
 
             if is_categorize_table:
                 col_titles = [
