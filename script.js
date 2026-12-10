@@ -326,6 +326,7 @@ function switchSubject(subjectId) {
   updateSubjectUI(subObj);
 
   currentLesson = 'all';
+  updateLessonTabCounts();
   updateLessonTabsUI();
 
   // Reset quiz states
@@ -333,14 +334,18 @@ function switchSubject(subjectId) {
   streak = 0;
   maxStreak = 0;
   questionStates = {};
-  updateScoreAndStreakUI();
+  updateScoreboard();
 
   const summaryScreen = document.getElementById('summary-screen');
   if (summaryScreen) summaryScreen.style.display = 'none';
 
+  const navBar = document.querySelector('.arena-nav-bar');
   if (allQuestions.length === 0) {
+    if (navBar) navBar.style.display = 'none';
+    hideFeedbackBanner();
     renderEmptySubjectArena(subObj);
   } else {
+    if (navBar) navBar.style.display = '';
     applyFiltersAndReset(0);
   }
 
@@ -386,11 +391,15 @@ function updateSubjectUI(subObj) {
 
 function renderEmptySubjectArena(subObj) {
   const arena = document.getElementById('quizizz-arena');
+  const heroCard = document.getElementById('question-hero-card');
   const summaryScreen = document.getElementById('summary-screen');
+  const navBar = document.querySelector('.arena-nav-bar');
   if (summaryScreen) summaryScreen.style.display = 'none';
-  if (!arena) return;
+  if (arena) arena.style.display = 'flex';
+  if (navBar) navBar.style.display = 'none';
+  if (!heroCard) return;
 
-  arena.innerHTML = `
+  heroCard.innerHTML = `
     <div class="subject-empty-arena">
       <div class="empty-arena-icon">${subObj.icon || '📚'}</div>
       <div class="empty-arena-title">Môn: ${escapeHtml(subObj.name)}</div>
@@ -408,7 +417,10 @@ function renderEmptySubjectArena(subObj) {
       </div>
       <div style="display:flex; justify-content:center; gap:0.75rem; flex-wrap:wrap;">
         <button class="btn-action" onclick="switchSubject('lich_su_dang')" style="background:#4f46e5; color:white; border:none; padding:0.65rem 1.25rem; border-radius:10px; font-weight:700; cursor:pointer;">
-          🏛️ Làm thử môn Lịch sử ĐCSVN (45 câu chuẩn)
+          🏛️ Làm môn Lịch sử ĐCSVN
+        </button>
+        <button class="btn-action" onclick="switchSubject('ql_yeu_cau')" style="background:#0ea5e9; color:white; border:none; padding:0.65rem 1.25rem; border-radius:10px; font-weight:700; cursor:pointer;">
+          📊 Làm môn PT & Quản lý yêu cầu
         </button>
         <a href="admin.html" target="_blank" class="btn-admin-link">
           📊 Bảng giám sát học viên realtime (Admin)
