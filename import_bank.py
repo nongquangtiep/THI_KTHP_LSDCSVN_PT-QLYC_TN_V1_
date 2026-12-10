@@ -47,21 +47,60 @@ def is_red_run(r):
             return True
     return False
 
+def explode_paragraph_lines(p):
+    """Tách đoạn văn có chứa ngắt dòng mềm (Shift+Enter / \\n) thành từng dòng độc lập kèm trạng thái bôi đỏ."""
+    if not p.runs:
+        raw = p.text or ""
+        return [{'raw': seg, 'text': clean_text(seg), 'has_red': False} for seg in raw.split('\n') if clean_text(seg)]
+
+    lines = []
+    cur_raw = []
+    cur_red = False
+
+    for r in p.runs:
+        r_txt = r.text or ""
+        if not r_txt:
+            continue
+        r_red = is_red_run(r)
+        parts = r_txt.split('\n')
+        for idx, part in enumerate(parts):
+            if part:
+                cur_raw.append(part)
+                if clean_text(part) and r_red:
+                    cur_red = True
+            if idx < len(parts) - 1:
+                raw_joined = ''.join(cur_raw)
+                cleaned = clean_text(raw_joined)
+                if cleaned:
+                    lines.append({'raw': raw_joined, 'text': cleaned, 'has_red': cur_red})
+                cur_raw = []
+                cur_red = False
+
+    if cur_raw:
+        raw_joined = ''.join(cur_raw)
+        cleaned = clean_text(raw_joined)
+        if cleaned:
+            lines.append({'raw': raw_joined, 'text': cleaned, 'has_red': cur_red})
+
+    return lines
+
 def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_start=1):
     doc = docx.Document(file_path)
-    elements = []
+    stream = []
     for child in doc.element.body:
         if isinstance(child, CT_P):
-            elements.append(('p', docx.text.paragraph.Paragraph(child, doc)))
+            p = docx.text.paragraph.Paragraph(child, doc)
+            for ln in explode_paragraph_lines(p):
+                stream.append(('line', ln))
         elif isinstance(child, CT_Tbl):
-            elements.append(('table', docx.table.Table(child, doc)))
+            stream.append(('table', docx.table.Table(child, doc)))
 
     q_blocks = []
     curr_q = None
 
-    for kind, el in elements:
-        if kind == 'p':
-            txt = clean_text(el.text)
+    for kind, el in stream:
+        if kind == 'line':
+            txt = el['text']
             m = re.match(r'^Câu\s*(\d+)[:.]?\s*(.*)', txt, re.IGNORECASE)
             if m:
                 if curr_q:
@@ -87,17 +126,16 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
         q_id = id_start + b_idx
 
         tables = [el for kind, el in items if kind == 'table']
-        p_texts = [clean_text(el.text) for kind, el in items if kind == 'p' and clean_text(el.text)]
+        line_objs = [el for kind, el in items if kind == 'line' and el['text']]
+        p_texts = [ln['text'] for ln in line_objs]
 
         # 1. Dạng câu hỏi Đúng / Sai (True / False)
         is_tf = any(p.lower().rstrip('.') in ['đúng', 'sai'] for p in p_texts) or 'đúng/sai' in prompt.lower()
         if is_tf and not tables:
             items_tf = []
             curr_statement = None
-            for kind, el in items:
-                if kind != 'p': continue
-                txt = clean_text(el.text)
-                if not txt: continue
+            for ln in line_objs:
+                txt = ln['text']
                 txt_lower = txt.lower().rstrip('.')
                 if txt_lower in ['đúng', 'sai']:
                     if curr_statement:
@@ -134,31 +172,50 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
             pool_candidates = []
             context_paragraphs = []
 
-            for kind, el in items:
-                if kind == 'p':
-                    raw_txt = el.text
-                    if not raw_txt: continue
-                    clean_p = clean_text(raw_txt)
-                    if len(clean_p) > 100 or '___' in clean_p:
-                        context_paragraphs.append(clean_p)
+            for ln in line_objs:
+                raw_txt = ln['raw']
+                clean_p = ln['text']
+                if not clean_p or re.match(r'^[.,;:!?]+$', clean_p):
+                    continue
+
+                has_multi_sep = bool(re.search(r'\t|[ \xa0]{3,}', raw_txt))
+                has_blank = bool(re.search(r'_{2,}', clean_p))
+
+                if has_blank or (len(clean_p) > 100 and not has_multi_sep):
+                    context_paragraphs.append(clean_p)
+                    continue
+
+                chunks = [clean_text(c) for c in re.split(r'(?:\t|[ \xa0]{3,}|\n|\r)+', raw_txt) if clean_text(c)]
+                for c in chunks:
+                    if re.match(r'^[.,;:!?]+$', c) or re.match(r'^Sinh viên chọn.*', c, re.IGNORECASE):
                         continue
+                    pool_candidates.append(c)
 
-                    chunks = [clean_text(c) for c in re.split(r'[\t\n\r]+', raw_txt) if clean_text(c)]
-                    for c in chunks:
-                        if re.match(r'^Sinh viên chọn.*', c, re.IGNORECASE):
-                            continue
-                        pool_candidates.append(c)
-
-            # Kiểm tra xem có phải bảng Phân loại 2 cột (Hàng 0 là tiêu đề 2 cột không bôi đỏ, Hàng 1+ chứa các ý bôi đỏ ở cả 2 cột)
             def cell_has_red(cell):
                 return any(is_red_run(r) for p in cell.paragraphs for r in p.runs)
 
-            is_categorize_table = (
+            is_two_col_header_table = (
                 len(table.rows) >= 2
                 and len(table.rows[0].cells) == 2
                 and not cell_has_red(table.rows[0].cells[0])
                 and not cell_has_red(table.rows[0].cells[1])
                 and (cell_has_red(table.rows[1].cells[0]) or cell_has_red(table.rows[1].cells[1]))
+            )
+
+            col0_items, col1_items = [], []
+            if is_two_col_header_table:
+                for row in table.rows[1:]:
+                    for p in row.cells[0].paragraphs:
+                        if clean_text(p.text): col0_items.append(clean_text(p.text))
+                    if len(row.cells) > 1:
+                        for p in row.cells[1].paragraphs:
+                            if clean_text(p.text): col1_items.append(clean_text(p.text))
+
+            # Bảng Phân loại 2 cột thực sự: mỗi cột chứa từ 2 mục trở lên (hoặc đề yêu cầu xếp vào cột)
+            is_categorize_table = is_two_col_header_table and (
+                max(len(col0_items), len(col1_items)) >= 2
+                or 'vào cột' in prompt.lower()
+                or 'vào các cột' in prompt.lower()
             )
 
             def norm_blank(s):
@@ -189,20 +246,16 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
                 all_items = []
                 seen_texts = set()
 
-                for row in table.rows[1:]:
-                    for col_idx in range(2):
-                        if col_idx < len(row.cells):
-                            for p in row.cells[col_idx].paragraphs:
-                                item_txt = clean_text(p.text)
-                                if item_txt and item_txt not in seen_texts:
-                                    seen_texts.add(item_txt)
-                                    categories[col_idx]['items'].append(item_txt)
-                                    all_items.append({
-                                        'text': item_txt,
-                                        'category': col_titles[col_idx]
-                                    })
+                for col_idx, c_items in enumerate([col0_items, col1_items]):
+                    for item_txt in c_items:
+                        if item_txt not in seen_texts:
+                            seen_texts.add(item_txt)
+                            categories[col_idx]['items'].append(item_txt)
+                            all_items.append({
+                                'text': item_txt,
+                                'category': col_titles[col_idx]
+                            })
 
-                # Nếu có phương án gây nhiễu trước bảng, đưa vào all_items với category = None
                 for c in pool_candidates:
                     if c not in seen_texts:
                         seen_texts.add(c)
@@ -226,15 +279,22 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
                 continue
 
             pairs = []
-            for row in table.rows:
-                if len(row.cells) >= 2:
-                    left_text = clean_text(row.cells[0].text)
-                    right_text = clean_text(row.cells[1].text)
-                    if left_text and right_text:
-                        pairs.append({
-                            'left': left_text,
-                            'right': right_text
-                        })
+            if is_two_col_header_table and len(col0_items) == 1 and len(col1_items) == 1:
+                # Bảng ngang 2x2 dạng 1-1: Hàng 0 là 2 vế câu hỏi / chỗ trống (1), (2); Hàng 1 là 2 đáp án tương ứng
+                for col_idx, ans_txt in enumerate([col0_items[0], col1_items[0]]):
+                    hdr_txt = clean_text(table.rows[0].cells[col_idx].text)
+                    if hdr_txt and ans_txt:
+                        pairs.append({'left': hdr_txt, 'right': ans_txt})
+            else:
+                for row in table.rows:
+                    if len(row.cells) >= 2:
+                        left_text = clean_text(row.cells[0].text)
+                        right_text = clean_text(row.cells[1].text)
+                        if left_text and right_text:
+                            pairs.append({
+                                'left': left_text,
+                                'right': right_text
+                            })
 
             options_pool = []
             for p in pairs:
@@ -264,40 +324,76 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
         else:
             options = []
             custom_instruction = None
+            extra_prompts = []
 
-            for kind, el in items:
-                if kind != 'p': continue
-                txt = clean_text(el.text)
-                if not txt: continue
+            # Lọc bỏ dòng "Trả lời:" đơn lẻ
+            filtered_lines = [
+                ln for ln in line_objs
+                if not re.match(r'^Trả\s*lời\s*:?\s*$', ln['text'], re.IGNORECASE)
+            ]
 
-                # Nhận diện dòng hướng dẫn
-                if re.match(r'^Sinh viên chọn \d+ phương án.*', txt, re.IGNORECASE):
-                    custom_instruction = txt
-                    continue
+            has_lettered_opts = any(
+                re.match(r'^([A-D])[\s.)\-:]\s*(.*)', ln['text'])
+                for ln in filtered_lines
+            )
 
-                m_opt = re.match(r'^([A-D])[\s.)\-:]\s*(.*)', txt, re.IGNORECASE)
-                has_red = any(is_red_run(r) for r in el.runs)
+            if has_lettered_opts:
+                for ln in filtered_lines:
+                    txt = ln['text']
+                    if re.match(r'^Sinh viên chọn \d+ phương án.*', txt, re.IGNORECASE):
+                        custom_instruction = txt
+                        continue
 
-                if m_opt:
-                    letter = m_opt.group(1).upper()
-                    content = clean_text(m_opt.group(2))
+                    m_opt = re.match(r'^([A-D])[\s.)\-:]\s*(.*)', txt)
+                    if m_opt:
+                        letter = m_opt.group(1).upper()
+                        content = clean_text(m_opt.group(2))
+                        options.append({
+                            'letter': letter,
+                            'text': content,
+                            'has_red': ln['has_red']
+                        })
+                    elif options:
+                        options[-1]['text'] += ' ' + txt
+                        if ln['has_red']:
+                            options[-1]['has_red'] = True
+                    else:
+                        extra_prompts.append(txt)
+            else:
+                # Các phương án không đánh chữ A, B, C, D ở đầu (ví dụ Bài 2 Câu 20, 21, 22 môn QL Yêu Cầu)
+                inst_idx = None
+                for i_ln, ln in enumerate(filtered_lines):
+                    if re.match(r'^Sinh viên chọn \d+ phương án.*', ln['text'], re.IGNORECASE):
+                        custom_instruction = ln['text']
+                        inst_idx = i_ln
+                        break
+
+                if inst_idx is not None:
+                    extra_prompts.extend(ln['text'] for ln in filtered_lines[:inst_idx])
+                    opt_lines = filtered_lines[inst_idx + 1:]
+                elif len(filtered_lines) > 4 and not any(ln['has_red'] for ln in filtered_lines[:-4]) and any(ln['has_red'] for ln in filtered_lines[-4:]):
+                    extra_prompts.extend(ln['text'] for ln in filtered_lines[:-4])
+                    opt_lines = filtered_lines[-4:]
+                else:
+                    opt_lines = filtered_lines
+
+                letters_seq = ['A', 'B', 'C', 'D', 'E', 'F']
+                for o_i, ln in enumerate(opt_lines):
                     options.append({
-                        'letter': letter,
-                        'text': content,
-                        'has_red': has_red
+                        'letter': letters_seq[o_i] if o_i < len(letters_seq) else '?',
+                        'text': ln['text'],
+                        'has_red': ln['has_red']
                     })
-                elif options:
-                    # Nối dòng cho phương án bị ngắt đoạn trong Word
-                    options[-1]['text'] += ' ' + txt
-                    if has_red:
-                        options[-1]['has_red'] = True
+
+            if extra_prompts:
+                prompt = (prompt + "\n" + "\n".join(extra_prompts)).strip()
 
             clean_opts = []
             correct_answers = []
-            letters = ['A', 'B', 'C', 'D']
+            letters = ['A', 'B', 'C', 'D', 'E', 'F']
 
             for opt_idx, opt in enumerate(options):
-                let = opt['letter'] if opt['letter'] in letters else letters[min(opt_idx, 3)]
+                let = opt['letter'] if opt['letter'] in letters else letters[min(opt_idx, len(letters) - 1)]
                 clean_opts.append(f"{let}. {opt['text']}")
                 if opt['has_red']:
                     correct_answers.append(opt_idx)
@@ -307,7 +403,7 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
 
             is_multi = len(correct_answers) > 1 or bool(re.search(r'chọn\s+[2-9]\s+(đáp án|phương án)', prompt.lower()))
             q_type = 'multiple_choice' if is_multi else 'single_choice'
-            
+
             default_inst = 'Chọn các đáp án đúng' if is_multi else 'Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)'
             instruction = custom_instruction if custom_instruction else default_inst
 
