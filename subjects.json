@@ -1843,6 +1843,7 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "choice",
         "question": "Xác định tính ĐÚNG/SAI của các khẳng định sau: Hội nghị Trung ương lần thứ nhất (10/1930) quyết định:",
         "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
         "items": [
@@ -2062,6 +2063,7 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "choice",
         "question": "Xác định tính ĐÚNG/SAI của các khẳng định sau đây:",
         "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
         "items": [
@@ -2813,6 +2815,7 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "choice",
         "question": "Tìm ra đáp án ĐÚNG/SAI trong các nhận định về mục tiêu của cuộc kháng chiến giai đoạn 1945–1946 mà Đảng ta xác định:",
         "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
         "items": [
@@ -2889,6 +2892,7 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "choice",
         "question": "Xác định đáp án ĐÚNG/SAI trong các nhận định sau về nội dung: Năm 1945 chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của chủ tịch Hồ Chí Minh đã xác định nhiệm vụ trước mắt là:",
         "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
         "items": [
@@ -3033,6 +3037,7 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "choice",
         "question": "Xác định tính ĐÚNG/SAI của các khẳng định sau đây:",
         "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
         "items": [
@@ -3063,6 +3068,7 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "choice",
         "question": "Tìm ra đáp án ĐÚNG/SAI trong nội dung Chỉ thị Kháng chiến kiến quốc năm 1945 của Ban chấp hành trung ương Đảng:",
         "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
         "items": [
@@ -3093,6 +3099,7 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "choice",
         "question": "Tìm ra đáp án ĐÚNG/SAI trong nội dung đường lối kháng chiến chống thực dân Pháp:",
         "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
         "items": [
@@ -3779,6 +3786,7 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "choice",
         "question": "Lựa chọn đáp án ĐÚNG/SAI trong nhiệm vụ chủ yếu của Bộ Chính trị đề ra sau 1954 là:",
         "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
         "items": [
@@ -3878,6 +3886,7 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "choice",
         "question": "Xác định đáp án ĐÚNG/SAI về mối quan hệ và nhiệm vụ cách mạng của hai miền Nam – Bắc giai đoạn 1965-1975:",
         "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
         "items": [
@@ -3953,6 +3962,7 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "choice",
         "question": "Xác định đáp án ĐÚNG/SAI về tinh thần của nhân dân trong cuộc đấu tranh chống chiến tranh phá hoại của đế quốc Mỹ xâm lược:",
         "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
         "items": [
@@ -4847,6 +4857,7 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "choice",
         "question": "Hãy chỉ ra các phát biểu sau là Đúng hay Sai:",
         "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
         "items": [
@@ -4988,6 +4999,7 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "choice",
         "question": "Hãy chỉ ra các phát biểu sau là Đúng hay Sai:",
         "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
         "items": [
@@ -5088,6 +5100,7 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "choice",
         "question": "Tìm ra đáp án ĐÚNG/SAI về những thuận lợi của Việt Nam sau cách mạng Tháng Tám năm 1945:",
         "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
         "items": [
@@ -5110,50 +5123,6 @@
         ]
       }
     ]
-  },
-  "mang_lan": {
-    "id": "mang_lan",
-    "name": "Công nghệ mạng LAN",
-    "shortName": "Mạng LAN",
-    "icon": "🌐",
-    "folder": "Công nghệ mạng LAN",
-    "description": "Ngân hàng câu hỏi trắc nghiệm môn Công nghệ mạng LAN",
-    "badge": "Chờ nạp đề",
-    "lessons": [
-      {
-        "id": "all",
-        "name": "Tất cả",
-        "count": 0
-      },
-      {
-        "id": "1",
-        "name": "Chương 1",
-        "count": 0
-      }
-    ],
-    "questions": []
-  },
-  "phan_tan": {
-    "id": "phan_tan",
-    "name": "Phát triển ứng dụng phân tán",
-    "shortName": "Ứng Dụng Phân Tán",
-    "icon": "⚙️",
-    "folder": "Phát triển ứng dụng phân tán",
-    "description": "Ngân hàng câu hỏi trắc nghiệm môn Phát triển ứng dụng phân tán",
-    "badge": "Chờ nạp đề",
-    "lessons": [
-      {
-        "id": "all",
-        "name": "Tất cả",
-        "count": 0
-      },
-      {
-        "id": "1",
-        "name": "Chương 1",
-        "count": 0
-      }
-    ],
-    "questions": []
   },
   "ql_yeu_cau": {
     "id": "ql_yeu_cau",
@@ -5484,8 +5453,9 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "text",
         "question": "Hãy điền đáp án Đúng hoặc Sai cho mỗi phát biểu dưới đây?",
-        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
         "items": [
           {
             "statement": "1. Trong RUP, RE tập trung chủ yếu ở pha Construction.",
@@ -5514,8 +5484,9 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "text",
         "question": "Hãy điền đáp án Đúng, hoặc Sai cho mỗi phát biểu về Ba nguyên tắc cốt lõi của RE?",
-        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
         "items": [
           {
             "statement": "1. \"Làm đúng ngay từ đầu\" có nghĩa là cố gắng dự đoán mọi thứ trong tương lai.",
@@ -5544,8 +5515,9 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "text",
         "question": "Các phát biểu sau đây đúng hay sai?",
-        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
         "items": [
           {
             "statement": "1. LLM không thể đóng vai trò \"người phỏng vấn ảo\", không thể đặt câu hỏi thăm dò để làm rõ yêu cầu mơ hồ. Chỉ con người mới có thể làm điều này.",
@@ -5574,8 +5546,9 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "text",
         "question": "Các phát biểu sau đây đúng hay sai? (nhập đáp án Đúng, hoặc Sai)",
-        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
         "items": [
           {
             "statement": "1. LLM có thể mô phỏng \"góc nhìn stakeholder\" để kiểm tra xem một tập yêu cầu có bỏ sót nhu cầu của nhóm người dùng nào không.",
@@ -5604,8 +5577,9 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "text",
         "question": "Các phát biểu sau đây đúng hay sai? (nhập đáp án Đúng, hoặc Sai)",
-        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
         "items": [
           {
             "statement": "1. Jira chưa có tính năng nào tích hợp AI để sinh mô tả issue và gợi ý người được gán.",
@@ -5634,8 +5608,9 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "text",
         "question": "Các phát biểu sau đây đúng hay sai?",
-        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
         "items": [
           {
             "statement": "1. AI có thể \"đọc vị\" ngôn ngữ cơ thể của Stakeholder trong một buổi phỏng vấn.",
@@ -5664,8 +5639,9 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "text",
         "question": "Các phát biểu sau đây đúng hay sai?",
-        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
         "items": [
           {
             "statement": "1. Một yêu cầu phát biểu tốt cần đạt được các tiêu chí: cần thiết, rõ ràng, kiểm chứng được và khả thi.",
@@ -5694,8 +5670,9 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "text",
         "question": "Các phát biểu sau đây đúng hay sai? (nhập đáp án Đúng hoặc Sai)",
-        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
         "items": [
           {
             "statement": "1. Chi phí của lỗi yêu cầu giảm theo cấp số cộng theo thời gian – Do đó, đầu tư vào RE là khoản đầu tư KHÔNG hiệu quả nhất trong dự án phần mềm.",
@@ -6128,8 +6105,9 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "text",
         "question": "Các phát biểu sau đúng hay sai về Tháp yêu cầu? (nhập đáp án Đúng, hoặc Sai)",
-        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
         "items": [
           {
             "statement": "Tầng NEED trả lời câu hỏi \"Tại sao chúng ta cần hệ thống này?\"",
@@ -6158,8 +6136,9 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "text",
         "question": "Một nhóm phát triển ứng dụng đặt đồ ăn sử dụng NLP để phân tích 10.000 đánh giá trên Google Play Store. Họ phát hiện ra rằng, ngoài các phàn nàn về \"app chạy chậm\" (đã biết), còn có một cụm ý kiến lớn về việc \"không biết shipper đang ở đâu\" và \"ước gì có bản đồ theo dõi đơn hàng như Grab\". Tính năng theo dõi đơn hàng theo thời gian thực — vốn không nằm trong kế hoạch ban đầu, nhưng sau đó đã được thêm vào backlog và trở thành một trong những tính năng được yêu thích nhất của phiên bản tiếp theo. Hãy cho biết các phát biểu sau đúng hay sai? (nhập đáp án Đúng hoặc Sai)",
-        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
         "items": [
           {
             "statement": "\"Thời gian xử lý và trả về kết quả khi người dùng 'Thanh toán' không vượt quá 1.5 giây trong điều kiện vận hành bình thường.\" - là một NEED được khám phá thủ công từ phỏng vấn, không phải từ việc phân tích dữ liệu.",
@@ -6180,8 +6159,9 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "text",
         "question": "Các phát biểu sau đúng hay sai? (Nhập đáp án Đúng, hoặc Sai)",
-        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
         "items": [
           {
             "statement": "\"Hãy đóng vai một sinh viên năm nhất chưa quen với quy trình đăng ký tín chỉ. Liệt kê 10 điều bạn mong đợi ở một hệ thống đăng ký môn học lý tưởng.\" - Là một prompt yêu cầu LLM phân loại các NEED và loại bỏ những yêu cầu không cần thiết.",
@@ -6210,8 +6190,9 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "text",
         "question": "Các phát biểu sau đúng hay sai? (nhập đáp án Đúng, hoặc Sai)",
-        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
         "items": [
           {
             "statement": "LLM có xu hướng đưa ra câu trả lời \"an toàn\" và \"hợp lý\" — nó hiếm khi thách thức các giả định của bạn. Do đó, khi thu thập, phân tích yêu cầu đừng chỉ hỏi \"Tôi có bỏ sót gì không?\" — hãy yêu cầu LLM đóng vai trò phản biện: \"Hãy đóng vai một stakeholder khó tính và chỉ trích danh sách NEED này.\"",
@@ -6240,8 +6221,9 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "text",
         "question": "Các phát biểu sau đúng hay sai? (nhập đáp án Đúng, hoặc Sai)",
-        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
         "items": [
           {
             "statement": "LLM có thể thay thế hoàn toàn việc phỏng vấn stakeholder thật.",
@@ -6270,8 +6252,9 @@
         "is_thuong_xuyen": false,
         "test_group": null,
         "type": "true_false",
+        "tf_input_mode": "text",
         "question": "Các phát biểu sau đúng hay sai? (nhập đáp án Đúng, hoặc Sai)",
-        "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
         "items": [
           {
             "statement": "Trong tháp yêu cầu, tầng NEED gồm các \"Nhu cầu /yêu cầu nghiệp vụ\" nhằm trả lời câu hỏi “Tại sao chúng ta cần hệ thống này? Vấn đề gì đang cần được giải quyết?”",

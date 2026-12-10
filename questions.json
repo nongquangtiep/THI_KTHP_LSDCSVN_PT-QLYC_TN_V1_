@@ -1802,6 +1802,7 @@
     "is_thuong_xuyen": false,
     "test_group": null,
     "type": "true_false",
+    "tf_input_mode": "choice",
     "question": "Xác định tính ĐÚNG/SAI của các khẳng định sau: Hội nghị Trung ương lần thứ nhất (10/1930) quyết định:",
     "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
     "items": [
@@ -2021,6 +2022,7 @@
     "is_thuong_xuyen": false,
     "test_group": null,
     "type": "true_false",
+    "tf_input_mode": "choice",
     "question": "Xác định tính ĐÚNG/SAI của các khẳng định sau đây:",
     "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
     "items": [
@@ -2772,6 +2774,7 @@
     "is_thuong_xuyen": false,
     "test_group": null,
     "type": "true_false",
+    "tf_input_mode": "choice",
     "question": "Tìm ra đáp án ĐÚNG/SAI trong các nhận định về mục tiêu của cuộc kháng chiến giai đoạn 1945–1946 mà Đảng ta xác định:",
     "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
     "items": [
@@ -2848,6 +2851,7 @@
     "is_thuong_xuyen": false,
     "test_group": null,
     "type": "true_false",
+    "tf_input_mode": "choice",
     "question": "Xác định đáp án ĐÚNG/SAI trong các nhận định sau về nội dung: Năm 1945 chính phủ lâm thời họp phiên đầu tiên dưới sự chủ trì của chủ tịch Hồ Chí Minh đã xác định nhiệm vụ trước mắt là:",
     "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
     "items": [
@@ -2992,6 +2996,7 @@
     "is_thuong_xuyen": false,
     "test_group": null,
     "type": "true_false",
+    "tf_input_mode": "choice",
     "question": "Xác định tính ĐÚNG/SAI của các khẳng định sau đây:",
     "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
     "items": [
@@ -3022,6 +3027,7 @@
     "is_thuong_xuyen": false,
     "test_group": null,
     "type": "true_false",
+    "tf_input_mode": "choice",
     "question": "Tìm ra đáp án ĐÚNG/SAI trong nội dung Chỉ thị Kháng chiến kiến quốc năm 1945 của Ban chấp hành trung ương Đảng:",
     "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
     "items": [
@@ -3052,6 +3058,7 @@
     "is_thuong_xuyen": false,
     "test_group": null,
     "type": "true_false",
+    "tf_input_mode": "choice",
     "question": "Tìm ra đáp án ĐÚNG/SAI trong nội dung đường lối kháng chiến chống thực dân Pháp:",
     "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
     "items": [
@@ -3738,6 +3745,7 @@
     "is_thuong_xuyen": false,
     "test_group": null,
     "type": "true_false",
+    "tf_input_mode": "choice",
     "question": "Lựa chọn đáp án ĐÚNG/SAI trong nhiệm vụ chủ yếu của Bộ Chính trị đề ra sau 1954 là:",
     "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
     "items": [
@@ -3837,6 +3845,7 @@
     "is_thuong_xuyen": false,
     "test_group": null,
     "type": "true_false",
+    "tf_input_mode": "choice",
     "question": "Xác định đáp án ĐÚNG/SAI về mối quan hệ và nhiệm vụ cách mạng của hai miền Nam – Bắc giai đoạn 1965-1975:",
     "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
     "items": [
@@ -3912,6 +3921,7 @@
     "is_thuong_xuyen": false,
     "test_group": null,
     "type": "true_false",
+    "tf_input_mode": "choice",
     "question": "Xác định đáp án ĐÚNG/SAI về tinh thần của nhân dân trong cuộc đấu tranh chống chiến tranh phá hoại của đế quốc Mỹ xâm lược:",
     "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
     "items": [
@@ -4806,6 +4816,7 @@
     "is_thuong_xuyen": false,
     "test_group": null,
     "type": "true_false",
+    "tf_input_mode": "choice",
     "question": "Hãy chỉ ra các phát biểu sau là Đúng hay Sai:",
     "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
     "items": [
@@ -4947,6 +4958,7 @@
     "is_thuong_xuyen": false,
     "test_group": null,
     "type": "true_false",
+    "tf_input_mode": "choice",
     "question": "Hãy chỉ ra các phát biểu sau là Đúng hay Sai:",
     "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
     "items": [
@@ -5047,6 +5059,7 @@
     "is_thuong_xuyen": false,
     "test_group": null,
     "type": "true_false",
+    "tf_input_mode": "choice",
     "question": "Tìm ra đáp án ĐÚNG/SAI về những thuận lợi của Việt Nam sau cách mạng Tháng Tám năm 1945:",
     "instruction": "Xác định tính Đúng / Sai cho từng nhận định",
     "items": [

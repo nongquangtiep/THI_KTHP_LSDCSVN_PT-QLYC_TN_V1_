@@ -294,6 +294,10 @@ function restoreSavedPreferences() {
 
 // Load questions from window.SUBJECTS_DATABASE or window.QUIZ_QUESTIONS or fetch
 async function loadQuestionsData() {
+  if (window.SUBJECTS_DATABASE && !window.SUBJECTS_DATABASE[currentSubject]) {
+    currentSubject = 'lich_su_dang';
+    localStorage.setItem('cnx_current_subject', currentSubject);
+  }
   if (window.SUBJECTS_DATABASE && window.SUBJECTS_DATABASE[currentSubject]) {
     const subObj = window.SUBJECTS_DATABASE[currentSubject];
     allQuestions = subObj.questions || [];
@@ -367,20 +371,10 @@ function updateSubjectUI(subObj) {
   // Cập nhật số lượng câu trên badge các môn
   if (window.SUBJECTS_DATABASE) {
     const badgeLsd = document.getElementById('badge-sub-lsd');
-    const badgeLan = document.getElementById('badge-sub-lan');
-    const badgePt = document.getElementById('badge-sub-pt');
     const badgeYc = document.getElementById('badge-sub-yc');
 
     if (badgeLsd && window.SUBJECTS_DATABASE['lich_su_dang']) {
       badgeLsd.textContent = `${(window.SUBJECTS_DATABASE['lich_su_dang'].questions || []).length} câu`;
-    }
-    if (badgeLan && window.SUBJECTS_DATABASE['mang_lan']) {
-      const qLen = (window.SUBJECTS_DATABASE['mang_lan'].questions || []).length;
-      badgeLan.textContent = qLen > 0 ? `${qLen} câu` : 'Chờ nạp đề';
-    }
-    if (badgePt && window.SUBJECTS_DATABASE['phan_tan']) {
-      const qLen = (window.SUBJECTS_DATABASE['phan_tan'].questions || []).length;
-      badgePt.textContent = qLen > 0 ? `${qLen} câu` : 'Chờ nạp đề';
     }
     if (badgeYc && window.SUBJECTS_DATABASE['ql_yeu_cau']) {
       const qLen = (window.SUBJECTS_DATABASE['ql_yeu_cau'].questions || []).length;
@@ -930,16 +924,33 @@ function handleMultiChoiceSubmit(q) {
 }
 
 // ================= TYPE 2: TRUE / FALSE =================
+function isTextInputTrueFalse(q) {
+  return Boolean(q && (q.tf_input_mode === 'text' || q.subject === 'ql_yeu_cau'));
+}
+
+function parseTrueFalseTextValue(rawVal) {
+  if (typeof rawVal !== 'string') return null;
+  const norm = rawVal.trim().toLowerCase().replace(/[.!]+$/, '');
+  if (norm === 'đúng' || norm === 'dung') return true;
+  if (norm === 'sai') return false;
+  return null;
+}
+
 function renderQuizizzTrueFalse(container, q) {
   const wrapper = document.createElement('div');
   wrapper.className = 'tf-qz-card';
 
   if (!questionStates[q.id]) {
-    questionStates[q.id] = { isAnswered: false, isCorrect: false, userSelection: {} };
+    questionStates[q.id] = { isAnswered: false, isCorrect: false, userSelection: {}, rawInputs: {} };
+  }
+  if (!questionStates[q.id].rawInputs) {
+    questionStates[q.id].rawInputs = {};
   }
 
   const userMap = questionStates[q.id].userSelection || {};
+  const rawMap = questionStates[q.id].rawInputs;
   const isAnswered = questionStates[q.id].isAnswered;
+  const useTextInput = isTextInputTrueFalse(q);
 
   q.items.forEach((item, itemIdx) => {
     const row = document.createElement('div');
@@ -949,52 +960,115 @@ function renderQuizizzTrueFalse(container, q) {
     const textEl = document.createElement('div');
     textEl.className = 'tf-qz-text';
     textEl.textContent = item.statement;
+    row.appendChild(textEl);
 
-    const actions = document.createElement('div');
-    actions.className = 'tf-qz-actions';
+    if (useTextInput) {
+      const inputWrap = document.createElement('div');
+      inputWrap.className = 'tf-text-input-wrap';
 
-    const btnT = document.createElement('button');
-    btnT.className = 'tf-choice-btn';
-    btnT.id = `tf-btn-${itemIdx}-true`;
-    btnT.textContent = '✓ Đúng';
+      const input = document.createElement('input');
+      input.type = 'text';
+      input.className = 'tf-text-input';
+      input.id = `tf-input-${itemIdx}`;
+      input.placeholder = 'Nhập Đúng / Sai...';
+      input.autocomplete = 'off';
+      input.spellcheck = false;
 
-    const btnF = document.createElement('button');
-    btnF.className = 'tf-choice-btn';
-    btnF.id = `tf-btn-${itemIdx}-false`;
-    btnF.textContent = '✕ Sai';
+      const savedRaw = rawMap[itemIdx] !== undefined
+        ? rawMap[itemIdx]
+        : (userMap[itemIdx] === true ? 'Đúng' : (userMap[itemIdx] === false ? 'Sai' : ''));
+      input.value = savedRaw;
 
-    const currentChoice = userMap[itemIdx];
-    if (isAnswered) {
-      btnT.disabled = true;
-      btnF.disabled = true;
-      if (item.correct === true) {
-        btnT.classList.add('qz-correct');
-        if (currentChoice === false) btnF.classList.add('qz-wrong');
+      if (isAnswered) {
+        input.disabled = true;
+        const isItemRight = (userMap[itemIdx] === item.correct);
+        input.classList.add(isItemRight ? 'qz-correct' : 'qz-wrong');
+
+        const hint = document.createElement('div');
+        if (isItemRight) {
+          hint.className = 'tf-text-answer-hint hint-correct';
+          hint.textContent = `✓ Chính xác (${item.correct ? 'Đúng' : 'Sai'})`;
+        } else {
+          hint.className = 'tf-text-answer-hint hint-wrong';
+          hint.textContent = `✓ Đáp án chuẩn: ${item.correct ? 'Đúng' : 'Sai'}`;
+        }
+        inputWrap.appendChild(input);
+        inputWrap.appendChild(hint);
       } else {
-        btnF.classList.add('qz-correct');
-        if (currentChoice === true) btnT.classList.add('qz-wrong');
+        input.addEventListener('input', (e) => {
+          const val = e.target.value;
+          rawMap[itemIdx] = val;
+          const parsed = parseTrueFalseTextValue(val);
+          if (parsed !== null) {
+            userMap[itemIdx] = parsed;
+          } else {
+            delete userMap[itemIdx];
+          }
+        });
+
+        input.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            const nextInput = document.getElementById(`tf-input-${itemIdx + 1}`);
+            if (nextInput) {
+              nextInput.focus();
+            } else {
+              handleTrueFalseSubmit(q);
+            }
+          }
+        });
+
+        inputWrap.appendChild(input);
       }
+
+      row.appendChild(inputWrap);
     } else {
-      if (currentChoice === true) btnT.classList.add('selected-choice');
-      if (currentChoice === false) btnF.classList.add('selected-choice');
+      const actions = document.createElement('div');
+      actions.className = 'tf-qz-actions';
 
-      btnT.addEventListener('click', () => {
-        userMap[itemIdx] = true;
-        btnT.classList.add('selected-choice');
-        btnF.classList.remove('selected-choice');
-      });
+      const btnT = document.createElement('button');
+      btnT.className = 'tf-choice-btn';
+      btnT.id = `tf-btn-${itemIdx}-true`;
+      btnT.textContent = '✓ Đúng';
 
-      btnF.addEventListener('click', () => {
-        userMap[itemIdx] = false;
-        btnF.classList.add('selected-choice');
-        btnT.classList.remove('selected-choice');
-      });
+      const btnF = document.createElement('button');
+      btnF.className = 'tf-choice-btn';
+      btnF.id = `tf-btn-${itemIdx}-false`;
+      btnF.textContent = '✕ Sai';
+
+      const currentChoice = userMap[itemIdx];
+      if (isAnswered) {
+        btnT.disabled = true;
+        btnF.disabled = true;
+        if (item.correct === true) {
+          btnT.classList.add('qz-correct');
+          if (currentChoice === false) btnF.classList.add('qz-wrong');
+        } else {
+          btnF.classList.add('qz-correct');
+          if (currentChoice === true) btnT.classList.add('qz-wrong');
+        }
+      } else {
+        if (currentChoice === true) btnT.classList.add('selected-choice');
+        if (currentChoice === false) btnF.classList.add('selected-choice');
+
+        btnT.addEventListener('click', () => {
+          userMap[itemIdx] = true;
+          btnT.classList.add('selected-choice');
+          btnF.classList.remove('selected-choice');
+        });
+
+        btnF.addEventListener('click', () => {
+          userMap[itemIdx] = false;
+          btnF.classList.add('selected-choice');
+          btnT.classList.remove('selected-choice');
+        });
+      }
+
+      actions.appendChild(btnT);
+      actions.appendChild(btnF);
+      row.appendChild(actions);
     }
 
-    actions.appendChild(btnT);
-    actions.appendChild(btnF);
-    row.appendChild(textEl);
-    row.appendChild(actions);
     wrapper.appendChild(row);
   });
 
@@ -1021,39 +1095,97 @@ function renderQuizizzTrueFalse(container, q) {
 
 function handleTrueFalseSubmit(q) {
   if (questionStates[q.id]?.isAnswered) return;
-  const userMap = questionStates[q.id]?.userSelection || {};
-  const answeredCount = Object.keys(userMap).length;
+  if (!questionStates[q.id]) {
+    questionStates[q.id] = { isAnswered: false, isCorrect: false, userSelection: {}, rawInputs: {} };
+  }
+  const userMap = questionStates[q.id].userSelection;
+  const rawMap = questionStates[q.id].rawInputs || (questionStates[q.id].rawInputs = {});
+  const useTextInput = isTextInputTrueFalse(q);
 
-  if (answeredCount < q.items.length) {
-    showToast(`Vui lòng chọn Đúng hoặc Sai cho tất cả ${q.items.length} phát biểu trước khi ấn kiểm tra! (Hiện đã chọn: ${answeredCount}/${q.items.length})`, 'warning', 'Nhắc nhở');
-    return;
+  if (useTextInput) {
+    let missingCount = 0;
+    let invalidIdx = -1;
+
+    q.items.forEach((_, idx) => {
+      const inputEl = document.getElementById(`tf-input-${idx}`);
+      const rawVal = inputEl ? inputEl.value : (rawMap[idx] || '');
+      rawMap[idx] = rawVal;
+      const trimmed = rawVal.trim();
+      if (!trimmed) {
+        missingCount++;
+        if (inputEl) {
+          inputEl.classList.remove('slot-highlight-missing');
+          void inputEl.offsetWidth;
+          inputEl.classList.add('slot-highlight-missing');
+          setTimeout(() => inputEl.classList.remove('slot-highlight-missing'), 1200);
+        }
+      } else {
+        const parsed = parseTrueFalseTextValue(trimmed);
+        if (parsed === null) {
+          if (invalidIdx === -1) invalidIdx = idx;
+          if (inputEl) {
+            inputEl.classList.remove('slot-highlight-missing');
+            void inputEl.offsetWidth;
+            inputEl.classList.add('slot-highlight-missing');
+            setTimeout(() => inputEl.classList.remove('slot-highlight-missing'), 1200);
+          }
+        } else {
+          userMap[idx] = parsed;
+        }
+      }
+    });
+
+    if (missingCount > 0) {
+      const filled = q.items.length - missingCount;
+      showToast(`Vui lòng nhập "Đúng" hoặc "Sai" cho tất cả ${q.items.length} phát biểu trước khi kiểm tra! (Đã nhập: ${filled}/${q.items.length})`, 'warning', 'Nhắc nhở');
+      return;
+    }
+    if (invalidIdx !== -1) {
+      showToast(`Ở phát biểu ${invalidIdx + 1}: Vui lòng chỉ nhập chữ "Đúng" hoặc "Sai"!`, 'warning', 'Nhắc nhở');
+      document.getElementById(`tf-input-${invalidIdx}`)?.focus();
+      return;
+    }
+  } else {
+    const answeredCount = Object.keys(userMap).length;
+    if (answeredCount < q.items.length) {
+      showToast(`Vui lòng chọn Đúng hoặc Sai cho tất cả ${q.items.length} phát biểu trước khi ấn kiểm tra! (Hiện đã chọn: ${answeredCount}/${q.items.length})`, 'warning', 'Nhắc nhở');
+      return;
+    }
   }
 
   const allCorrect = q.items.every((it, idx) => userMap[idx] === it.correct);
   questionStates[q.id].isAnswered = true;
   questionStates[q.id].isCorrect = allCorrect;
 
-  q.items.forEach((item, itemIdx) => {
-    const btnT = document.getElementById(`tf-btn-${itemIdx}-true`);
-    const btnF = document.getElementById(`tf-btn-${itemIdx}-false`);
-    if (!btnT || !btnF) return;
-
-    btnT.disabled = true;
-    btnF.disabled = true;
-    btnT.classList.remove('selected-choice');
-    btnF.classList.remove('selected-choice');
-
-    if (item.correct === true) {
-      btnT.classList.add('qz-correct');
-      if (userMap[itemIdx] === false) btnF.classList.add('qz-wrong');
-    } else {
-      btnF.classList.add('qz-correct');
-      if (userMap[itemIdx] === true) btnT.classList.add('qz-wrong');
+  if (useTextInput) {
+    const targetContainer = document.getElementById('hero-body');
+    if (targetContainer) {
+      targetContainer.innerHTML = '';
+      renderQuizizzTrueFalse(targetContainer, q);
     }
-  });
+  } else {
+    q.items.forEach((item, itemIdx) => {
+      const btnT = document.getElementById(`tf-btn-${itemIdx}-true`);
+      const btnF = document.getElementById(`tf-btn-${itemIdx}-false`);
+      if (!btnT || !btnF) return;
 
-  const checkBtn = document.getElementById(`btn-check-tf-${q.id}`);
-  if (checkBtn) checkBtn.style.display = 'none';
+      btnT.disabled = true;
+      btnF.disabled = true;
+      btnT.classList.remove('selected-choice');
+      btnF.classList.remove('selected-choice');
+
+      if (item.correct === true) {
+        btnT.classList.add('qz-correct');
+        if (userMap[itemIdx] === false) btnF.classList.add('qz-wrong');
+      } else {
+        btnF.classList.add('qz-correct');
+        if (userMap[itemIdx] === true) btnT.classList.add('qz-wrong');
+      }
+    });
+
+    const checkBtn = document.getElementById(`btn-check-tf-${q.id}`);
+    if (checkBtn) checkBtn.style.display = 'none';
+  }
 
   if (allCorrect) {
     playSound('correct');
@@ -1074,7 +1206,7 @@ function handleTrueFalseSubmit(q) {
   updateScoreboard();
   updateProgressUI();
   updateDrawerCell(q.id);
-  syncCurrentProgressRealtime(q, isCorrect, null);
+  syncCurrentProgressRealtime(q, allCorrect, null);
 }
 
 // ================= TYPE 3: DRAG & DROP MATCH =================
@@ -2021,10 +2153,15 @@ function renderWrongQuestionsReview(wrongQuestions) {
       `;
     } else if (q.type === 'true_false') {
       const userMap = userState?.userSelection || {};
+      const rawMap = userState?.rawInputs || {};
+      const useTextInput = isTextInputTrueFalse(q);
       let rowsHtml = '';
       q.items.forEach((it, itIdx) => {
         const userChoice = userMap[itIdx];
-        const userStr = userChoice === true ? 'ĐÚNG' : (userChoice === false ? 'SAI' : 'Chưa chọn');
+        const typedRaw = rawMap[itIdx] ? rawMap[itIdx].trim() : '';
+        const userStr = useTextInput && typedRaw
+          ? escapeHtml(typedRaw)
+          : (userChoice === true ? 'ĐÚNG' : (userChoice === false ? 'SAI' : (useTextInput ? 'Chưa nhập' : 'Chưa chọn')));
         const correctStr = it.correct ? 'ĐÚNG' : 'SAI';
         const isThisItemRight = userChoice === it.correct;
 
@@ -2046,7 +2183,7 @@ function renderWrongQuestionsReview(wrongQuestions) {
           <thead>
             <tr>
               <th>Mệnh đề</th>
-              <th>Bạn đã chọn</th>
+              <th>${useTextInput ? 'Bạn đã nhập' : 'Bạn đã chọn'}</th>
               <th>Đáp án chuẩn</th>
             </tr>
           </thead>

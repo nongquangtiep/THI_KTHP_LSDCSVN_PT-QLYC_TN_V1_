@@ -12,14 +12,6 @@ SUBJECT_FOLDER_MAP = {
     'lich su dcsvn': 'lich_su_dang',
     'lich su dang': 'lich_su_dang',
     'lịch sử đảng': 'lich_su_dang',
-    'công nghệ mạng lan': 'mang_lan',
-    'cong nghe mang lan': 'mang_lan',
-    'mạng lan': 'mang_lan',
-    'mang lan': 'mang_lan',
-    'phát triển ứng dụng phân tán': 'phan_tan',
-    'phat trien ung dung phan tan': 'phan_tan',
-    'ứng dụng phân tán': 'phan_tan',
-    'ung dung phan tan': 'phan_tan',
     'phân tích và quản lý yêu cầu': 'ql_yeu_cau',
     'phan tich va quan ly yeu cau': 'ql_yeu_cau',
     'quản lý yêu cầu': 'ql_yeu_cau',
@@ -151,6 +143,7 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
                     else:
                         curr_statement = txt
 
+            is_text_tf = (subject_id == 'ql_yeu_cau')
             q_obj = {
                 'id': q_id,
                 'subject': subject_id,
@@ -160,8 +153,9 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
                 'is_thuong_xuyen': False,
                 'test_group': None,
                 'type': 'true_false',
+                'tf_input_mode': 'text' if is_text_tf else 'choice',
                 'question': prompt,
-                'instruction': 'Xác định tính Đúng / Sai cho từng nhận định',
+                'instruction': 'Nhập "Đúng" hoặc "Sai" vào ô trả lời cho từng phát biểu' if is_text_tf else 'Xác định tính Đúng / Sai cho từng nhận định',
                 'items': items_tf
             }
             parsed_questions.append(q_obj)
@@ -432,6 +426,10 @@ def scan_and_rebuild():
 
     with open('subjects.json', 'r', encoding='utf-8') as f:
         subjects = json.load(f)
+
+    # Xóa bỏ các môn đã ngừng sử dụng nếu còn sót trong subjects.json
+    for obsolete_id in ['mang_lan', 'phan_tan']:
+        subjects.pop(obsolete_id, None)
 
     total_loaded = 0
 

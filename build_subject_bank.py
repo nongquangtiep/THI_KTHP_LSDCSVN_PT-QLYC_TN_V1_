@@ -34,34 +34,6 @@ def build_bank():
             "lessons": lessons_list,
             "questions": lsd_questions
         },
-        "mang_lan": {
-            "id": "mang_lan",
-            "name": "Công nghệ mạng LAN",
-            "shortName": "Mạng LAN",
-            "icon": "🌐",
-            "folder": "Công nghệ mạng LAN",
-            "description": "Ngân hàng câu hỏi trắc nghiệm môn Công nghệ mạng LAN",
-            "badge": "Chờ nạp đề",
-            "lessons": [
-                {"id": "all", "name": "Tất cả", "count": 0},
-                {"id": "1", "name": "Chương 1", "count": 0}
-            ],
-            "questions": []
-        },
-        "phan_tan": {
-            "id": "phan_tan",
-            "name": "Phát triển ứng dụng phân tán",
-            "shortName": "Ứng Dụng Phân Tán",
-            "icon": "⚙️",
-            "folder": "Phát triển ứng dụng phân tán",
-            "description": "Ngân hàng câu hỏi trắc nghiệm môn Phát triển ứng dụng phân tán",
-            "badge": "Chờ nạp đề",
-            "lessons": [
-                {"id": "all", "name": "Tất cả", "count": 0},
-                {"id": "1", "name": "Chương 1", "count": 0}
-            ],
-            "questions": []
-        },
         "ql_yeu_cau": {
             "id": "ql_yeu_cau",
             "name": "Phân tích và Quản lý yêu cầu",
@@ -71,8 +43,7 @@ def build_bank():
             "description": "Ngân hàng câu hỏi trắc nghiệm môn Phân tích và Quản lý yêu cầu phần mềm",
             "badge": "Chờ nạp đề",
             "lessons": [
-                {"id": "all", "name": "Tất cả", "count": 0},
-                {"id": "1", "name": "Chương 1", "count": 0}
+                {"id": "all", "name": "Tất cả", "count": 0}
             ],
             "questions": []
         }
