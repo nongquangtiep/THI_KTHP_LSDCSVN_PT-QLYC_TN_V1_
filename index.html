@@ -12,7 +12,7 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <link rel="stylesheet" href="style.css?v=308">
+  <link rel="stylesheet" href="style.css?v=315">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
 </head>
 <body>
@@ -140,8 +140,69 @@
       </div>
     </div>
 
+    <!-- Smart Study Hub & Mock Exam Bar -->
+    <div class="study-hub-bar" id="study-hub-bar">
+      <div class="study-hub-left">
+        <button class="hub-btn hub-btn-exam" id="btn-open-exam-modal" title="Thi thử Kết thúc học phần (50 câu ngẫu nhiên rải đều các bài, chấm thang điểm 10)">
+          <span>⏱️</span>
+          <span id="btn-exam-label">Thi thử KTHP (50 câu)</span>
+        </button>
+
+        <button class="hub-btn hub-btn-mistakes" id="btn-filter-mistakes" title="Ôn tập các câu bạn từng làm sai (làm đúng 2 lần liên tiếp sẽ tự gỡ khỏi tủ)">
+          <span>🔥</span>
+          <span>Câu hay sai</span>
+          <span class="hub-count-badge" id="vault-mistakes-count">0</span>
+        </button>
+
+        <button class="hub-btn hub-btn-bookmarks" id="btn-filter-bookmarks" title="Ôn tập các câu khó bạn đã đánh dấu sao">
+          <span>⭐</span>
+          <span>Đã lưu</span>
+          <span class="hub-count-badge" id="vault-bookmarks-count">0</span>
+        </button>
+
+        <button class="hub-btn hub-btn-unlearned" id="btn-filter-unlearned" title="Chỉ lọc những câu mới chưa làm đúng lần nào để phủ kín 100% ngân hàng đề">
+          <span>🧭</span>
+          <span>Chưa thuộc</span>
+          <span class="hub-count-badge" id="vault-unlearned-count">0</span>
+        </button>
+      </div>
+
+      <div class="study-hub-right">
+        <button class="hub-btn hub-btn-mastery" id="btn-open-mastery-modal" title="Xem chi tiết tiến độ thuộc bài của từng Bài học">
+          <span>📈</span>
+          <span id="mastery-summary-text">Thuộc: 0%</span>
+        </button>
+
+        <button class="hub-btn hub-btn-search" id="btn-open-search-modal" title="Tìm kiếm nhanh từ khóa và đọc lướt toàn bộ đề + đáp án">
+          <span>🔎</span>
+          <span>Tra cứu đề</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Active Mock Exam Live Countdown Bar (hidden in Practice Mode) -->
+    <div class="exam-live-bar" id="exam-live-bar" style="display: none;">
+      <div class="exam-live-left">
+        <span class="exam-mode-pill">📝 ĐANG THI THỬ</span>
+        <div class="exam-timer-box" id="exam-timer-box" title="Thời gian còn lại">
+          <span>⏱️</span>
+          <span id="exam-timer-text">50:00</span>
+        </div>
+        <span class="exam-stat-chip" id="exam-answered-chip">Đã làm: 0/50</span>
+        <span class="exam-stat-chip exam-flag-chip" id="exam-flagged-chip">🚩 Phân vân: 0</span>
+      </div>
+      <div class="exam-live-actions">
+        <button class="btn-exam-submit" id="btn-submit-exam">
+          📤 Nộp bài chấm điểm
+        </button>
+        <button class="btn-exam-exit" id="btn-exit-exam" title="Hủy lượt thi thử và quay về chế độ Luyện tập">
+          ✕ Thoát
+        </button>
+      </div>
+    </div>
+
     <!-- Toolbar: Filters & Toggles -->
-    <div class="control-toolbar">
+    <div class="control-toolbar" id="practice-control-toolbar">
       <!-- Filter Sub Row -->
 
       <!-- Filter Sub Row -->
@@ -225,6 +286,16 @@
           <span>➜</span>
         </button>
       </div>
+
+      <!-- Desktop Keyboard Shortcuts Hint -->
+      <div class="keyboard-hint-bar" id="keyboard-hint-bar">
+        <span>⌨️ <strong>Phím tắt nhanh:</strong></span>
+        <span><kbd>1</kbd>–<kbd>5</kbd> hoặc <kbd>A</kbd>–<kbd>E</kbd> Chọn đáp án</span>
+        <span><kbd>←</kbd> <kbd>→</kbd> Chuyển câu</span>
+        <span><kbd>Space</kbd>/<kbd>Enter</kbd> Tiếp tục</span>
+        <span><kbd>S</kbd> Lưu câu ⭐</span>
+        <span><kbd>F</kbd> Đặt cờ 🚩</span>
+      </div>
     </div>
 
     <!-- Summary / Completion Screen (hidden by default) -->
@@ -236,7 +307,7 @@
       <div class="summary-stats-grid">
         <div class="summary-stat-box primary">
           <div class="num" id="final-score">0</div>
-          <div class="lbl">Tổng điểm</div>
+          <div class="lbl" id="final-score-label">Tổng điểm</div>
         </div>
         <div class="summary-stat-box green">
           <div class="num" id="final-correct">0</div>
@@ -244,9 +315,12 @@
         </div>
         <div class="summary-stat-box red">
           <div class="num" id="final-wrong">0</div>
-          <div class="lbl">Số câu sai</div>
+          <div class="lbl" id="final-wrong-label">Số câu sai</div>
         </div>
       </div>
+
+      <!-- Per-Lesson Breakdown for Mock Exam -->
+      <div class="exam-lesson-breakdown" id="exam-lesson-breakdown" style="display: none;"></div>
 
       <!-- Summary Rank Callout Banner -->
       <div class="summary-rank-callout" id="summary-rank-callout" style="display: none;"></div>
@@ -254,6 +328,9 @@
       <div class="summary-actions">
         <button class="btn-restart" id="btn-restart-quiz">
           🔄 Luyện tập lại từ đầu
+        </button>
+        <button class="btn-restart" id="btn-retake-exam" style="display: none; background: linear-gradient(135deg, #f59e0b, #d97706);">
+          ⏱️ Thi thử đề 50 câu mới
         </button>
         <button class="btn-review-mistakes" id="btn-review-mistakes">
           👁️ Ôn lại các câu làm sai
@@ -293,7 +370,7 @@
       <button class="drawer-close-btn" id="drawer-close-btn">✕</button>
     </div>
 
-    <div class="drawer-legend">
+    <div class="drawer-legend" id="drawer-legend">
       <span><i class="dot unanswered"></i> Chưa làm</span>
       <span><i class="dot correct"></i> Đúng</span>
       <span><i class="dot incorrect"></i> Sai</span>
@@ -438,6 +515,113 @@
     </div>
   </div>
 
+  <!-- Mock Exam Setup Modal -->
+  <div class="modal-overlay" id="exam-setup-modal-overlay">
+    <div class="history-modal" style="max-width: 520px;">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-icon">⏱️</span>
+          <div>
+            <h2 class="modal-title">Thi Thử Kết Thúc Học Phần</h2>
+            <p class="modal-subtitle" id="exam-modal-subject-name">Môn: Lịch sử ĐCSVN</p>
+          </div>
+        </div>
+        <button class="modal-close-btn" id="exam-setup-close" title="Đóng">✕</button>
+      </div>
+      <div style="padding: 1.25rem 1.5rem; display: flex; flex-direction: column; gap: 1rem;">
+        <div class="exam-setup-info-box">
+          <div>📌 <strong>Cấu trúc đề:</strong> <span id="exam-question-count-preview">50 câu ngẫu nhiên</span> phân bổ đều từ tất cả các bài của môn học.</div>
+          <div>🎯 <strong>Hình thức chấm:</strong> Chấm chuẩn <strong>Thang điểm 10</strong> sau khi bấm <em>Nộp bài</em> hoặc hết giờ.</div>
+          <div>🔒 <strong>Quy tắc phòng thi:</strong> Ẩn đáp án đúng/sai trong lúc làm; được phép đổi đáp án và đặt cờ 🚩 câu phân vân.</div>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 0.45rem;">
+          <label for="exam-duration-select" style="font-weight: 700; font-size: 0.9rem; color: var(--text-primary);">⏳ Chọn thời gian làm bài:</label>
+          <select id="exam-duration-select" class="custom-select" style="width: 100%; padding: 0.7rem 0.9rem; font-size: 0.95rem;">
+            <option value="30">⚡ 30 phút (Luyện phản xạ tốc độ cao)</option>
+            <option value="45">⏱️ 45 phút (Chuẩn kiểm tra học phần)</option>
+            <option value="50" selected>🏛️ 50 phút (Khuyên dùng – 1 phút / câu)</option>
+            <option value="60">📚 60 phút (Thoải mái rà soát kỹ)</option>
+          </select>
+        </div>
+      </div>
+      <div class="modal-footer" style="justify-content: flex-end; gap: 0.75rem;">
+        <button class="btn-close-modal" id="btn-cancel-exam-setup">Để sau</button>
+        <button class="btn-exam-start-now" id="btn-start-exam-now">🚀 Bắt đầu thi ngay</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Search & Full Study Sheet Modal -->
+  <div class="modal-overlay" id="search-modal-overlay">
+    <div class="leaderboard-modal" style="max-width: 920px; width: 95vw;">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-icon">🔎</span>
+          <div>
+            <h2 class="modal-title">Tra Cứu Từ Khóa & Đọc Nhanh Đề Cương</h2>
+            <p class="modal-subtitle" id="search-modal-subtitle">Gõ từ khóa bất kỳ để lọc câu hỏi và đối chiếu đáp án chuẩn</p>
+          </div>
+        </div>
+        <button class="modal-close-btn" id="search-modal-close" title="Đóng">✕</button>
+      </div>
+
+      <div class="search-modal-toolbar">
+        <div class="search-input-wrap">
+          <span class="search-input-icon">🔍</span>
+          <input type="text" id="study-search-input" class="study-search-input" placeholder="Nhập từ khóa câu hỏi hoặc đáp án (VD: Hội nghị Trung ương 8, FURPS+, LACP)..." autocomplete="off">
+          <button id="study-search-clear" class="study-search-clear" title="Xóa từ khóa" style="display:none;">✕</button>
+        </div>
+        <div class="search-toolbar-controls">
+          <select id="study-search-lesson" class="custom-select">
+            <option value="all">Tất cả bài</option>
+          </select>
+          <label class="toggle-label" style="white-space: nowrap;">
+            <div class="toggle-switch">
+              <input type="checkbox" id="study-show-answers-toggle" checked>
+              <span class="slider"></span>
+            </div>
+            <span>Hiện đáp án đúng</span>
+          </label>
+          <span class="search-result-count" id="study-search-count">0 câu</span>
+        </div>
+      </div>
+
+      <div class="history-content-scroll" id="study-search-results" style="padding: 1rem 1.5rem; max-height: 62vh;">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn-close-modal" id="btn-close-search-modal">Đóng</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mastery Progress Breakdown Modal -->
+  <div class="modal-overlay" id="mastery-modal-overlay">
+    <div class="history-modal" style="max-width: 600px;">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-icon">📈</span>
+          <div>
+            <h2 class="modal-title">Mức Độ Thuộc Bài Theo Chương / Bài</h2>
+            <p class="modal-subtitle" id="mastery-modal-subtitle">Theo dõi độ phủ kiến thức trên toàn bộ ngân hàng câu hỏi</p>
+          </div>
+        </div>
+        <button class="modal-close-btn" id="mastery-modal-close" title="Đóng">✕</button>
+      </div>
+      <div class="history-content-scroll" id="mastery-modal-body" style="padding: 1.25rem 1.5rem;">
+        <!-- Rendered dynamically -->
+      </div>
+      <div class="modal-footer">
+        <button class="btn-clear-history" id="btn-reset-mastery" title="Đặt lại tiến độ thuộc bài của môn hiện tại">
+          🗑️ Đặt lại tiến độ môn này
+        </button>
+        <button class="btn-close-modal" id="btn-close-mastery-modal">Đóng</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Modern Floating Toast Notification Container -->
   <div id="toast-container" class="toast-container" aria-live="polite"></div>
 
@@ -448,8 +632,8 @@
   <script src="firebase-config.js?v=306"></script>
   <script src="realtime-sync.js?v=306"></script>
   <!-- Data file loaded first for local file:// compatibility -->
-  <script src="questions-data.js?v=312"></script>
+  <script src="questions-data.js?v=315"></script>
   <!-- Application Logic -->
-  <script src="script.js?v=311"></script>
+  <script src="script.js?v=315"></script>
 </body>
 </html>
