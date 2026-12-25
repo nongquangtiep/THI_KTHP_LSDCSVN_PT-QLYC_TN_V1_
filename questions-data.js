@@ -5730,12 +5730,12 @@ window.SUBJECTS_DATABASE = {
     "icon": "📊",
     "folder": "Phân tích và Quản lý yêu cầu",
     "description": "Ngân hàng câu hỏi trắc nghiệm môn Phân tích và Quản lý yêu cầu phần mềm",
-    "badge": "50 câu",
+    "badge": "105 câu",
     "lessons": [
       {
         "id": "all",
         "name": "Tất cả",
-        "count": 50
+        "count": 105
       },
       {
         "id": "1",
@@ -5746,6 +5746,16 @@ window.SUBJECTS_DATABASE = {
         "id": "2",
         "name": "Bài 2",
         "count": 22
+      },
+      {
+        "id": "3",
+        "name": "Bài 3",
+        "count": 29
+      },
+      {
+        "id": "4",
+        "name": "Bài 4",
+        "count": 26
       }
     ],
     "questions": [
@@ -6999,6 +7009,1442 @@ window.SUBJECTS_DATABASE = {
           0,
           1,
           2
+        ]
+      },
+      {
+        "id": 51,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 1,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "RMP (Requirement Management Plan) là gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Tài liệu mô tả các yêu cầu chức năng của hệ thống.",
+          "B. Danh sách các NEED đã được ưu tiên theo MoSCoW.",
+          "C. Tài liệu đặc tả yêu cầu phi chức năng theo FURPS+.",
+          "D. Tài liệu mô tả cách thức tổ chức, thực hiện và kiểm soát các hoạt động RE."
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 52,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 2,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Nội dung nào sau đây KHÔNG thuộc phạm vi xây dựng của một Kế hoạch Quản lý Yêu cầu (Requirements Management Plan - RMP) tiêu chuẩn?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Quy trình xử lý và phê duyệt khi có yêu cầu thay đổi (Change Control Process).",
+          "B. Thuật toán và mô hình học máy chi tiết được dùng để tối ưu hóa cơ sở dữ liệu (Technical Implementation).",
+          "C. Danh sách các thuộc tính yêu cầu cần theo dõi như độ ưu tiên, trạng thái, người sở hữu (Requirements Attributes).",
+          "D. Chiến lược và công cụ quản lý truy xuất nguồn gốc yêu cầu (Traceability Strategy)."
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 53,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 3,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Trong RMP cho DevOps, thành phần nào được bổ sung so với RMP truyền thống?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Phân công vai trò RE Lead và BA.",
+          "B. Ma trận traceability dự kiến.",
+          "C. Các yêu cầu vận hành (giám sát, logging, alerting, rollback).",
+          "D. Tiêu chí chấp nhận yêu cầu."
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 54,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 4,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Khác với SRS lưu trữ nội dung chi tiết của hệ thống, __(1)__ là tài liệu định nghĩa __(2)__ xuyên suốt vòng đời dự án, giúp kiểm soát sự thay đổi và duy trì độ truy xuất nguồn gốc của yêu cầu.",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "(1)",
+            "right": "Kế hoạch quản lý yêu cầu (RMP)"
+          },
+          {
+            "left": "(2)",
+            "right": "Quy trình và công cụ quản lý"
+          }
+        ],
+        "options_pool": [
+          "Kế hoạch quản lý yêu cầu (RMP)",
+          "Quy trình và công cụ quản lý",
+          "Theo dõi độ truy xuất (Traceability)",
+          "Thiết kế giao diện UI/UX"
+        ]
+      },
+      {
+        "id": 55,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 5,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "tf_input_mode": "text",
+        "question": "Các phát biểu sau đúng hay sai? (nhập đáp án Đúng, hoặc Sai)",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
+        "items": [
+          {
+            "statement": "1) RMP là tài liệu tĩnh, không cần cập nhật sau khi đã được phê duyệt.",
+            "correct": false
+          },
+          {
+            "statement": "2) RMP mô tả các yêu cầu chức năng và phi chức năng của hệ thống.",
+            "correct": false
+          },
+          {
+            "statement": "3) RMP cho dự án Agile 5–9 người thường chỉ dài 2–3 trang, tập trung vào DoR, DoD, công cụ, nhịp sự kiện RE.",
+            "correct": true
+          },
+          {
+            "statement": "4) CMMI yêu cầu phải có RMP để đạt Mức 2 (Managed) - Quản lý yêu cầu như một Process Area then chốt.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "id": 56,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 6,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Hãy kéo các \"Mô tả công việc thực tế\" ở cột bên phải thả vào đúng \"Thành phần của RMP\" tương ứng ở cột bên trái:\n\nQuy định xem dự án sẽ theo dõi các Yêu cầu Nghiệp vụ (BR) và Yêu cầu Hệ thống (SR), nhưng không quản lý các yêu cầu hạ tầng phần cứng.",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "Phân công Vai trò & Trách nhiệm (Roles & Responsibilities)",
+            "right": "Xác định BA là người thu thập yêu cầu, Tech Lead thẩm định tính khả thi, và Product Owner là người có quyền phán quyết cuối cùng."
+          },
+          {
+            "left": "Chiến lược công cụ & Hạ tầng (Tooling Strategy)",
+            "right": "Quyết định sử dụng Jira để quản lý Product Backlog, Confluence làm kho tri thức và Figma cho sơ đồ Mockup."
+          },
+          {
+            "left": "Cơ chế kiểm soát thay đổi (Change Control Mechanism)",
+            "right": "Lập quy trình xử lý khi khách hàng muốn bổ sung tính năng mới, hoặc muốn thay đổi yêu cầu."
+          },
+          {
+            "left": "Tiêu chí chất lượng yêu cầu (Requirements Quality Criteria)",
+            "right": "Thiết lập bộ kiểm tra checklist để đảm bảo mỗi User Story đạt chuẩn INVEST trước khi đưa vào Sprint Backlog."
+          }
+        ],
+        "options_pool": [
+          "Xác định BA là người thu thập yêu cầu, Tech Lead thẩm định tính khả thi, và Product Owner là người có quyền phán quyết cuối cùng.",
+          "Quyết định sử dụng Jira để quản lý Product Backlog, Confluence làm kho tri thức và Figma cho sơ đồ Mockup.",
+          "Lập quy trình xử lý khi khách hàng muốn bổ sung tính năng mới, hoặc muốn thay đổi yêu cầu.",
+          "Thiết lập bộ kiểm tra checklist để đảm bảo mỗi User Story đạt chuẩn INVEST trước khi đưa vào Sprint Backlog."
+        ]
+      },
+      {
+        "id": 57,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 7,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "BPMN là viết tắt của cụm từ nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Business Process Management Notation",
+          "B. Business Process Model and Notation",
+          "C. Best Practice Modeling Norm",
+          "D. Business Planning Model Network"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 58,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 8,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Trong BPMN, phần tử nào đại diện cho điểm rẽ nhánh hoặc hội tụ trong quy trình?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Activity (hình chữ nhật bo góc)",
+          "B. Data Object (biểu tượng tài liệu)",
+          "C. Event (hình tròn)",
+          "D. Gateway (hình thoi)"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 59,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 9,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Mức mô hình hóa BPMN nào được dùng phổ biến nhất trong giai đoạn thu thập và phân tích ban đầu?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Executable (Thực thi)",
+          "B. Formal (hình thức)",
+          "C. Descriptive (Mô tả)",
+          "D. Analytical (Phân tích)"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 60,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 10,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Khi vẽ sơ đồ BPMN, để mô tả sự trao đổi thông tin hoặc tín hiệu giữa hai quy trình nằm ở hai Pool độc lập khác nhau (ví dụ: giữa 'Khách hàng' và 'Hệ thống Bán hàng'), bạn bắt buộc phải sử dụng loại đường liên kết nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Conditional Flow (Luồng điều kiện)",
+          "B. Sequence Flow (Luồng thực thi)",
+          "C. Association (Liên kết dữ liệu)",
+          "D. Message Flow (Luồng thông điệp)"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 61,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 11,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Khi đọc sơ đồ quy trình BPMN 2.0, một hoạt động (Activity) dạng hình chữ nhật bo góc có hình dấu cộng (+) nhỏ ở mép dưới đại diện cho đối tượng nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Một Sub-process thu gọn (Collapsed Sub-process) có thể phân rã thành quy trình con chi tiết hơn.",
+          "B. Một Call Activity gọi đến một quy trình toàn cục độc lập ngoài hệ thống.",
+          "C. Một Task lặp (Loop Activity) thực hiện nhiều lần theo điều kiện.",
+          "D. Một Sub-process mở rộng (Expanded Sub-process) hiển thị toàn bộ luồng công việc bên trong."
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 62,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 12,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "tf_input_mode": "text",
+        "question": "Các phát biểu sau đúng hay sai? (Nhập đáp án Đúng, hoặc Sai)",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
+        "items": [
+          {
+            "statement": "1) Khi một Parallel Gateway (Cổng song song, dấu +) đóng vai trò chia nhánh (Diverging), tất cả các nhánh đầu ra đều được thực thi đồng thời mà không phụ thuộc vào bất kỳ điều kiện dữ liệu nào.",
+            "correct": true
+          },
+          {
+            "statement": "2) Một sơ đồ quy trình chỉ có thể có nhiều Start Event (đường viền mảnh) đại diện cho các phương thức kích hoạt khác nhau (ví dụ: Timer, Message, Signal...), nhưng đều bắt buộc phải có ít nhất một End Event (đường viền đậm) để kết thúc luồng xử lý.",
+            "correct": true
+          },
+          {
+            "statement": "3) Trong một quy trình xử lý đơn hàng, BA có thể sử dụng Message Flow (đường nét đứt) để nối từ Task 'Tạo hóa đơn' sang Task 'Gửi email cho khách' nằm cùng trong Lane 'Bộ phận Kế toán' nhằm thể hiện luồng dữ liệu.",
+            "correct": false
+          },
+          {
+            "statement": "4) Inclusive Gateway cho phép chọn 1, nhiều hoặc tất cả các nhánh thỏa mãn điều kiện.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "id": 63,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 13,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Khi ứng dụng Mô hình ngôn ngữ lớn (LLM) để tự động khởi tạo sơ đồ BPMN từ tài liệu mô tả quy trình nghiệp vụ bằng văn bản, thách thức/hạn chế cốt lõi nào sau đây đòi hỏi Business Analyst (BA) bắt buộc phải thẩm định lại kết quả?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Mô hình ngôn ngữ chỉ hỗ trợ các quy trình tuyến tính, hoàn toàn không thể nhận diện các cổng thông tin (Gateways).",
+          "B. LLM chỉ có thể trả về dạng chữ (Text) mà không thể xuất ra bất kỳ tệp định dạng hình ảnh trực quan (Graphical layout) nào.",
+          "C. Hiện tượng \"ảo giác\" (Hallucination) khiến LLM tự tạo thêm các bước/quy tắc nghiệp vụ nghe rất logic nhưng không hề có trong tài liệu thực tế.",
+          "D. LLM yêu cầu phải cung cấp dữ liệu đầu vào dạng bảng (Event logs từ hệ thống ERP/CRM) mới có thể suy ra dòng chảy quy trình."
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 64,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 14,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Bạn sở hữu một tệp dữ liệu nhật ký sự kiện (event_log.csv) gồm 10.000 dòng trích xuất từ hệ thống TMS củ với các trường thông tin chuẩn: CaseID, Activity, Timestamp, User.\nKhi đưa tệp dữ liệu này vào công cụ Khai phá Quy trình (Process Mining), những Phát hiện (Insights) và Yêu cầu Phần mềm (Requirements) tương ứng cho hệ thống mới nào dưới đây là ĐÚNG và BẤT CHẤT?",
+        "instruction": "Sinh viên chọn 3 phương án đúng nhất",
+        "options": [
+          "A. Insight về Cảm xúc và Mức độ Hài lòng (Sentiment & User Emotions): Insight: Thuật toán Process Mining tự động phân tích tần số nhấp chuột (Click rate) trong file log để kết luận rằng 45% sinh viên cảm thấy \"bực bội và căng thẳng\" khi đăng ký môn học. Yêu cầu hệ thống mới: Bổ sung giao diện thay đổi màu sắc theo cảm xúc và tự động gửi tin nhắn an ủi cho sinh viên.",
+          "B. Insight về Trải nghiệm Luồng chuyển tab (UX / Navigation Loop): Insight: Phát hiện 20% sinh viên thực hiện luồng thao tác: Mở màn hình Đăng ký môn => Thoát ra màn hình Thời khóa biểu => Quay lại màn hình Đăng ký. Yêu cầu hệ thống mới: Tích hợp trực tiếp màn hình Thời khóa biểu xem trước (Mini-Timetable Grid) ngay tại giao diện Đăng ký môn học để loại bỏ thao tác chuyển trang.",
+          "C. Insight về Điểm nghẽn và Thao tác Thất bại (Bottleneck & Failure Rate): Insight: Trung bình sinh viên phải nhấn nút \"Đăng ký\" 2, 3 lần mới thành công (nguyên nhân chủ yếu do trùng lịch hoặc hết chỗ ở bước xác nhận cuối cùng). Yêu cầu hệ thống mới: Hiển thị cảnh báo trực quan (Real-time Status) các môn bị trùng lịch hoặc hết chỗ ngay từ danh sách chọn môn, không đợi đến bước xác nhận thanh toán/nộp đơn.",
+          "D. Insight về Hiệu năng và Độ tin cậy (Performance & Reliability): Insight: Phát hiện 5% giao dịch đăng ký bị gián đoạn (Timeout) do phản hồi quá 30 giây vào các khung giờ cao điểm. Yêu cầu hệ thống mới: Nâng giới hạn thời gian chờ (Timeout) lên 60 giây và tích hợp tính năng tự động lưu giỏ hàng (Auto-save Cart) theo định kỳ 10 giây."
+        ],
+        "correct_answers": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": 65,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 15,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Cho trước tính huống:\nBạn có một file CSV chứa 10.000 dòng event log từ hệ thống TMS cũ (các cột: CaseID, Activity, Timestamp, User).\nLLM phân tích các mốc thời gian (Timestamp) kết hợp với hành vi người dùng (User) và nhận diện ra mẫu chuỗi (Pattern): Gần 80% học viên không truy cập hệ thống trong 3 tuần đầu, nhưng lại thực hiện dồn dập chuỗi các thao tác: [Bắt đầu bài học => Làm bài kiểm tra => Nộp bài] liên tục trong vòng 6 tiếng trước thời hạn đóng bài học (Deadline).\nĐể giải quyết triệt để hiện tượng học viên \"học nhồi nhét\" phút chót và rủi ro sập máy chủ do lượng truy cập tăng đột biến, hệ thống TMS mới cần bổ sung các Yêu cầu Phần mềm (Software Requirements) nào sau đây?",
+        "instruction": "Sinh viên chọn 3 phương án đúng nhất",
+        "options": [
+          "A. Thu thập và Cảnh báo Phản hồi Khóa học (Course Rating & Content Feedback): Tự động hiển thị cửa sổ khảo sát chất lượng bài giảng ngay khi học viên hoàn thành từng bài học.",
+          "B. Đảm bảo Khả năng Mở rộng và Chịu tải Hệ thống (System Scalability & Elasticity): Hệ thống hạ tầng phải có khả năng tự động mở rộng tài nguyên (Auto-scaling) để chịu tải gấp 5-10 lần lưu lượng bình thường vào khoảng thời gian 24 giờ trước các mốc hạn chót (Deadline).",
+          "C. Điều phối Tiến độ Học tập và Nhắc nhở Thông minh (Pacing & Dynamic Reminders): Tự động phân bổ bài học theo từng chặng (Milestones) ngăn theo tuần; gửi thông báo nhắc nhở tự động qua App/Email dựa trên thói quen truy cập của từng học viên; đồng thời đặt khóa thời gian (Time-lock) không cho phép mở bài thi nếu chưa hoàn thành thời lượng học lý thuyết tối thiểu.",
+          "D. Tự động Cảnh báo Rủi ro Không hoàn thành (Proactive At-risk Alerting): Hệ thống tự động phát hiện và gửi danh sách \"Học viên có nguy cơ trễ hạn\" cho Quản trị viên/Giảng viên khi họ không có bất kỳ tương tác nào sau 7 ngày kể từ khi bài học mở ra."
+        ],
+        "correct_answers": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": 66,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 16,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Hãy kéo các Mô tả hoạt động thực tế ở danh sách bên dưới thả vào đúng Loại process mining (Khai phá quy trình) tương ứng:",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "Conformance Checking (Kiểm tra độ tuân thủ)",
+            "right": "Đối sánh giữa dòng vết sự kiện thực tế trong Event Logs với mô hình BPMN chuẩn (To-Be) để chỉ ra các điểm vi phạm quy định, bỏ qua bước duyệt hoặc đi sai luồng."
+          },
+          {
+            "left": "Process Discovery (Khám phá quy trình)",
+            "right": "Chỉ từ event logs có thể tự động sinh ra sơ đồ quy trình BPMN."
+          },
+          {
+            "left": "Process Enhancement (Nâng cao/Tối ưu quy trình)",
+            "right": "Dùng dữ liệu Event Logs để gắn thêm các chỉ số thời gian chờ, điểm nghẽn (bottleneck), chi phí và tần suất thực thi lên mô hình BPMN hiện có nhằm tối ưu hóa quy trình."
+          }
+        ],
+        "options_pool": [
+          "Đối sánh giữa dòng vết sự kiện thực tế trong Event Logs với mô hình BPMN chuẩn (To-Be) để chỉ ra các điểm vi phạm quy định, bỏ qua bước duyệt hoặc đi sai luồng.",
+          "Chỉ từ event logs có thể tự động sinh ra sơ đồ quy trình BPMN.",
+          "Dùng dữ liệu Event Logs để gắn thêm các chỉ số thời gian chờ, điểm nghẽn (bottleneck), chi phí và tần suất thực thi lên mô hình BPMN hiện có nhằm tối ưu hóa quy trình.",
+          "Khám phá danh sách người dùng."
+        ]
+      },
+      {
+        "id": 67,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 17,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Trong BPMN, Exclusive Gateway tương đương với cấu trúc lập trình nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Vòng lặp for",
+          "B. Hàm đệ quy",
+          "C. if-else",
+          "D. try-catch"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 68,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 18,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Hãy kéo các Mức độ mô hình hóa BPMN 2.0 và thả vào đúng ô trống tương ứng với trong phát biểu sau: \"Quy trình mô hình hóa BPMN 2.0 nâng cao tư duy phân tích qua 3 cấp độ:\n\nMức __(1)__: Sử dụng tập ký hiệu cơ bản để truyền đạt dòng chảy công việc chung cho các bên liên quan (stakeholders) dễ hiểu.\n\nMức __(2)__: Sử dụng chi tiết các sự kiện (Events), cổng nối (Gateways) và dữ liệu để làm rõ yêu cầu nghiệp vụ và ngoại lệ (exception handling).\n\nMức __(3)__: Bổ sung cấu hình kỹ thuật (data mapping, kiểu dữ liệu, script, form) giúp Workflow Engine (như Camunda) có thể chạy tự động.\"",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "(1)",
+            "right": "Descriptive (mô tả)"
+          },
+          {
+            "left": "(2)",
+            "right": "Analytical (phân tích)"
+          },
+          {
+            "left": "(3)",
+            "right": "Executable (thực thi)"
+          }
+        ],
+        "options_pool": [
+          "Descriptive (mô tả)",
+          "Analytical (phân tích)",
+          "Executable (thực thi)",
+          "Abstraction (trừu tượng)"
+        ]
+      },
+      {
+        "id": 69,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 19,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "tf_input_mode": "text",
+        "question": "Các phát biểu sau đúng hay sai? (Nhập đáp án Đúng, hoặc Sai)",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
+        "items": [
+          {
+            "statement": "1) Data Object và Data Store trong BPMN chỉ dùng để trang trí cho sơ đồ trực quan, hoàn toàn không hỗ trợ việc xác định yêu cầu dữ liệu (Data Requirements) hay mô hình hóa CSDL (ERD).",
+            "correct": false
+          },
+          {
+            "statement": "Gateway và điều kiện trên nhánh dẫn đến Business Rules (luật nghiệp vụ).",
+            "correct": true
+          },
+          {
+            "statement": "Sự xuất hiện của Message Flow (đường nét đứt) giữa hai Pool độc lập phản ánh nhu cầu giao tiếp giữa các hệ thống, gợi ý trực tiếp về các Yêu cầu Tích hợp (Integration Requirements) hoặc giao diện API.",
+            "correct": true
+          },
+          {
+            "statement": "Một Task trong BPMN (đặc biệt là User Task hoặc Service Task) thường được phân rã thành một hoặc nhiều Use Case / User Story chi tiết để mô tả chức năng hệ thống.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "id": 70,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 20,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Chọn phát biểu đúng về việc ứng dụng Trí tuệ nhân tạo (AI/LLM) và Khai phá quy trình trong các giai đoạn của quy trình Kỹ nghệ yêu cầu?",
+        "instruction": "Sinh viên chọn 3 phương án đúng nhất",
+        "options": [
+          "A. Giai đoạn sau dự án (Vận hành & Cải tiến liên tục): Định kỳ phân tích dữ liệu Event Logs bằng Process Mining giúp phát hiện các điểm nghẽn mới (bottlenecks) hoặc hành vi lệch quy chuẩn (deviations); mỗi phát hiện này là cơ sở định lượng cho một Yêu cầu Thay đổi (Change Request) tiềm năng.",
+          "B. Giai đoạn trong dự án (Phân tích & Thẩm định yêu cầu): BA có thể dùng LLM để khởi tạo nhanh bản thảo sơ đồ BPMN từ biên bản phỏng vấn nhằm tiết kiệm thời gian, sau đó áp dụng Conformance Checking để đối chiếu mô hình thiết kế (To-Be) với vết sự kiện thực tế khi hệ thống mới vận hành.",
+          "C. Khả năng nhận thức và thấu hiểu cảm xúc (Self-awareness & Empathy): Các mô hình LLM hiện nay đã phát triển trí tuệ cảm xúc thực sự (EQ) và ý thức tự thân. Khi LLM phản hồi \"Tôi hiểu cảm giác của bạn\", nó đang thể hiện sự thấu hiểu tâm lý thực sự, vì vậy AI có thể thay thế hoàn toàn BA trong việc đồng cảm và thu thập yêu cầu từ Stakeholders.",
+          "D. Giai đoạn tiền dự án (Khám phá & Thu thập yêu cầu): Nếu dự án tiến hành nâng cấp hoặc thay thế hệ thống cũ, BA nên chạy Process Discovery để tái lập chính xác quy trình thực tế (As-Is) trước khi thiết kế hệ thống mới, tránh việc \"tự động hóa\" một quy trình vốn đã bị lỗi thời hoặc bất hợp lý."
+        ],
+        "correct_answers": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": 71,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 21,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Hãy kéo các mô tả đặc trưng ở cột bên phải thả vào đúng mô hình SDLC tương ứng:",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "Mô hình Agile/Scrum",
+            "right": "Quy trình tinh gọn, linh hoạt. Tối giản hóa tài liệu RMP; sử dụng Định nghĩa Sẵn sàng/Hoàn thành (DoR/DoD) và quản lý sự thay đổi trực tiếp thông qua việc tinh chỉnh danh mục sản phẩm (Product Backlog)."
+          },
+          {
+            "left": "Mô hình DevOps",
+            "right": "Mở rộng phạm vi trong RMP sang các yêu cầu vận hành (operational requirements), giám sát tự động và thu thập phản hồi người dùng liên tục qua chu trình Build - Measure - Learn."
+          },
+          {
+            "left": "Mô hình Hybrid (hỗn hợp)",
+            "right": "Tách biệt phạm vi cố định (fixed scope cho phần cốt lõi) và phạm vi linh hoạt (flexible scope cho tính năng mở rộng); cần vai trò Trưởng nhóm tích hợp (Integration Lead) để đồng bộ quy trình."
+          },
+          {
+            "left": "Mô hình Waterfall (Thác nước)",
+            "right": "Quy trình chặt chẽ, cố định. Yêu cầu quy trình phê duyệt thay đổi (CCB) chính thức nhiều bước, bắt buộc ký duyệt (sign-off) và lưu vết lịch sử sửa đổi (audit trail) cẩn thận trước khi chuyển sang pha tiếp theo."
+          }
+        ],
+        "options_pool": [
+          "Quy trình tinh gọn, linh hoạt. Tối giản hóa tài liệu RMP; sử dụng Định nghĩa Sẵn sàng/Hoàn thành (DoR/DoD) và quản lý sự thay đổi trực tiếp thông qua việc tinh chỉnh danh mục sản phẩm (Product Backlog).",
+          "Mở rộng phạm vi trong RMP sang các yêu cầu vận hành (operational requirements), giám sát tự động và thu thập phản hồi người dùng liên tục qua chu trình Build - Measure - Learn.",
+          "Tách biệt phạm vi cố định (fixed scope cho phần cốt lõi) và phạm vi linh hoạt (flexible scope cho tính năng mở rộng); cần vai trò Trưởng nhóm tích hợp (Integration Lead) để đồng bộ quy trình.",
+          "Quy trình chặt chẽ, cố định. Yêu cầu quy trình phê duyệt thay đổi (CCB) chính thức nhiều bước, bắt buộc ký duyệt (sign-off) và lưu vết lịch sử sửa đổi (audit trail) cẩn thận trước khi chuyển sang pha tiếp theo."
+        ]
+      },
+      {
+        "id": 72,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 22,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Sequence Flow trong BPMN không được cắt qua ranh giới của thành phần nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Lane",
+          "B. Pool",
+          "C. Sub-process",
+          "D. Annotation"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 73,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 23,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Trong Kỹ nghệ yêu cầu, việc ứng dụng Khai phá quy trình mang lại những giá trị cốt lõi nào cho BA?",
+        "instruction": "Sinh viên chọn 3 phương án đúng nhất",
+        "options": [
+          "A. Thẩm định và xác thực mô hình quy trình (Requirements Validation): Sử dụng Conformance Checking để đối chiếu sơ đồ BPMN (được vẽ từ phỏng vấn) với nhật ký sự kiện (Event Logs) thực tế, giúp phát hiện các điểm sai lệch để làm rõ lại với các bên liên quan (Stakeholders).",
+          "B. Phát hiện yêu cầu phi chức năng (Non-Functional Requirements): Khi kỹ thuật Process Enhancement ghi nhận một bước xử lý bị nghẽn (bottleneck) kéo dài tới 8 giây vào giờ cao điểm, đây là căn cứ định lượng để bổ sung yêu cầu về mặt Hiệu năng hệ thống (Performance Requirement).",
+          "C. Phân tích tâm lý và ngôn ngữ cơ thể (Behavioral & Body Language Mining): Sử dụng AI kết hợp Process Mining trong các buổi phỏng vấn trực tiếp để tự động phân tích nét mặt, cử chỉ và ánh mắt nhằm phát hiện các yêu cầu mà Stakeholder cố tình giấu giếm.",
+          "D. Khám phá yêu cầu chức năng ẩn (Implicit Functional Requirements): Khi kỹ thuật Conformance Checking phát hiện một tỷ lệ lớn người dùng thường xuyên thao tác \"đường vòng\" (workaround), đó là dấu hiệu hệ thống hiện tại đang thiếu tính năng đáp ứng nhu cầu (Need) thực tế của họ."
+        ],
+        "correct_answers": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": 74,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 24,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Trong Kỹ nghệ yêu cầu và Quản lý quy trình nghiệp vụ, đâu là các công cụ phần mềm chuyên dụng được áp dụng cho Khai phá quy trình?",
+        "instruction": "Sinh viên chọn 3 phương án đúng nhất",
+        "options": [
+          "A. Celonis (Commercial / Enterprise)",
+          "B. IBM Engineering Requirements Management DOORS / RequisitePro",
+          "C. Fluxicon Disco (Commercial / Desktop Tool)",
+          "D. ProM (Academic / Open-source)"
+        ],
+        "correct_answers": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "id": 75,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 25,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Kéo/thả trong tin thích hợp vào các chỗ trống trong phát biểu sau:\n\nTrong BPMN, 3 phần tử Flow Objects quan trọng nhất tạo nên \"xương sống\" của sơ đồ là: __(1)__ (hình tròn), __(2)__ (hình chữ nhật bo góc), và __(3)__ (hình thoi).",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "(1)",
+            "right": "Event (Sự kiện)"
+          },
+          {
+            "left": "(2)",
+            "right": "Activity (Hoạt động)"
+          },
+          {
+            "left": "(3)",
+            "right": "Gateway (Cổng quyết định)"
+          }
+        ],
+        "options_pool": [
+          "Event (Sự kiện)",
+          "Activity (Hoạt động)",
+          "Gateway (Cổng quyết định)",
+          "Comment (Chú thích)"
+        ]
+      },
+      {
+        "id": 76,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 26,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Kéo/thả để điền thông tin thích hợp vào các chỗ trống trong phát biểu sau:\n\nBa loại Process Mining là: __(1)__ (khám phá quy trình thực tế), __(2)__ (kiểm tra sai lệch so với mô hình thiết kế), và __(3)__ (làm giàu mô hình với thời gian, tần suất, nguyên nhân).",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "(1)",
+            "right": "Discovery"
+          },
+          {
+            "left": "(2)",
+            "right": "Conformance Checking"
+          },
+          {
+            "left": "(3)",
+            "right": "Enhancement"
+          }
+        ],
+        "options_pool": [
+          "Discovery",
+          "Conformance Checking",
+          "Enhancement"
+        ]
+      },
+      {
+        "id": 77,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 27,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "tf_input_mode": "text",
+        "question": "Các phát biểu sau đúng hay sai? (Nhập đáp án Đúng, hoặc Sai)",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
+        "items": [
+          {
+            "statement": "1) Conformance Checking đối chiếu event logs với BPMN thiết kế để tìm sai lệch.",
+            "correct": true
+          },
+          {
+            "statement": "2) Process Mining cần có cả event logs và mô hình BPMN trước đó để hoạt động.",
+            "correct": false
+          },
+          {
+            "statement": "3) LLM có thể xuất trực tiếp file hình ảnh PNG/SVG của sơ đồ BPMN.",
+            "correct": false
+          },
+          {
+            "statement": "4) Bottleneck Detection giúp phát hiện bước nào trong quy trình có thời gian chờ lớn nhất.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "id": 78,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 28,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Hệ thống quản lý đào tạo từ xa gặp vấn đề sau: Học viên liên tục chuyển đổi qua lại giữa tab Bài thi và tab Bài học trước khi nộp bài. Hiện tượng này phản ánh bản chất vấn đề gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Hệ thống tự động khóa tài khoản của học viên khi làm bài quá thời gian quy định.",
+          "B. Học viên đang cố tình tấn công từ chối dịch vụ (DDoS) vào máy chủ hệ thống.",
+          "C. Hệ thống đang bị lỗi kết nối mạng khiến bài thi không tải được.",
+          "D. Thiết kế câu hỏi/hoặc chế độ thi bắt buộc học viên phải tra cứu tài liệu nhưng hệ thống chưa hỗ trợ giao diện học tập tối ưu."
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 79,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 3",
+        "lesson_num": 3,
+        "q_num": 29,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Cho trước prompt như sau:\nRole: Bạn là chuyên gia BPMN với 10 năm kinh nghiệm mô hình hóa quy trình nghiệp vụ.\nContext: Tôi có một quy trình nghiệp vụ được mô tả bằng lời. Tôi cần bạn phân tích và đề xuất cấu trúc BPMN.\nInstruction: Từ mô tả dưới đây, hãy:\n1. Xác định số lượng Pool và Lane cần thiết.\n2. Liệt kê tất cả các Task (theo trình tự), đánh dấu task nào thuộc lane nào.\n3. Xác định tất cả các Gateway và điều kiện rẽ nhánh.\n4. Xác định Message Flow giữa các Pool.\n5. Xác định Data Object gắn với mỗi Task.\n6. Chỉ ra ít nhất 3 exception flow có thể xảy ra mà mô tả chưa đề cập.\nMô tả quy trình:\n[Dán mô tả quy trình của bạn vào đây — ví dụ: quy trình đăng ký môn học, quy trình đặt hàng, quy trình duyệt đề xuất mở môn học mới…]\nExamples: (không cần — zero-shot).\nPrompt này có tác dụng gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Yêu cầu LLM phát hiện vi phạm tuân thủ quy trình nghiệp vụ cho trước",
+          "B. Yêu cầu LLM cải tiến quy trình để tối ưu lợi nhuận thu được",
+          "C. Yêu cầu LLM sinh cấu trúc BPMN từ mô tả cho trước"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 80,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 1,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Theo chuẩn kỹ thuật phân rã yêu cầu, mô hình Cây tính năng (Feature Tree) tiêu chuẩn thường được cấu trúc thành 3 tầng từ trên xuống dưới. Tên gọi đúng của 3 tầng này là gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Tầng Epics => Tầng User Story => Tầng Task",
+          "B. Tầng Nghiệp vụ (Business) => Tầng Người dùng (User) => Tầng Kỹ thuật (Technical).",
+          "C. Tầng Nhu cầu nghiệp vụ (Business) => Tầng Tính năng (L2: Feature) => Tầng Tính năng con (L3: Sub-feature).",
+          "D. Tầng Yêu cầu (Requirement) => Tầng Thiết kế (Design) => Tầng Kiểm thử (Test Case)."
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 81,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 2,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Trong Feature Dependency Mapping, “A không thể hoạt động nếu B chưa hoàn thành” thuộc loại phụ thuộc nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Soft Dependency",
+          "B. Optional Dependence",
+          "C. Data Dependency",
+          "D. Hard Dependency"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 82,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 3,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Kéo/thả để điền thông tin thích hợp vào các chỗ trống trong phát biểu sau: Kano Model chia tính năng thành 5 loại: Basic - đương nhiên phải có, Performance - __(1)__, Delighter - __(2)__, Indifferent - không khác biệt, và Reverse - __(3)__.",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "(1)",
+            "right": "đầu tư tỉ lệ thuận với hài lòng"
+          },
+          {
+            "left": "(2)",
+            "right": "người dùng không đòi hỏi nhưng có sẽ rất thích"
+          },
+          {
+            "left": "(3)",
+            "right": "càng có càng khó chịu, cần tránh"
+          }
+        ],
+        "options_pool": [
+          "đầu tư tỉ lệ thuận với hài lòng",
+          "người dùng không đòi hỏi nhưng có sẽ rất thích",
+          "càng có càng khó chịu, cần tránh",
+          "cần thiết với người dùng khó"
+        ]
+      },
+      {
+        "id": 83,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 4,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Actor chính (Primary Actor) trong Use Case là gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Người/vai trò tham gia hỗ trợ hệ thống hoàn thành UC",
+          "B. Người kiểm thử UC",
+          "C. Người/vai trò khởi động UC để đạt được mục tiêu",
+          "D. Hệ thống bên ngoài được hệ thống hiện thời gọi đến"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 84,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 5,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Fully-Dressed UC khác Summary UC ở điểm nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Có thêm tên UC và Actor",
+          "B. Có thêm đầy đủ các luồng sự kiện: Main Flow, Alternative Flows, Exception Flows",
+          "C. Có thêm mức ưu tiên MoSCoW",
+          "D. Có thêm ngày tạo và người tạo"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 85,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 6,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Forward Gap Analysis trả lời câu hỏi gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Nhóm stakeholder nào chưa có UC phục vụ?",
+          "B. Mỗi UC có truy vết ngược được về NEED không?",
+          "C. Loại FURPS+ nào chưa có SUPL?",
+          "D. Mỗi NEED đã được phân rã thành ít nhất một FEAT chưa?"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 86,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 7,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Trong Kano Model, tính năng “Gợi ý lộ trình môn học bằng AI” cho TMS thuộc loại nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Performance (One-dimensional)",
+          "B. Delighter (Attractive)",
+          "C. Basic (Must-be)",
+          "D. Indifferent"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 87,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 8,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Exception Flow trong Fully-Dressed UC mô tả điều gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Các biến thể của luồng chính nhưng vẫn đạt được mục tiêu",
+          "B. Các yêu cầu phi chức năng gắn với UC",
+          "C. Điều kiện phải đúng trước khi UC bắt đầu",
+          "D. Các tình huống không đạt được mục tiêu và cách xử lý tình huống"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 88,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 9,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Hãy kéo “Hướng phân tích lỗ hổng” và thả vào đúng “Rủi ro/Lỗ hổng” thực tế của dự án:",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "Một nhóm người dùng bị bỏ sót, dẫn đến hệ thống xây xong nhưng thiếu hẳn nhóm chức năng phục vụ Ban Kế toán.",
+            "right": "Stakeholder Coverage Analysis: Phân tích Độ phủ Stakeholder: Stakeholder -> Requirement"
+          },
+          {
+            "left": "Lập trình viên tự ý thêm tính năng dư thừa mà không xuất phát từ bất kỳ Yêu cầu Kinh doanh (BR) nào của khách hàng.",
+            "right": "Backward Traceability: Truy vết ngược: Code/Use Case -> Requirement"
+          },
+          {
+            "left": "Bỏ sót Yêu cầu Phi chức năng (NFR Gap), khiến hệ thống tuy chạy đúng logic nhưng bị sập mạng khi có 1.000 người dùng truy cập cùng lúc.",
+            "right": "FURPS+ / NFR Coverage Analysis: Phân tích độ phủ yêu cầu phi chức năng"
+          },
+          {
+            "left": "Yêu cầu của khách hàng bị bỏ sót, không được chuyển hóa thành Use Case hay mã nguồn trong quá trình phát triển.",
+            "right": "Forward Traceability: Truy vết xuôi: Requirement -> Use Case/Code/Test Case"
+          }
+        ],
+        "options_pool": [
+          "Stakeholder Coverage Analysis: Phân tích Độ phủ Stakeholder: Stakeholder -> Requirement",
+          "Backward Traceability: Truy vết ngược: Code/Use Case -> Requirement",
+          "FURPS+ / NFR Coverage Analysis: Phân tích độ phủ yêu cầu phi chức năng",
+          "Forward Traceability: Truy vết xuôi: Requirement -> Use Case/Code/Test Case",
+          "FR Coverage Analysis: phân tích độ phủ yêu cầu chức năng"
+        ]
+      },
+      {
+        "id": 89,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 10,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "tf_input_mode": "text",
+        "question": "Các phát biểu sau đúng hay sai? (Nhập đáp án Đúng, hoặc Sai)",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
+        "items": [
+          {
+            "statement": "1) FURPS+ Gap Analysis phát hiện loại yêu cầu phi chức năng nào chưa có SUPL.",
+            "correct": true
+          },
+          {
+            "statement": "2) Traceability matrix giúp trả lời câu hỏi “UC này phục vụ NEED nào?”",
+            "correct": true
+          },
+          {
+            "statement": "3) Backward traceability kiểm tra mỗi NEED đã có FEAT chưa.",
+            "correct": false
+          },
+          {
+            "statement": "4) Traceability là việc “làm một lần rồi để đấy”, không cần duy trì liên tục để tiết kiệm thời gian và công sức, vì chúng khá ổn định.",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": 90,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 11,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Kỹ thuật Chain-of-Thought prompting yêu cầu AI phân rã UC có đặc điểm gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Cung cấp 2–3 ví dụ mẫu trước khi yêu cầu",
+          "B. Gán vai trò cụ thể cho LLM",
+          "C. Đặt ràng buộc về độ dài và định dạng của prompt",
+          "D. Yêu cầu LLM suy nghĩ từng bước trước khi đưa ra kết luận"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 91,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 12,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Kỹ thuật Multi-Perspective Review trong AI-assisted gap detection là gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Yêu cầu LLM review từ nhiều góc nhìn khác nhau (Sinh viên, Bảo mật, Vận hành)",
+          "B. Dùng LLM để tự động sửa lỗi",
+          "C. Dùng một LLM review nhiều lần",
+          "D. Dùng nhiều LLM review cùng một danh sách UC/SUPL"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 92,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 13,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Trong Kỹ nghệ yêu cầu hỗ trợ bởi AI (AI-Assisted RE), hãy kéo các Kỹ thuật Prompting thả vào đúng Bài toán phân tích yêu cầu tương ứng:",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "Phát hiện Lỗ hổng / Bỏ sót Yêu cầu (Gap Analysis): Yêu cầu AI đóng nhiều vai trò khác nhau (End-user, Security Admin, Auditor, Tester) cùng review tài liệu để chỉ ra các điểm mâu thuẫn hoặc yêu cầu bị bỏ sót.",
+            "right": "Multi-Perspective - Phân tích đa góc nhìn/đa vai trò"
+          },
+          {
+            "left": "Phân loại Yêu cầu Phi chức năng theo chuẩn FURPS+: Yêu cầu AI phân loại danh sách câu hỏi phi chức năng và bắt buộc trả về đúng cấu trúc dữ liệu mảng JSON để nạp thẳng vào ma trận kiểm thử tự động.",
+            "right": "Structured Output Prompting (JSON + Constraint) - Ràng buộc định dạng đầu ra có cấu trúc"
+          },
+          {
+            "left": "Sinh Kịch bản Use Case chi tiết từ FEAT: Yêu cầu AI phân tích từng bước logic (Pre-condition -> Basic Flow -> Alternative Flow -> Post-condition) để tránh bỏ sót các trường hợp ngoại lệ.",
+            "right": "Chain-of-Thought (Lập luận suy nghĩ theo từng bước)"
+          },
+          {
+            "left": "Khám phá Tính năng (FEAT) từ Nhu cầu (NEED): Yêu cầu AI đóng vai Chuyên gia giải pháp để xuất các FEAT giải quyết triệt để NEED, đồng thời KHÔNG việc đề xuất tên công nghệ/ngôn ngữ lập trình cụ thể.",
+            "right": "Role-based Prompting, kết hợp Negative Constraint - Gán vai trò + Giới hạn cấm"
+          }
+        ],
+        "options_pool": [
+          "Multi-Perspective - Phân tích đa góc nhìn/đa vai trò",
+          "Structured Output Prompting (JSON + Constraint) - Ràng buộc định dạng đầu ra có cấu trúc",
+          "Chain-of-Thought (Lập luận suy nghĩ theo từng bước)",
+          "Role-based Prompting, kết hợp Negative Constraint - Gán vai trò + Giới hạn cấm"
+        ]
+      },
+      {
+        "id": 93,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 14,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Kéo/thả để ghép “Câu hỏi gợi ý xác định SUPL” với loại FURPS+?",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "Performance (P)",
+            "right": "Thời gian phản hồi? Số user truy cập đồng thời?"
+          },
+          {
+            "left": "Reliability (R)",
+            "right": "Uptime? Khả năng phục hồi sau sự cố?"
+          },
+          {
+            "left": "Supportability (S)",
+            "right": "Khả năng bảo trì, mở rộng, cấu hình?"
+          },
+          {
+            "left": "Interface (+)",
+            "right": "Giao tiếp với hệ thống ngoài qua giao thức gì?"
+          },
+          {
+            "left": "Usability (U)",
+            "right": "Người dùng mới mất bao lâu để học cách sử dụng hệ thống?"
+          }
+        ],
+        "options_pool": [
+          "Thời gian phản hồi? Số user truy cập đồng thời?",
+          "Uptime? Khả năng phục hồi sau sự cố?",
+          "Khả năng bảo trì, mở rộng, cấu hình?",
+          "Giao tiếp với hệ thống ngoài qua giao thức gì?",
+          "Người dùng mới mất bao lâu để học cách sử dụng hệ thống?"
+        ]
+      },
+      {
+        "id": 94,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 15,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "LLM có thể hỗ trợ những tình huống nào dưới đây?",
+        "instruction": "Sinh viên chọn 3 phương án đúng nhất",
+        "options": [
+          "A. Sau khi đã có danh sách UC và SUPL, câu hỏi quan trọng nhất là: “Có gì bị thiếu không?” Đây là lúc AI có thể đóng vai trò “người phản biện” (devil's advocate) — cố tình tìm những gì bạn đã bỏ lỡ.",
+          "B. Từ một FEAT (vd: “Đăng ký môn học trực tuyến”), bạn cần xác định các UC — ai làm gì, trình tự ra sao, có những exception flow nào. Đây là công việc tốn thời gian nhất trong phân rã yêu cầu. LLM có thể tạo ra bản nháp UC có cấu trúc từ mô tả FEAT.",
+          "C. Dự án bị cắt 30% ngân sách, buộc phải loại bỏ các tính năng để kịp deadline ra mắt thị trường. LLM có thể ra quyết định và tự động chốt Phạm vi dự án dựa trên Ngân sách & Nguồn lực thực tế (thực trạng năng lực đội ngũ: dev yếu hay mạnh, văn hóa doanh nghiệp, tình hình tài chính thực sự hay chiến lược cạnh tranh sống còn của công ty).",
+          "D. Bạn có 30 SUPL được viết dưới dạng văn bản tự do. Phân loại thủ công từng SUPL vào 9 loại FURPS+ là công việc tốn thời gian và dễ sai. LLM có thể làm việc này trong vài giây với độ chính xác cao."
+        ],
+        "correct_answers": [
+          0,
+          1,
+          3
+        ]
+      },
+      {
+        "id": 95,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 16,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Trong mô hình Tháp Yêu cầu (Requirements Pyramid), tầng Tính năng Sản phẩm (Features - FEAT) đóng vai trò giải quyết câu hỏi cốt lõi nào sau đây?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. \"Doanh nghiệp cần giải quyết bài toán gì và tại sao lại đầu tư dự án này?\"",
+          "B. \"Hệ thống cần cung cấp những khả năng / dịch vụ gì để đáp ứng nhu cầu đó?\"",
+          "C. \"Hệ thống phải thực hiện từng bước chi tiết ra sao để hoàn thành tác vụ?\"",
+          "D. \"Hệ thống cần đạt được các chỉ số chất lượng nào về hiệu năng và độ an toàn không thay đổi?\""
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 96,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 17,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Kéo/thả để điền thông tin thích hợp vào các chỗ trống trong phát biểu sau:\n\nFeature Tree có 3 tầng: Tầng 1: __(1)__ (gốc cây), Tầng 2: __(2)__ (nhánh lớn, mỗi nhánh tương ứng một module/epic), Tầng 3: __(3)__ (nhánh con, đủ cụ thể để viết UC).",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "(1)",
+            "right": "NEED"
+          },
+          {
+            "left": "(2)",
+            "right": "FEAT chính"
+          },
+          {
+            "left": "(3)",
+            "right": "Sub-FEAT"
+          }
+        ],
+        "options_pool": [
+          "NEED",
+          "FEAT chính",
+          "Sub-FEAT",
+          "Use case"
+        ]
+      },
+      {
+        "id": 97,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 18,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "SUPL (Supplementary Requirements) thường được phân loại theo mô hình nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. INVEST",
+          "B. SMART",
+          "C. MoSCoW",
+          "D. FURPS+"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 98,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 19,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Kéo/thả thông tin thích hợp vào các chỗ trống trong phát biểu sau:\n\n4 ứng dụng chính của AI trong phân tích yêu cầu chi tiết: __(1) __ từ NEED, __(2) __ từ FEAT (Summary + Fully-Dressed), (3) Phát hiện UC/SUPL bị thiếu (Gap Detection), __(4) __ theo FURPS+.",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "(1)",
+            "right": "Brainstorm FEAT"
+          },
+          {
+            "left": "(2)",
+            "right": "Sinh UC"
+          },
+          {
+            "left": "(3)",
+            "right": "Phân loại SUPL"
+          }
+        ],
+        "options_pool": [
+          "Brainstorm FEAT",
+          "Sinh UC",
+          "Phân loại SUPL",
+          "Phân loại FR"
+        ]
+      },
+      {
+        "id": 99,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 20,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Trong Kano Model, loại tính năng nào khi thiếu người dùng sẽ rất không hài lòng, nhưng có thì cũng không hài lòng hơn (vì người dùng coi đó là hiển nhiên)?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Performance (One-dimensional)",
+          "B. Basic (Must-be)",
+          "C. Indifferent (Không khác biệt)",
+          "D. Delighter (Attractive)"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 100,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 21,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Stakeholder Gap Analysis kiểm tra điều gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Có NEED nào không có FEAT không?",
+          "B. Có bao nhiêu SUPL cho mỗi loại FURPS+?",
+          "C. Mỗi nhóm người dùng đã có ít nhất một UC/FEAT phục vụ chưa?",
+          "D. Có UC nào không truy vết được về NEED không?"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 101,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 22,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Kéo/thả thông tin thích hợp vào các chỗ trống trong phát biểu sau:\n\n4 hướng Gap Analysis trong traceability là: __(1)__ (truy vết xuôi), __(2)__ (truy vết ngược), __(3)__ (độ phủ stakeholder), và __(4)__ (độ phủ yêu cầu phi chức năng).",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "(1)",
+            "right": "Forward"
+          },
+          {
+            "left": "(2)",
+            "right": "Backward"
+          },
+          {
+            "left": "(3)",
+            "right": "Stakeholder Coverage"
+          },
+          {
+            "left": "(4)",
+            "right": "FURPS+ Coverage"
+          }
+        ],
+        "options_pool": [
+          "Forward",
+          "Backward",
+          "Stakeholder Coverage",
+          "FURPS+ Coverage",
+          "Test Coverage"
+        ]
+      },
+      {
+        "id": 102,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 23,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Trong quản lý và truy xuất nguồn gốc yêu cầu (Requirements Traceability), hãy kéo các Câu hỏi kiểm tra chất lượng thả vào đúng Hướng Phân tích Lỗ hổng (Gap Analysis Direction) tương ứng:",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "Backward Traceability Analysis (Phân tích Truy vết ngược)",
+            "right": "\"Liệu mọi Kịch bản Sử dụng (Use Case - UC) hay Mã nguồn hiện tại có giải thích được lý do tồn tại bằng cách chỉ ngược về Nhu cầu gốc (NEED) hay không?\""
+          },
+          {
+            "left": "NFR Coverage Analysis (Phân tích Độ phủ Yêu cầu Phi chức năng)",
+            "right": "\"Liệu từng loại chất lượng theo FURPS+ (Hiệu năng, Độ tin cậy, Khả năng bảo trì...) đã có các Yêu cầu bổ sung (SUPL) tương ứng để đo lường hay chưa?\""
+          },
+          {
+            "left": "Stakeholder Coverage Analysis (Phân tích Độ phủ Stakeholder)",
+            "right": "\"Liệu đã có đủ các Use Case để phục vụ và giải quyết điểm đau cho tất cả các nhóm Stakeholder được liệt kê trong danh sách dự án hay chưa?\""
+          },
+          {
+            "left": "Forward Traceability Analysis (Phân tích Truy vết xuôi)",
+            "right": "\"Liệu mọi Nhu cầu Kinh doanh (NEED) đầu vào đã được chuyển hóa thành ít nhất một Tính năng (FEAT) cụ thể trong giải pháp hay chưa?\""
+          }
+        ],
+        "options_pool": [
+          "\"Liệu mọi Kịch bản Sử dụng (Use Case - UC) hay Mã nguồn hiện tại có giải thích được lý do tồn tại bằng cách chỉ ngược về Nhu cầu gốc (NEED) hay không?\"",
+          "\"Liệu từng loại chất lượng theo FURPS+ (Hiệu năng, Độ tin cậy, Khả năng bảo trì...) đã có các Yêu cầu bổ sung (SUPL) tương ứng để đo lường hay chưa?\"",
+          "\"Liệu đã có đủ các Use Case để phục vụ và giải quyết điểm đau cho tất cả các nhóm Stakeholder được liệt kê trong danh sách dự án hay chưa?\"",
+          "\"Liệu mọi Nhu cầu Kinh doanh (NEED) đầu vào đã được chuyển hóa thành ít nhất một Tính năng (FEAT) cụ thể trong giải pháp hay chưa?\""
+        ]
+      },
+      {
+        "id": 103,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 24,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Kéo/thả để ghép “định nghĩa” với phần “Full-Dressed UC” tương ứng ở vế trái?",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "Trigger",
+            "right": "Sự kiện kích hoạt UC"
+          },
+          {
+            "left": "Alternative Flows",
+            "right": "Biến thể của luồng chính, vẫn đạt mục tiêu"
+          },
+          {
+            "left": "Exception Flows",
+            "right": "Tình huống không đạt mục tiêu và cách xử lý"
+          },
+          {
+            "left": "Main Success Scenario",
+            "right": "Chuỗi các bước trong điều kiện lý tưởng"
+          },
+          {
+            "left": "Post-conditions",
+            "right": "Những điều phải đúng sau khi UC thành công"
+          }
+        ],
+        "options_pool": [
+          "Sự kiện kích hoạt UC",
+          "Biến thể của luồng chính, vẫn đạt mục tiêu",
+          "Tình huống không đạt mục tiêu và cách xử lý",
+          "Chuỗi các bước trong điều kiện lý tưởng",
+          "Những điều phải đúng sau khi UC thành công",
+          "Những điều phải đúng sau khi UC bắt đầu."
+        ]
+      },
+      {
+        "id": 104,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 25,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Khi một UC KHÔNG truy vết được về NEED hay FEAT nào đó, đó là dấu hiệu của: ____?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Stakeholder chưa được phỏng vấn",
+          "B. Thiếu test case",
+          "C. Thiếu yêu cầu quan trọng (GAP)",
+          "D. Gold plating – chức năng không ai yêu cầu"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 105,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 4",
+        "lesson_num": 4,
+        "q_num": 26,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Xét tình huống: Bạn có một NEED đã được phát biểu rõ ràng (ví dụ: NEED-01 của TMS). Bạn cần brainstorm các FEAT tiềm năng. Thay vì ngồi một mình với sticky notes, bạn có thể yêu cầu LLM đóng vai trò người tham gia \"Brainstorming Partner\" để gợi ý 10–15 Tính năng (FEAT) tiềm năng từ nhiều góc nhìn khác nhau. Khi thẩm định và phân tích danh sách FEAT do LLM đề xuất, Business Analyst (BA) cần đánh giá đầu ra dựa trên những tiêu chí kỹ thuật nào sau đây?",
+        "instruction": "Sinh viên chọn 4 phương án đúng nhất",
+        "options": [
+          "A. Tính không trùng lặp: Có FEAT nào thực chất là cùng một thứ nhưng được đặt tên khác nhau không?",
+          "B. Tính khả thi: FEAT có nằm trong phạm vi ngân sách và thời gian của dự án không?",
+          "C. Ảo giác (hallucination): Có FEAT nào do LLM tự suy diễn/sáng tạo dựa trên tri thức chung trên mạng nhưng hoàn toàn không thể áp dụng cho bối cảnh vận hành đặc thù của hệ thống TMS?",
+          "D. Tốc độ phản hồi: Đánh giá danh sách FEAT dựa trên tốc độ phản hồi (latency) của mô hình LLM, số lượng từ (word count) trong câu trả lời và mức độ hoàn thành đúng 100% về mặt lập trình kỹ thuật của từng tính năng.",
+          "E. Tính phù hợp: FEAT có thực sự giải quyết NEED đã nêu không? Có FEAT nào \"hay nhưng không liên quan\" không?"
+        ],
+        "correct_answers": [
+          0,
+          1,
+          2,
+          4
         ]
       }
     ]

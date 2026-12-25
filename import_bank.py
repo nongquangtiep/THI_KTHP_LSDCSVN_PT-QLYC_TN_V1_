@@ -185,7 +185,11 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
 
                 chunks = [clean_text(c) for c in re.split(r'(?:\t|[ \xa0]{3,}|\n|\r)+', raw_txt) if clean_text(c)]
                 for c in chunks:
-                    if re.match(r'^[.,;:!?]+$', c) or re.match(r'^Sinh viên chọn.*', c, re.IGNORECASE):
+                    if (
+                        re.match(r'^[.,;:!?]+$', c)
+                        or re.match(r'^Sinh viên chọn.*', c, re.IGNORECASE)
+                        or re.search(r'\(để kéo thả\)\s*:?\s*$', c, re.IGNORECASE)
+                    ):
                         continue
                     pool_candidates.append(c)
 
