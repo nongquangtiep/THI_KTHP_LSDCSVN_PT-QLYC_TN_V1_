@@ -1,6 +1,6 @@
-# ⚡ HỆ THỐNG ÔN THI TRẮC NGHIỆM PHONG CÁCH QUIZIZZ
+# 🎓 LMS ÔN TẬP - HỆ THỐNG LUYỆN THI & THI THỬ KTHP
 
-Ứng dụng web ôn thi trắc nghiệm phong cách Quizizz - Bấm chọn là biết ngay kết quả Đúng / Sai, hỗ trợ đầy đủ các dạng bài tập tương tác hiện đại.
+Ứng dụng web **LMS Ôn Tập** - Bấm chọn là biết ngay kết quả Đúng / Sai, tích hợp Thi thử KTHP 50 câu thang điểm 10, hỗ trợ đầy đủ các dạng bài tập tương tác hiện đại.
 
 Hỗ trợ giao diện Responsive chuyên nghiệp trên cả **Điện thoại di động (Mobile App UI)** và **Máy tính (Desktop)**.
 

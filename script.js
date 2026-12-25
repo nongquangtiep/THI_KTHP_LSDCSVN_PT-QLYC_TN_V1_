@@ -1,5 +1,5 @@
 /**
- * CNXHKH QUIZIZZ - TRẮC NGHIỆM TƯƠNG TÁC PHẢN HỒI TỨC THÌ
+ * LMS ÔN TẬP - HỆ THỐNG LUYỆN THI & THI THỬ KTHP TRỰC TUYẾN
  * Tự động nhận diện đáp án bôi đỏ từ file Word và trả kết quả ngay lập tức khi bấm chọn!
  */
 
@@ -377,8 +377,9 @@ function updateSubjectUI(subObj) {
 
   const titleEl = document.getElementById('brand-main-title');
   if (titleEl) {
-    titleEl.innerHTML = `${escapeHtml(subObj.shortName || subObj.name)} <span style="color:var(--primary);">Quizizz</span> <span class="brand-badge" id="brand-total-badge">${allQuestions.length} Câu Chuẩn</span>`;
+    titleEl.innerHTML = `<span style="color:var(--primary);">LMS Ôn Tập</span> • ${escapeHtml(subObj.shortName || subObj.name)} <span class="brand-badge" id="brand-total-badge">${allQuestions.length} Câu Chuẩn</span>`;
   }
+  document.title = `LMS Ôn Tập - ${subObj.name}`;
   const subTitleEl = document.getElementById('brand-main-subtitle');
   if (subTitleEl && subObj.description) {
     subTitleEl.textContent = subObj.description;

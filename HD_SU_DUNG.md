@@ -1,6 +1,6 @@
-# HỆ THỐNG TRẮC NGHIỆM ĐA MÔN HỌC & GIÁM SÁT REALTIME (PHONG CÁCH QUIZIZZ)
+# LMS ÔN TẬP - HỆ THỐNG TRẮC NGHIỆM ĐA MÔN HỌC & GIÁM SÁT REALTIME
 
-Hệ thống trắc nghiệm tương tác phản hồi tức thì phong cách Quizizz tích hợp **Ngân Hàng Đề Đa Môn Học** và **Bảng Xếp Hạng Online Đồng Bộ Realtime Đa Thiết Bị**.
+Hệ thống **LMS Ôn Tập** tương tác phản hồi tức thì tích hợp **Ngân Hàng Đề Đa Môn Học**, **Thi Thử KTHP 50 Câu** và **Bảng Xếp Hạng Online Đồng Bộ Realtime Đa Thiết Bị**.
 
 ---
 
