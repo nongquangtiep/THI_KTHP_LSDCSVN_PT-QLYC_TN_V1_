@@ -12,6 +12,10 @@ SUBJECT_FOLDER_MAP = {
     'lich su dcsvn': 'lich_su_dang',
     'lich su dang': 'lich_su_dang',
     'lịch sử đảng': 'lich_su_dang',
+    'công nghệ mạng lan': 'mang_lan',
+    'cong nghe mang lan': 'mang_lan',
+    'mạng lan': 'mang_lan',
+    'mang lan': 'mang_lan',
     'phân tích và quản lý yêu cầu': 'ql_yeu_cau',
     'phan tich va quan ly yeu cau': 'ql_yeu_cau',
     'quản lý yêu cầu': 'ql_yeu_cau',
@@ -327,7 +331,7 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
             ]
 
             has_lettered_opts = any(
-                re.match(r'^([A-D])[\s.)\-:]\s*(.*)', ln['text'])
+                re.match(r'^([A-F])[\s.)\-:]\s*(.*)', ln['text'])
                 for ln in filtered_lines
             )
 
@@ -338,7 +342,7 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
                         custom_instruction = txt
                         continue
 
-                    m_opt = re.match(r'^([A-D])[\s.)\-:]\s*(.*)', txt)
+                    m_opt = re.match(r'^([A-F])[\s.)\-:]\s*(.*)', txt)
                     if m_opt:
                         letter = m_opt.group(1).upper()
                         content = clean_text(m_opt.group(2))
@@ -427,8 +431,47 @@ def scan_and_rebuild():
     with open('subjects.json', 'r', encoding='utf-8') as f:
         subjects = json.load(f)
 
+    DEFAULT_SUBJECT_META = {
+        "lich_su_dang": {
+            "id": "lich_su_dang",
+            "name": "Lịch sử ĐCSVN",
+            "shortName": "Lịch Sử Đảng",
+            "icon": "🏛️",
+            "folder": "Lịch sử ĐCSVN",
+            "description": "Ngân hàng câu hỏi trắc nghiệm môn Lịch sử Đảng Cộng sản Việt Nam",
+            "badge": "Chờ nạp đề",
+            "lessons": [{"id": "all", "name": "Tất cả", "count": 0}],
+            "questions": []
+        },
+        "ql_yeu_cau": {
+            "id": "ql_yeu_cau",
+            "name": "Phân tích và Quản lý yêu cầu",
+            "shortName": "Quản Lý Yêu Cầu",
+            "icon": "📊",
+            "folder": "Phân tích và Quản lý yêu cầu",
+            "description": "Ngân hàng câu hỏi trắc nghiệm môn Phân tích và Quản lý yêu cầu phần mềm",
+            "badge": "Chờ nạp đề",
+            "lessons": [{"id": "all", "name": "Tất cả", "count": 0}],
+            "questions": []
+        },
+        "mang_lan": {
+            "id": "mang_lan",
+            "name": "Công nghệ mạng LAN",
+            "shortName": "Mạng LAN",
+            "icon": "🌐",
+            "folder": "Công nghệ mạng LAN",
+            "description": "Ngân hàng câu hỏi trắc nghiệm môn Công nghệ mạng LAN",
+            "badge": "Chờ nạp đề",
+            "lessons": [{"id": "all", "name": "Tất cả", "count": 0}],
+            "questions": []
+        }
+    }
+    for sid, meta in DEFAULT_SUBJECT_META.items():
+        if sid not in subjects:
+            subjects[sid] = meta
+
     # Xóa bỏ các môn đã ngừng sử dụng nếu còn sót trong subjects.json
-    for obsolete_id in ['mang_lan', 'phan_tan']:
+    for obsolete_id in ['phan_tan']:
         subjects.pop(obsolete_id, None)
 
     total_loaded = 0
@@ -458,6 +501,7 @@ def scan_and_rebuild():
         for docx_idx, docx_name in enumerate(sorted(docx_files, key=sort_key)):
             docx_path = os.path.join(folder_path, docx_name)
             lesson_title = os.path.splitext(docx_name)[0]
+            lesson_title = re.sub(r'^Baif\s+', 'Bài ', lesson_title, flags=re.IGNORECASE)
             lesson_num = docx_idx + 1
 
             m_num = re.search(r'\d+', lesson_title)
