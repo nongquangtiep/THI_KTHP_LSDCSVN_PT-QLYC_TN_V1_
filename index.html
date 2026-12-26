@@ -12,7 +12,7 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <link rel="stylesheet" href="style.css?v=315">
+  <link rel="stylesheet" href="style.css?v=317">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
 </head>
 <body>
@@ -140,43 +140,95 @@
       </div>
     </div>
 
-    <!-- Smart Study Hub & Mock Exam Bar -->
+    <!-- Unified Compact Study Hub & Collapsible Filters -->
     <div class="study-hub-bar" id="study-hub-bar">
-      <div class="study-hub-left">
-        <button class="hub-btn hub-btn-exam" id="btn-open-exam-modal" title="Thi thử Kết thúc học phần (50 câu ngẫu nhiên rải đều các bài, chấm thang điểm 10)">
-          <span>⏱️</span>
-          <span id="btn-exam-label">Thi thử KTHP (50 câu)</span>
-        </button>
+      <div class="study-hub-top-row">
+        <div class="study-hub-left">
+          <button class="hub-btn hub-btn-exam" id="btn-open-exam-modal" title="Thi thử Kết thúc học phần (50 câu ngẫu nhiên rải đều các bài, chấm thang điểm 10)">
+            <span>⏱️</span>
+            <span id="btn-exam-label">Thi thử (50 câu)</span>
+          </button>
 
-        <button class="hub-btn hub-btn-mistakes" id="btn-filter-mistakes" title="Ôn tập các câu bạn từng làm sai (làm đúng 2 lần liên tiếp sẽ tự gỡ khỏi tủ)">
-          <span>🔥</span>
-          <span>Câu hay sai</span>
-          <span class="hub-count-badge" id="vault-mistakes-count">0</span>
-        </button>
+          <button class="hub-btn hub-btn-mistakes" id="btn-filter-mistakes" title="Ôn tập các câu bạn từng làm sai (làm đúng 2 lần liên tiếp sẽ tự gỡ khỏi tủ)">
+            <span>🔥</span>
+            <span>Hay sai</span>
+            <span class="hub-count-badge" id="vault-mistakes-count">0</span>
+          </button>
 
-        <button class="hub-btn hub-btn-bookmarks" id="btn-filter-bookmarks" title="Ôn tập các câu khó bạn đã đánh dấu sao">
-          <span>⭐</span>
-          <span>Đã lưu</span>
-          <span class="hub-count-badge" id="vault-bookmarks-count">0</span>
-        </button>
+          <button class="hub-btn hub-btn-bookmarks" id="btn-filter-bookmarks" title="Ôn tập các câu khó bạn đã đánh dấu sao">
+            <span>⭐</span>
+            <span>Đã lưu</span>
+            <span class="hub-count-badge" id="vault-bookmarks-count">0</span>
+          </button>
 
-        <button class="hub-btn hub-btn-unlearned" id="btn-filter-unlearned" title="Chỉ lọc những câu mới chưa làm đúng lần nào để phủ kín 100% ngân hàng đề">
-          <span>🧭</span>
-          <span>Chưa thuộc</span>
-          <span class="hub-count-badge" id="vault-unlearned-count">0</span>
-        </button>
+          <button class="hub-btn hub-btn-search" id="btn-open-search-modal" title="Tìm kiếm nhanh từ khóa và đọc lướt toàn bộ đề + đáp án">
+            <span>🔎</span>
+            <span>Tra cứu</span>
+          </button>
+        </div>
+
+        <div class="study-hub-right">
+          <button class="hub-btn hub-btn-expand" id="btn-toggle-hub-more" aria-expanded="false" title="Mở rộng / Thu gọn bộ lọc dạng câu hỏi, tiến độ thuộc bài và chế độ đảo câu">
+            <span>⚙️</span>
+            <span>Tùy chọn</span>
+            <span class="hub-expand-chevron" id="hub-expand-chevron">▾</span>
+          </button>
+        </div>
       </div>
 
-      <div class="study-hub-right">
-        <button class="hub-btn hub-btn-mastery" id="btn-open-mastery-modal" title="Xem chi tiết tiến độ thuộc bài của từng Bài học">
-          <span>📈</span>
-          <span id="mastery-summary-text">Thuộc: 0%</span>
-        </button>
+      <!-- Collapsible Extra Filters, Mastery & Toggles (thu gọn mặc định cho gọn màn hình) -->
+      <div class="study-hub-more-panel" id="study-hub-more-panel" style="display: none;">
+        <div class="study-hub-more-row" id="practice-control-toolbar">
+          <div class="study-hub-more-group">
+            <button class="hub-btn hub-btn-unlearned" id="btn-filter-unlearned" title="Chỉ lọc những câu mới chưa làm đúng lần nào để phủ kín 100% ngân hàng đề">
+              <span>🧭</span>
+              <span>Chưa thuộc</span>
+              <span class="hub-count-badge" id="vault-unlearned-count">0</span>
+            </button>
 
-        <button class="hub-btn hub-btn-search" id="btn-open-search-modal" title="Tìm kiếm nhanh từ khóa và đọc lướt toàn bộ đề + đáp án">
-          <span>🔎</span>
-          <span>Tra cứu đề</span>
-        </button>
+            <button class="hub-btn hub-btn-mastery" id="btn-open-mastery-modal" title="Xem chi tiết tiến độ thuộc bài của từng Bài học">
+              <span>📈</span>
+              <span id="mastery-summary-text">Thuộc: 0%</span>
+            </button>
+
+            <select class="custom-select custom-select-compact" id="type-filter" title="Lọc theo dạng câu hỏi">
+              <option value="all">🔍 Tất cả dạng câu hỏi</option>
+              <option value="single_choice">🔘 Trắc nghiệm 1 đáp án</option>
+              <option value="multiple_choice">☑️ Trắc nghiệm nhiều đáp án</option>
+              <option value="true_false">⚖️ Đúng / Sai theo mệnh đề</option>
+              <option value="drag_drop">🧩 Kéo thả & Ghép cột</option>
+            </select>
+          </div>
+
+          <div class="toolbar-toggles">
+            <!-- Auto-advance Toggle -->
+            <label class="toggle-label" title="Tự động chuyển sang câu tiếp theo sau khi chọn đáp án đúng">
+              <div class="toggle-switch">
+                <input type="checkbox" id="autoadvance-toggle" checked>
+                <span class="slider"></span>
+              </div>
+              <span>Tự chuyển câu</span>
+            </label>
+
+            <!-- Shuffle Questions Toggle -->
+            <label class="toggle-label" title="Xáo trộn ngẫu nhiên thứ tự các câu hỏi trong bài làm">
+              <div class="toggle-switch">
+                <input type="checkbox" id="shuffle-questions-toggle" checked>
+                <span class="slider"></span>
+              </div>
+              <span>🔀 Đảo câu hỏi</span>
+            </label>
+
+            <!-- Shuffle Options Toggle -->
+            <label class="toggle-label" title="Xáo trộn ngẫu nhiên vị trí các đáp án A, B, C, D trong từng câu (tránh học vẹt vị trí)">
+              <div class="toggle-switch">
+                <input type="checkbox" id="shuffle-options-toggle" checked>
+                <span class="slider"></span>
+              </div>
+              <span>🔀 Đảo đáp án</span>
+            </label>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -198,54 +250,6 @@
         <button class="btn-exam-exit" id="btn-exit-exam" title="Hủy lượt thi thử và quay về chế độ Luyện tập">
           ✕ Thoát
         </button>
-      </div>
-    </div>
-
-    <!-- Toolbar: Filters & Toggles -->
-    <div class="control-toolbar" id="practice-control-toolbar">
-      <!-- Filter Sub Row -->
-
-      <!-- Filter Sub Row -->
-      <div class="toolbar-sub-row">
-        <div class="toolbar-filters">
-          <!-- Type Filter -->
-          <select class="custom-select" id="type-filter" title="Lọc theo dạng câu hỏi">
-            <option value="all">🔍 Tất cả dạng câu hỏi</option>
-            <option value="single_choice">🔘 Trắc nghiệm 1 đáp án</option>
-            <option value="multiple_choice">☑️ Trắc nghiệm nhiều đáp án</option>
-            <option value="true_false">⚖️ Đúng / Sai theo mệnh đề</option>
-            <option value="drag_drop">🧩 Kéo thả & Ghép cột</option>
-          </select>
-        </div>
-
-        <div class="toolbar-toggles">
-          <!-- Auto-advance Toggle -->
-          <label class="toggle-label" title="Tự động chuyển sang câu tiếp theo sau khi chọn đáp án đúng">
-            <div class="toggle-switch">
-              <input type="checkbox" id="autoadvance-toggle" checked>
-              <span class="slider"></span>
-            </div>
-            <span>Tự chuyển câu</span>
-          </label>
-
-          <!-- Shuffle Questions Toggle -->
-          <label class="toggle-label" title="Xáo trộn ngẫu nhiên thứ tự các câu hỏi trong bài làm">
-            <div class="toggle-switch">
-              <input type="checkbox" id="shuffle-questions-toggle" checked>
-              <span class="slider"></span>
-            </div>
-            <span>🔀 Đảo câu hỏi</span>
-          </label>
-
-          <!-- Shuffle Options Toggle -->
-          <label class="toggle-label" title="Xáo trộn ngẫu nhiên vị trí các đáp án A, B, C, D trong từng câu (tránh học vẹt vị trí)">
-            <div class="toggle-switch">
-              <input type="checkbox" id="shuffle-options-toggle" checked>
-              <span class="slider"></span>
-            </div>
-            <span>🔀 Đảo đáp án</span>
-          </label>
-        </div>
       </div>
     </div>
 
@@ -634,6 +638,6 @@
   <!-- Data file loaded first for local file:// compatibility -->
   <script src="questions-data.js?v=315"></script>
   <!-- Application Logic -->
-  <script src="script.js?v=316"></script>
+  <script src="script.js?v=317"></script>
 </body>
 </html>

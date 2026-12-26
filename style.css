@@ -3929,19 +3929,24 @@ input:checked + .slider:before { transform: translateX(18px); }
   40%, 60% { transform: translateX(5px); }
 }
 
-/* ================= SMART STUDY HUB & MOCK EXAM BAR ================= */
+/* ================= SMART STUDY HUB & MOCK EXAM BAR (UNIFIED COMPACT) ================= */
 .study-hub-bar {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.9rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--bg-secondary);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-xl, 16px);
+  box-shadow: var(--shadow-sm);
+}
+
+.study-hub-top-row {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 0.5rem;
   flex-wrap: wrap;
-  gap: 0.65rem;
-  margin-bottom: 0.85rem;
-  padding: 0.65rem 0.85rem;
-  background: var(--bg-secondary);
-  border: 1.5px solid var(--border-color);
-  border-radius: var(--radius-xl, 18px);
-  box-shadow: var(--shadow-sm);
 }
 
 .study-hub-left,
@@ -3949,24 +3954,82 @@ input:checked + .slider:before { transform: translateX(18px); }
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  gap: 0.45rem;
 }
 
 .hub-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.42rem;
-  padding: 0.52rem 0.9rem;
+  gap: 0.36rem;
+  padding: 0.42rem 0.78rem;
   border-radius: 999px;
   border: 1.5px solid var(--border-color);
   background: var(--bg-tertiary);
   color: var(--text-primary);
   font-family: inherit;
-  font-size: 0.84rem;
+  font-size: 0.82rem;
   font-weight: 700;
   cursor: pointer;
   transition: all 0.2s ease;
   white-space: nowrap;
+}
+
+.hub-btn-expand.is-open {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: rgba(99, 102, 241, 0.12);
+}
+
+.hub-btn-expand.has-active-extra::after {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #f59e0b;
+  margin-left: 2px;
+}
+
+.hub-expand-chevron {
+  display: inline-block;
+  transition: transform 0.2s ease;
+  font-size: 0.85rem;
+}
+
+.hub-btn-expand.is-open .hub-expand-chevron {
+  transform: rotate(180deg);
+}
+
+.study-hub-more-panel {
+  margin-top: 0.6rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border-color);
+  animation: fadeSlideDown 0.18s ease;
+}
+
+@keyframes fadeSlideDown {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.study-hub-more-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.study-hub-more-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.custom-select-compact {
+  padding: 0.42rem 0.75rem !important;
+  font-size: 0.82rem !important;
+  min-height: 0 !important;
 }
 
 .hub-btn:hover {

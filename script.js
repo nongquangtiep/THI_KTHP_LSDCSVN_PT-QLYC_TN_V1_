@@ -3589,12 +3589,18 @@ function updateStudyHubBadges() {
   const examBtnLabel = document.getElementById('btn-exam-label');
   if (examBtnLabel) {
     const examCnt = Math.min(50, allQuestions.length || 50);
-    examBtnLabel.textContent = `Thi thử KTHP (${examCnt} câu)`;
+    examBtnLabel.textContent = `Thi thử (${examCnt} câu)`;
   }
 
   document.getElementById('btn-filter-mistakes')?.classList.toggle('active-hub-filter', currentSpecialVaultFilter === 'mistakes');
   document.getElementById('btn-filter-bookmarks')?.classList.toggle('active-hub-filter', currentSpecialVaultFilter === 'bookmarks');
   document.getElementById('btn-filter-unlearned')?.classList.toggle('active-hub-filter', currentSpecialVaultFilter === 'unlearned');
+
+  const expandBtn = document.getElementById('btn-toggle-hub-more');
+  if (expandBtn) {
+    const hasExtraActive = currentSpecialVaultFilter === 'unlearned' || currentType !== 'all';
+    expandBtn.classList.toggle('has-active-extra', hasExtraActive);
+  }
 }
 
 function activateSpecialVaultFilter(filterType) {
@@ -4183,6 +4189,23 @@ function renderMasteryModalBody() {
 }
 
 function initSmartStudyAndExamEvents() {
+  const toggleMoreBtn = document.getElementById('btn-toggle-hub-more');
+  const morePanel = document.getElementById('study-hub-more-panel');
+  if (toggleMoreBtn && morePanel) {
+    const savedExpanded = localStorage.getItem('cnx_hub_more_expanded') === 'true';
+    morePanel.style.display = savedExpanded ? 'block' : 'none';
+    toggleMoreBtn.classList.toggle('is-open', savedExpanded);
+    toggleMoreBtn.setAttribute('aria-expanded', String(savedExpanded));
+
+    toggleMoreBtn.addEventListener('click', () => {
+      const isNowOpen = morePanel.style.display === 'none';
+      morePanel.style.display = isNowOpen ? 'block' : 'none';
+      toggleMoreBtn.classList.toggle('is-open', isNowOpen);
+      toggleMoreBtn.setAttribute('aria-expanded', String(isNowOpen));
+      localStorage.setItem('cnx_hub_more_expanded', String(isNowOpen));
+    });
+  }
+
   document.getElementById('btn-open-exam-modal')?.addEventListener('click', openExamSetupModal);
   document.getElementById('exam-setup-close')?.addEventListener('click', closeExamSetupModal);
   document.getElementById('btn-cancel-exam-setup')?.addEventListener('click', closeExamSetupModal);
