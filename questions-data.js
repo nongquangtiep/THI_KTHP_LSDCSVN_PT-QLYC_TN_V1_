@@ -5730,12 +5730,12 @@ window.SUBJECTS_DATABASE = {
     "icon": "📊",
     "folder": "Phân tích và Quản lý yêu cầu",
     "description": "Ngân hàng câu hỏi trắc nghiệm môn Phân tích và Quản lý yêu cầu phần mềm",
-    "badge": "105 câu",
+    "badge": "134 câu",
     "lessons": [
       {
         "id": "all",
         "name": "Tất cả",
-        "count": 105
+        "count": 134
       },
       {
         "id": "1",
@@ -5756,6 +5756,11 @@ window.SUBJECTS_DATABASE = {
         "id": "4",
         "name": "Bài 4",
         "count": 26
+      },
+      {
+        "id": "5",
+        "name": "Bài 5",
+        "count": 29
       }
     ],
     "questions": [
@@ -8445,6 +8450,766 @@ window.SUBJECTS_DATABASE = {
           1,
           2,
           4
+        ]
+      },
+      {
+        "id": 106,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 1,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Mục tiêu cốt lõi của hoạt động Quản lý yêu cầu (Requirements Management) phần mềm là giải quyết vấn đề nào sau đây?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Lựa chọn giải pháp kỹ thuật và nền tảng công nghệ phù hợp (\"Công nghệ nào là tốt nhất cho dự án?\")",
+          "B. Xác định các tính năng và chức năng hệ thống cần phải có (\"Hệ thống cần phải làm gì?\")",
+          "C. Duy trì sự đồng bộ và kiểm soát sự thay đổi thông tin yêu cầu giữa các bên liên quan (\"Làm sao đảm bảo mọi người đều biết yêu cầu hiện tại là gì?\")",
+          "D. Dự toán và kiểm soát nguồn lực tài chính của dự án (\"Ngân sách dự án là bao nhiêu?\")"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 107,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 2,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Kéo/thả để ghép \"Câu hỏi được trả lời bởi RM\" với \"Hoạt động RM\" tương ứng ở vế trái?",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "Traceability",
+            "right": "Yêu cầu này liên quan đến NEED/FEAT nào?"
+          },
+          {
+            "left": "Baselining",
+            "right": "Chúng ta đã cam kết làm gì trong phiên bản này?"
+          },
+          {
+            "left": "Status Tracking",
+            "right": "Yêu cầu này đang ở đâu trong vòng đời?"
+          },
+          {
+            "left": "Versioning",
+            "right": "Yêu cầu này đã thay đổi như thế nào theo thời gian?"
+          },
+          {
+            "left": "Prioritization",
+            "right": "Yêu cầu nào cần làm trước?"
+          }
+        ],
+        "options_pool": [
+          "Yêu cầu này liên quan đến NEED/FEAT nào?",
+          "Chúng ta đã cam kết làm gì trong phiên bản này?",
+          "Yêu cầu này đang ở đâu trong vòng đời?",
+          "Yêu cầu này đã thay đổi như thế nào theo thời gian?",
+          "Yêu cầu nào cần làm trước?"
+        ]
+      },
+      {
+        "id": 108,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 3,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Cho trước tình huống: Sau khi hoàn tất việc xem xét các yêu cầu cho Sprint 1, Product Owner, Developers và các bên liên quan thống nhất rằng tập yêu cầu sau đã được phê duyệt gồm:\nREQ-LOGIN-01 v1.1\nREQ-PAYMENT-01 v2.0\nREQ-ORDER-01 v1.0\nNhóm quyết định chốt chính thức tập yêu cầu này làm cơ sở để phát triển và kiểm soát các thay đổi về sau. Hãy cho biết: Hoạt động quản lý yêu cầu nào nhóm thực hiện để chốt chính thức tập yêu cầu?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Change Control",
+          "B. Baselining",
+          "C. Traceability",
+          "D. Versioning"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 109,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 4,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "tf_input_mode": "text",
+        "question": "Cho trước tình huống sau: Nhóm đã chốt Baseline RB-01 gồm REQ-LOGIN-01 v1.1 và REQ-ORDER-01 v1.0. Một tuần sau, khách hàng yêu cầu bổ sung tính năng đăng nhập bằng Google. Sau khi thay đổi được xem xét và chấp thuận, REQ-LOGIN-01 được cập nhật thành v1.2. Dựa vào tình huống trên, hãy cho biết các phát biểu sau đúng hay sai?",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
+        "items": [
+          {
+            "statement": "1. Versioning và Baselining là hai tên gọi khác nhau cho cùng một hoạt động.",
+            "correct": false
+          },
+          {
+            "statement": "2. Khi tạo v1.2, Baseline RB-01 tự động trở thành v1.2.",
+            "correct": false
+          },
+          {
+            "statement": "3. Versioning ghi nhận v1.1 → v1.2; Baseline RB-01 vẫn giữ nguyên như một mốc tham chiếu của trạng thái đã được chốt trước đó.",
+            "correct": true
+          },
+          {
+            "statement": "4. Versioning tạo Baseline RB-01, còn Baselining tạo ra v1.2.",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": 110,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 5,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Theo quy tắc kinh nghiệm, dự án có ≤ 30 yêu cầu và ≤ 5 người nên dùng công cụ quản lý yêu cầu nào?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Jira",
+          "B. Excel/Google Sheets",
+          "C. DOORS Next",
+          "D. Azure DevOps"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 111,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 6,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Trong các công cụ quản lý công việc và yêu cầu (Requirements Management tools), công cụ nào có khả năng tích hợp nguyên bản (native integration) sâu nhất với Git – cho phép liên kết trực tiếp yêu cầu với Branch, Commit, Pull Request và tự động hóa quy trình qua Git Event mà không cần cài đặt thêm Add-on từ bên thứ ba?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Jira",
+          "B. Trello",
+          "C. GitHub Issues & Projects",
+          "D. Notion"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 112,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 7,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Một dự án thuộc lĩnh vực an toàn nghiêm ngặt (safety-critical) như hàng không, y tế hoặc ô tô có quy mô trên 500 yêu cầu, đòi hỏi cơ chế truy vết hai chiều (bi-directional traceability) và nhật ký vết (audit trail) đầy đủ theo tiêu chuẩn kiểm toán. Công cụ Quản lý Yêu cầu nào sau đây là lựa chọn tối ưu nhất?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Trello",
+          "B. Excel/Sheet",
+          "C. Notion",
+          "D. IBM DOORS / Siemens Polarion"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 113,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 8,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "3 cấp độ tự động hóa trong Quản lý yêu cầu (từ thấp đến cao) là gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Rule-based, AI-Assisted, AI-Autonomous",
+          "B. Basic, Pro, Enterprise",
+          "C. Local, Cloud, Hybrid",
+          "D. Manual, Semi-Auto, Full-Auto"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 114,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 9,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "tf_input_mode": "text",
+        "question": "Các phát biểu sau đúng hay sai về GitHub Issues & Projects trong quản lý yêu cầu?",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
+        "items": [
+          {
+            "statement": "GitHub Issues hỗ trợ tính năng Issue Templates giúp chuẩn hóa việc nhập yêu cầu (ví dụ: Feature Request, User Story, Bug Report, Change Request).",
+            "correct": true
+          },
+          {
+            "statement": "GitHub Projects hỗ trợ đầy đủ tất cả các tính năng và Custom Fields phức tạp tương đương với Jira.",
+            "correct": false
+          },
+          {
+            "statement": "Kết hợp Task list, tính năng Cross-reference (ví dụ: #12) và Wiki trong GitHub Issues cho phép thiết lập và duy trì ma trận truy xuất (Traceability).",
+            "correct": true
+          },
+          {
+            "statement": "GitHub Projects cung cấp giao diện Kanban board trực quan giúp theo dõi trạng thái công việc.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "id": 115,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 10,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "tf_input_mode": "text",
+        "question": "Các phát biểu sau đúng hay sai về Jira trong quản lý yêu cầu?",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
+        "items": [
+          {
+            "statement": "Jira cho phép tạo các Custom Fields để lưu trữ các thuộc tính của yêu cầu như NEED ID, phân loại Kano, hay mức ưu tiên MoSCoW.",
+            "correct": true
+          },
+          {
+            "statement": "Ngôn ngữ truy vấn JQL (Jira Query Language) có thể dùng để truy vấn, phát hiện các Use Case (UC) chưa được liên kết với Feature (FEAT) tương ứng.",
+            "correct": true
+          },
+          {
+            "statement": "Jira Workflow hỗ trợ cấu hình các thành phần nâng cao như Conditions (điều kiện hiển thị), Validators (kiểm tra dữ liệu) và Post Functions (hành động tự động sau chuyển trạng thái).",
+            "correct": true
+          },
+          {
+            "statement": "Jira Cloud cung cấp gói dịch vụ miễn phí (Free Plan) không giới hạn số lượng người dùng (Users).",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": 116,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 11,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Atlassian Intelligence trong Jira có thể làm gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Tạo database schema",
+          "B. Tự động deploy code lên production",
+          "C. Tự động sinh mô tả issue từ tiêu đề",
+          "D. Thay thế hoàn toàn BA trong dự án"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 117,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 12,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Kéo/Thả để điền thông tin thích hợp vào các chỗ trống trong phát biểu sau: Với dự án TMS (12 người, 50–80 UC), công cụ RM được khuyến nghị là (1) (miễn phí, tích hợp Git) hoặc (2) (có ngân sách, workflow mạnh).",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "(1)",
+            "right": "GitHub Issues & Projects"
+          },
+          {
+            "left": "(2)",
+            "right": "Jira"
+          }
+        ],
+        "options_pool": [
+          "GitHub Issues & Projects",
+          "Jira",
+          "Docker"
+        ]
+      },
+      {
+        "id": 118,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 13,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Kéo/thả để ghép \"Đặc điểm nổi bật\" với \"Công cụ quản lý yêu cầu\" tương ứng ở vế trái?",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "Jira",
+            "right": "Workflow engine mạnh, Custom Fields đầy đủ, JQL"
+          },
+          {
+            "left": "Trello",
+            "right": "Cực kỳ dễ dùng, Kanban đơn giản, phù hợp nhóm nhỏ"
+          },
+          {
+            "left": "Azure DevOps",
+            "right": "ALM toàn diện, tích hợp CI/CD sâu"
+          },
+          {
+            "left": "GitHub Issues",
+            "right": "Tích hợp Git sâu, miễn phí, Issue Templates"
+          }
+        ],
+        "options_pool": [
+          "Workflow engine mạnh, Custom Fields đầy đủ, JQL",
+          "Cực kỳ dễ dùng, Kanban đơn giản, phù hợp nhóm nhỏ",
+          "ALM toàn diện, tích hợp CI/CD sâu",
+          "Tích hợp Git sâu, miễn phí, Issue Templates"
+        ]
+      },
+      {
+        "id": 119,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 14,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Kéo/thả để ghép \"Jira Issue Type\" với \"Loại yêu cầu\" tương ứng trong Tháp yêu cầu?",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "Change Request",
+            "right": "Custom type \"Change Request\""
+          },
+          {
+            "left": "SUPL",
+            "right": "Task (label: non-functional)"
+          },
+          {
+            "left": "NEED",
+            "right": "Epic"
+          },
+          {
+            "left": "UC",
+            "right": "Story"
+          },
+          {
+            "left": "FEAT",
+            "right": "Story (label: feature)"
+          }
+        ],
+        "options_pool": [
+          "Custom type \"Change Request\"",
+          "Task (label: non-functional)",
+          "Epic",
+          "Story",
+          "Story (label: feature)"
+        ]
+      },
+      {
+        "id": 120,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 15,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Cho trước tình huống: TMS đã có 3 NEED đã được duyệt và 8 FEAT đã được xây dựng. RE Lead muốn kiểm tra xem mỗi FEAT có thực sự xuất phát từ một NEED cụ thể hay không. Để yêu cầu GitHub Copilot phân tích nội dung của NEED và FEAT, tìm mối liên hệ và phát hiện FEAT chưa có nguồn gốc từ NEED nào, RE Lead nên sử dụng khả năng gì của GitHub Copilot?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Code Review",
+          "B. GitHub Actions",
+          "C. Tạo Pull Request",
+          "D. Phân tích và tóm tắt nội dung"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 121,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 16,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Trong hệ thống GitHub Issues, tính năng Labels (Thẻ/Nhãn) chủ yếu được thiết kế để phục vụ mục đích nào sau đây trong quy trình quản lý yêu cầu và lỗi?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Phân loại, nhóm và lọc các Issue (theo trạng thái, mức độ ưu tiên, loại công việc như bug, enhancement, documentation).",
+          "B. Phân quyền truy cập chi tiết và quản lý vai trò (Read/Write/Admin) cho các thành viên trong dự án và gắn nhãn vai trò.",
+          "C. Lưu trữ và theo dõi lịch sử chỉnh sửa mã nguồn của các tập tin trong dự án.",
+          "D. Tạo các nhánh làm việc riêng biệt (Branches) để phục vụ phát triển tính năng mới."
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 122,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 17,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "multiple_choice",
+        "question": "Những phát biểu nào sau đây ĐÚNG khi nói về ứng dụng Trí tuệ nhân tạo (AI) và Tự động hóa trong Quản lý yêu cầu (Requirements Management - RM)? (Chọn 2 đáp án đúng)",
+        "instruction": "Chọn các đáp án đúng",
+        "options": [
+          "A. Các mô hình ngôn ngữ lớn (LLM) có thể được ứng dụng để tự động phân loại và gán thẻ (labels/tags) cho các issue mới được tạo.",
+          "B. Cấp độ tự động hóa AI-Autonomous (Cấp độ 3) đã hoàn thiện và sẵn sàng để áp dụng thay thế con người trong mọi loại dự án phần mềm.",
+          "C. Công cụ Copilot for Issues có khả năng tự động tạo một issue hoàn chỉnh (bao gồm User Story, Acceptance Criteria, Label...) từ một mô tả ngắn ban đầu.",
+          "D. Kỹ thuật viết câu lệnh (Prompt Engineering) trong RM lớp chỉ tập trung vào giai đoạn phân tích yêu cầu ban đầu, không liên quan đến các tác vụ vận hành quản lý dự án."
+        ],
+        "correct_answers": [
+          0,
+          2
+        ]
+      },
+      {
+        "id": 123,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 18,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Cho trước tình huống sau: TMS có 25 UC, trong đó đã có cả Summary và Fully-Dressed. RE Lead muốn nhanh chóng phát hiện các UC: mô tả thiếu, Actor không rõ, Main Flow chưa đầy đủ, Alternative Flow chưa được đề cập, ... thì RE Lead có thể yêu cầu GitHub Copilot _______ 25 UC để phát hiện các điểm thiếu hoặc không nhất quán trong mô tả Use Case. Chọn thông tin thích hợp để điền vào chỗ trống _______ trong tình huống trên?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Phân tích và review nội dung",
+          "B. Deploy",
+          "C. Quản lý Repository",
+          "D. Chạy CI/CD"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 124,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 19,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Có bao nhiêu hoạt động quản lý yêu cầu cốt lõi?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. 5 hoạt động",
+          "B. 6 hoạt động",
+          "C. 7 hoạt động",
+          "D. 9 hoạt động"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 125,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 20,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Cho trước tình huống sau: Trong quá trình phát triển hệ thống bán hàng, phiên bản của yêu cầu REQ-LOGIN-01 ban đầu là:\n- v1.0: Người dùng đăng nhập bằng email và mật khẩu.\n- Sau khi trao đổi với khách hàng, yêu cầu được bổ sung CAPTCHA => phiên bản thay đổi thành v1.1.\n- Sau đó tiếp tục bổ sung OTP khi đăng nhập từ thiết bị mới => Phiên bản thay đổi thành v2.0.\nHoạt động quản lý yêu cầu nào giúp nhóm ghi nhận và phân biệt các phiên bản thay đổi của REQ-LOGIN-01?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Status Tracking (theo dõi trạng thái)",
+          "B. Baselining (chốt baseline)",
+          "C. Prioritization (ưu tiên)",
+          "D. Versioning (phiên bản hóa)"
+        ],
+        "correct_answers": [
+          3
+        ]
+      },
+      {
+        "id": 126,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 21,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Cho trước tình huống: Trong quá trình quản lý yêu cầu, nhóm BA thực hiện ba hoạt động sau:\n\n1. Tạo một mốc chính thức cho tập yêu cầu đã được phê duyệt để làm cơ sở kiểm soát các thay đổi về sau. → ___(1)____\n\n2. Cập nhật và theo dõi yêu cầu đang ở trạng thái Đề xuất → Đã phê duyệt → Đang thực hiện → Đã hoàn thành. → ___ (2)___\n\n3. Đánh giá mức độ quan trọng của các yêu cầu để quyết định yêu cầu nào cần được thực hiện trước. → ___(3)___\n\nHãy kéo/thả các hoạt động quản lý yêu cầu tương ứng vào các chỗ trống (1), (2) & (3)?",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "(1)",
+            "right": "Baselining (chốt baseline)"
+          },
+          {
+            "left": "(2)",
+            "right": "Status Tracking (theo dõi trạng thái)"
+          },
+          {
+            "left": "(3)",
+            "right": "Prioritization (ưu tiên)"
+          }
+        ],
+        "options_pool": [
+          "Baselining (chốt baseline)",
+          "Status Tracking (theo dõi trạng thái)",
+          "Prioritization (ưu tiên)"
+        ]
+      },
+      {
+        "id": 127,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 22,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Trong phần mềm Jira, để ánh xạ (mapping) một Nhu cầu Nghiệp vụ (Business Need) lớn hoặc một sáng kiến tầm chiến lược cần được chia nhỏ thành nhiều tính năng để thực hiện qua nhiều Sprint, loại Issue Type nào là phù hợp nhất?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Story",
+          "B. Task",
+          "C. Epic",
+          "D. Bug"
+        ],
+        "correct_answers": [
+          2
+        ]
+      },
+      {
+        "id": 128,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 23,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Kéo / thả thông tin thích hợp vào các chỗ trống trong phát biểu sau:\n\nTrong Jira, Custom Fields cho Kỹ nghệ yêu cầu bao gồm: NEED ID, FEAT ID, ___(1)___ (phân loại theo mức độ hài lòng), ___(2)___ (mức ưu tiên), và ___(3)___ (loại yêu cầu phi chức năng).",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "(1)",
+            "right": "Kano Category"
+          },
+          {
+            "left": "(2)",
+            "right": "MoSCoW Priority"
+          },
+          {
+            "left": "(3)",
+            "right": "FURPS+ Type"
+          }
+        ],
+        "options_pool": [
+          "Kano Category",
+          "MoSCoW Priority",
+          "FURPS+ Type"
+        ]
+      },
+      {
+        "id": 129,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 24,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "tf_input_mode": "text",
+        "question": "Các phát biểu sau về các tính năng AI trong Jira (Atlassian Intelligence) đúng hay sai?",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
+        "items": [
+          {
+            "statement": "(Nhập đáp án Đúng, hoặc Sai) 1) AI-Generated Issue Description: Khi bạn tạo issue mới và chỉ viết tiêu đề, AI có thể tự động sinh mô tả (description) dựa trên tiêu đề và ngữ cảnh dự án.",
+            "correct": true
+          },
+          {
+            "statement": "2) AI Summarization: AI tự động tóm tắt các comment dài trong issue thành 2–3 câu. Rất hữu ích khi stakeholder để lại comment dài 500 từ và developer chỉ cần biết “họ muốn gì”.",
+            "correct": true
+          },
+          {
+            "statement": "3) Smart Assignee Suggestions: AI phân tích lịch sử assignee của các issue tương tự và đề xuất người phù hợp nhất.",
+            "correct": false
+          },
+          {
+            "statement": "4) AI-Powered Search (Natural Language): Thay vì viết JQL phức tạp, bạn có thể gõ câu hỏi bằng ngôn ngữ tự nhiên: “Show me all Must-have UC related to NEED-01 that are still in Analysis” — AI sẽ tự động chuyển thành JQL và hiển thị kết quả.",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "id": 130,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 25,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "true_false",
+        "tf_input_mode": "text",
+        "question": "Các phát biểu sau đúng hay sai về các tính năng AI trong Jira (Atlassian Intelligence)? (Nhập đáp án Đúng, hoặc Sai)",
+        "instruction": "Nhập \"Đúng\" hoặc \"Sai\" vào ô trả lời cho từng phát biểu",
+        "items": [
+          {
+            "statement": "1) Nếu tất cả UC về “Đăng ký môn học” trước đây đều do BA Nguyễn Văn A phân tích, AI sẽ gợi ý assign cho A khi có UC mới cùng chủ đề => Đây là tính năng Smart Assignee Suggestions của Jira.",
+            "correct": true
+          },
+          {
+            "statement": "2) Vào cuối sprint, AI tự động phân tích và đưa ra các insight: “Sprint này có 3 UC bị kéo dài qua 2 sprint liên tiếp — có thể cần chia nhỏ hơn” hoặc “Tốc độ team đang giảm 15% so với 3 sprint trước — có thể do dependency chưa được giải quyết.” => Đây là tính năng AI Sprint Insights của Jira.",
+            "correct": false
+          },
+          {
+            "statement": "3) Nếu bạn gõ tiêu đề “UC-DK-05: Sinh viên xem lịch sử đăng ký”, AI sẽ đề xuất mô tả bao gồm User Story, Acceptance Criteria và Main Flow — bạn chỉ cần review và chỉnh sửa => Đây là tính năng AI-Generated Issue Description của Jira.",
+            "correct": true
+          },
+          {
+            "statement": "4) BA có thể tự xây dựng quy trình AI cho RM bằng cách gọi LLM API (OpenAI, Anthropic) từ GitHub Actions hoặc Jira Automation.",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "id": 131,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 26,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "GitHub Actions trong quản lý yêu cầu có thể được dùng để: _____?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Tự động gán label, chuyển cột Kanban, kiểm tra traceability",
+          "B. Vẽ sơ đồ BPMN",
+          "C. Tạo GitHub Page",
+          "D. Viết SRS tự động"
+        ],
+        "correct_answers": [
+          0
+        ]
+      },
+      {
+        "id": 132,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 27,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "single_choice",
+        "question": "Trong Jira Workflow, Validator được dùng để làm gì?",
+        "instruction": "Chọn 1 đáp án đúng nhất (Bấm để biết kết quả tức thì)",
+        "options": [
+          "A. Tự động gán assignee sau khi chuyển trạng thái",
+          "B. Kiểm tra điều kiện trước khi cho phép chuyển trạng thái",
+          "C. Gửi email thông báo",
+          "D. Tạo báo cáo burndown chart"
+        ],
+        "correct_answers": [
+          1
+        ]
+      },
+      {
+        "id": 133,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 28,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Kéo/thả để ghép “Công cụ RM” phù hợp với “Đặc điểm” của dự án?",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "≤ 30 req, ≤ 5 người",
+            "right": "Excel/Google Sheets"
+          },
+          {
+            "left": "30–100 req, 5–15 người",
+            "right": "GitHub Issues, Trello"
+          },
+          {
+            "left": "100–500+ req, 15–50+ người",
+            "right": "Jira, Azure DevOps"
+          }
+        ],
+        "options_pool": [
+          "Excel/Google Sheets",
+          "GitHub Issues, Trello",
+          "Jira, Azure DevOps",
+          "K8s",
+          "ZAP"
+        ]
+      },
+      {
+        "id": 134,
+        "subject": "ql_yeu_cau",
+        "lesson": "Bài 5",
+        "lesson_num": 5,
+        "q_num": 29,
+        "is_thuong_xuyen": false,
+        "test_group": null,
+        "type": "drag_drop_match",
+        "question": "Kéo/thả để ghép “Tính năng AI” với “Công cụ RM” tương ứng?",
+        "instruction": "Kéo thả hoặc chạm chọn đáp án tương ứng vào ô trống",
+        "pairs": [
+          {
+            "left": "AI-Generated Issue Description",
+            "right": "Jira (Atlassian Intelligence)"
+          },
+          {
+            "left": "Copilot sinh issue từ mô tả ngắn",
+            "right": "GitHub (Copilot for Issues)"
+          }
+        ],
+        "options_pool": [
+          "Jira (Atlassian Intelligence)",
+          "GitHub (Copilot for Issues)",
+          "Excel",
+          "Rational RequisitePro"
         ]
       }
     ]

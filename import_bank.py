@@ -178,8 +178,9 @@ def parse_docx(file_path, subject_id, lesson_name='Bài 1', lesson_num=1, id_sta
 
                 has_multi_sep = bool(re.search(r'\t|[ \xa0]{3,}', raw_txt))
                 has_blank = bool(re.search(r'_{2,}', clean_p))
+                is_prompt_line = bool(re.match(r'^(Hãy|Yêu cầu|Chọn|Điền|Kéo)\s+.*(kéo|thả|chỗ trống|tương ứng|hoàn thiện)', clean_p, re.IGNORECASE))
 
-                if has_blank or (len(clean_p) > 100 and not has_multi_sep):
+                if has_blank or is_prompt_line or (len(clean_p) > 100 and not has_multi_sep):
                     context_paragraphs.append(clean_p)
                     continue
 
